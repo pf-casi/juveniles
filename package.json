@@ -1,0 +1,12 @@
+{
+  "name": "juveniles-scripts",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Scripts de administración (sync, backup, importar). No son parte del frontend.",
+  "scripts": {
+    "importar": "node scripts/importar.js",
+    "sync":     "node scripts/sync.js",
+    "backup":   "node scripts/backup.js"
+  }
+}

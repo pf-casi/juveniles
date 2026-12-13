@@ -1,0 +1,53 @@
+name: Importar rutinas a Firestore
+
+on:
+  workflow_dispatch:
+    inputs:
+      categoria:
+        description: 'Categoría a importar (M14, M16, M17, M19 o "todas")'
+        required: true
+        default: 'todas'
+        type: choice
+        options:
+          - todas
+          - M14
+          - M16
+          - M17
+          - M19
+      tipo:
+        description: 'Tipo de rutina a importar'
+        required: true
+        default: 'ambos'
+        type: choice
+        options:
+          - ambos
+          - campo
+          - gym
+
+concurrency:
+  group: importar
+  cancel-in-progress: false
+
+jobs:
+  importar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Instalar firebase-admin
+        run: npm install firebase-admin
+
+      - name: Importar rutinas
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          INPUT_CATEGORIA: ${{ github.event.inputs.categoria }}
+          INPUT_TIPO: ${{ github.event.inputs.tipo }}
+        run: node --input-type=module scripts/importar.js
