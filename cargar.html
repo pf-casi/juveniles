@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CASI Juveniles · PF</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+<style>
+.hdr-pf{display:flex;align-items:center;gap:10px;padding:10px 16px;background:#0A0A0A;border-bottom:4px solid #5BB8F5;position:sticky;top:0;z-index:10}
+.hdr-pf img{width:36px;height:36px;border-radius:50%;background:#fff;object-fit:contain}
+.hdr-pf .t{font-size:18px;color:#F2F2F2;font-family:'Barlow Condensed',sans-serif;font-weight:600}
+.hdr-pf .s{font-size:12px;color:#BDBDBD}
+.hdr-pf .acciones{margin-left:auto;display:flex;gap:8px;align-items:center}
+.hdr-pf button{min-height:36px;padding:0 12px;border-radius:18px;border:1px solid #555;background:none;color:#F2F2F2;font-size:13px;font-weight:600}
+.contenido{padding:0 0 80px}
+.tipo-bar{display:flex;gap:6px;padding:12px 16px 4px;overflow-x:auto;scrollbar-width:none}
+.tipo-bar::-webkit-scrollbar{display:none}
+.tipo-bar button{flex:none;min-height:38px;padding:0 16px;border-radius:19px;border:1px solid #CCCCCC;background:#FFFFFF;font-size:14px;font-weight:600}
+.tipo-bar button.on{background:#0A0A0A;color:#FFFFFF;border-color:#0A0A0A}
+.acciones-sem{padding:4px 16px 8px;display:flex;gap:8px;flex-wrap:wrap}
+.acciones-sem button{min-height:36px;padding:0 14px;border-radius:8px;border:1px solid #DDDDDD;background:#FFFFFF;font-size:13px}
+.acciones-sem button.primario{background:#5BB8F5;border-color:#5BB8F5;font-weight:600}
+.aviso-pub{background:#D4F0C8;border:1px solid #1A6B00;color:#1A6B00;border-radius:8px;padding:10px 14px;margin:0 16px 10px;font-size:14px}
+.ses-row{display:flex;align-items:center;gap:8px;padding:10px 16px;border-bottom:1px solid #E6E6E6}
+.ses-row .ses-info{flex:1;min-width:0}
+.ses-row .ses-nom{font-size:16px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ses-row .ses-meta{font-size:12px;color:#555}
+.ses-row .ses-btns{display:flex;gap:5px;flex:none}
+.ses-row .ses-btns button{min-height:34px;min-width:34px;border-radius:7px;border:1px solid #E6E6E6;background:#FFF;font-size:13px;padding:0 8px}
+.badge-pub{font-size:11px;font-weight:600;padding:2px 7px;border-radius:9px;background:#D4F0C8;color:#1A6B00;white-space:nowrap}
+.badge-bor{font-size:11px;font-weight:600;padding:2px 7px;border-radius:9px;background:#E6E6E6;color:#555;white-space:nowrap}
+/* Modal / panel de formulario */
+.modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:100;display:flex;align-items:flex-end}
+.modal{background:#FFF;border-radius:20px 20px 0 0;width:100%;max-width:480px;margin:0 auto;max-height:92vh;overflow-y:auto;padding-bottom:env(safe-area-inset-bottom)}
+.modal-head{display:flex;align-items:center;gap:10px;padding:16px 16px 0}
+.modal-head h3{flex:1;margin:0;font-size:20px}
+.modal-head button{min-height:36px;min-width:36px;border-radius:8px;border:1px solid #E6E6E6;background:#FFF;font-size:18px}
+.modal-body{padding:12px 16px 24px}
+.form-row{display:flex;flex-direction:column;gap:4px;margin-bottom:12px;font-size:13px;color:#555}
+.form-row input,.form-row textarea,.form-row select{min-height:44px;padding:8px 10px;border:1px solid #BDBDBD;border-radius:8px;font:15px Barlow,sans-serif;color:#0A0A0A;background:#FFF;resize:vertical}
+.form-row input:focus,.form-row textarea:focus{outline:2px solid #5BB8F5;border-color:transparent}
+.form-row .ayuda{font-size:12px;color:#777;margin-top:2px}
+.bloque-wrap{border:1px solid #E6E6E6;border-radius:12px;margin-bottom:10px;overflow:hidden}
+.bloque-head-edit{display:flex;align-items:center;gap:6px;padding:8px 10px;background:#F2F2F2}
+.bloque-head-edit input{flex:1;min-height:36px;padding:4px 8px;border:1px solid #DDD;border-radius:6px;font:14px Barlow,sans-serif}
+.bloque-head-edit button{min-height:30px;min-width:30px;border-radius:6px;border:1px solid #DDD;background:#FFF;font-size:13px}
+.bloque-nota-edit{padding:4px 10px 6px;display:flex;gap:6px}
+.bloque-nota-edit input{flex:1;min-height:36px;padding:4px 8px;border:1px solid #DDD;border-radius:6px;font:13px Barlow,sans-serif;color:#555}
+.ej-wrap{padding:0 10px 8px}
+.ej-row{display:flex;gap:6px;align-items:flex-start;margin-bottom:6px;border:1px solid #E6E6E6;border-radius:8px;padding:8px}
+.ej-row .ej-campos{flex:1;display:flex;flex-direction:column;gap:4px}
+.ej-row input{min-height:38px;padding:4px 8px;border:1px solid #DDD;border-radius:6px;font:14px Barlow,sans-serif}
+.ej-row button{min-height:30px;min-width:30px;border-radius:6px;border:1px solid #DDD;background:#FFF;font-size:13px;flex:none}
+.sug-wrap{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:4px}
+.sug{min-height:28px;padding:0 10px;border-radius:14px;border:1px solid #CCCCCC;background:#FFFFFF;font-size:12px}
+.preview-box{margin:0 16px 10px;border:2px solid #5BB8F5;border-radius:14px;overflow:hidden}
+.preview-box .preview-label{background:#5BB8F5;color:#0A0A0A;font-size:12px;font-weight:600;padding:4px 12px;letter-spacing:.5px}
+.papelera-row{display:flex;align-items:center;gap:8px;padding:10px 16px;border-bottom:1px solid #E6E6E6}
+.papelera-row .p-info{flex:1;min-width:0}
+.historial-item{padding:8px 0;border-bottom:1px solid #E6E6E6;font-size:13px}
+.semana-opt{padding:8px 16px;border-bottom:1px solid #E6E6E6}
+.semana-opt label{display:flex;align-items:center;gap:8px;font-size:14px;cursor:pointer}
+.semana-opt input[type=checkbox]{width:18px;height:18px;cursor:pointer}
+</style>
+</head>
+<body>
+<div id="app"><div class="cargando">Cargando…</div></div>
+
+<script type="module">
+import { app as fbApp, auth, db } from "./assets/firebase.js";
+import { renderTarjeta, resumen, esc, ICON } from "./assets/render.js";
+import {
+  signInWithEmailAndPassword, signOut, sendPasswordResetEmail,
+  onAuthStateChanged, browserLocalPersistence, setPersistence,
+  initializeApp as initApp
+} from "https://www.gstatic.com/firebasejs/11.1.0/firebase-auth.js";
+import {
+  collection, doc, getDoc, getDocs, setDoc, addDoc, updateDoc, deleteDoc,
+  query, where, orderBy, limit, serverTimestamp, Timestamp
+} from "https://www.gstatic.com/firebasejs/11.1.0/firebase-firestore.js";
+import { firebaseConfig } from "./assets/firebase.js";
+
+// Segunda instancia para crear PF sin cerrar sesión del admin
+let appAlta = null;
+function getAuthAlta(){
+  if(!appAlta) appAlta = initApp(firebaseConfig, "alta");
+  const { getAuth } = window.__fbAuth || {};
+  // importamos dinámicamente
+  return null; // se reemplaza abajo con import dinámico
+}
+
+// ── Estado global ─────────────────────────────────────────
+var st = {
+  usuario: null,     // {uid, nombre, rol, categorias, activo}
+  vista: "login",    // login | rutinas | seguimiento | papelera | alta-pf | config
+  cat: null,
+  tipo: "campo",
+  w: 1,
+  modalSes: null,    // sesión en edición (null=cerrado)
+  modalTipo: null,   // "nueva" | "editar" | "duplicar" | "historial" | "libre"
+  sesId: null,
+  sesiones: [],      // sesiones de cat+tipo+semana actuales
+  semanas: [],       // config de semanas
+  tempConfig: null,  // config/temporada
+  papelera: [],
+  avisoPublicado: false,
+  err: "",
+  papeConf: false
+};
+
+var CATS_TODAS = ["M12","M13","M14","M15","M16","M17","M19"];
+var SUGERENCIAS_CAMPO = ["ENTRADA EN CALOR","PARTE PRINCIPAL","VUELTA A LA CALMA"];
+var SUGERENCIAS_GYM   = ["ENTRADA EN CALOR","BLOQUE A","BLOQUE B","BLOQUE C","BLOQUE D","VUELTA A LA CALMA"];
+
+// ── Auth ──────────────────────────────────────────────────
+await setPersistence(auth, browserLocalPersistence);
+onAuthStateChanged(auth, async user => {
+  if(!user){ st.usuario=null; st.vista="login"; render(); return; }
+  const snap = await getDoc(doc(db,"usuarios",user.uid));
+  if(!snap.exists()||!snap.data().activo){ await signOut(auth); return; }
+  const d = snap.data();
+  st.usuario = { uid:user.uid, nombre:d.nombre||user.email, rol:d.rol, categorias:d.categorias||[], activo:true };
+  st.cat = st.cat || st.usuario.categorias[0] || null;
+  st.vista = "rutinas";
+  await cargarConfig();
+  await cargarSesiones();
+  render();
+});
+
+async function cargarConfig(){
+  try{
+    const s = await getDoc(doc(db,"config/temporada"));
+    if(s.exists()) st.tempConfig = s.data();
+  }catch(e){}
+}
+
+async function cargarSesiones(){
+  if(!st.cat) return;
+  try{
+    const q = query(collection(db,"sesiones"),
+      where("categoria","==",st.cat),
+      where("tipo","==",st.tipo),
+      where("semana","==",st.w),
+      where("eliminado","==",false)
+    );
+    const snap = await getDocs(q);
+    st.sesiones = snap.docs.map(d=>({id:d.id,...d.data()}));
+    st.sesiones.sort((a,b)=>a.orden-b.orden);
+  }catch(e){ console.error(e); }
+}
+
+async function cargarPapelera(){
+  if(!st.usuario) return;
+  try{
+    let q;
+    if(st.usuario.rol==="admin"){
+      q = query(collection(db,"sesiones"), where("eliminado","==",true), limit(100));
+    } else {
+      q = query(collection(db,"sesiones"),
+        where("eliminado","==",true),
+        where("categoria","in",st.usuario.categorias));
+    }
+    const snap = await getDocs(q);
+    st.papelera = snap.docs.map(d=>({id:d.id,...d.data()}));
+  }catch(e){}
+}
+
+// ── Render principal ──────────────────────────────────────
+function render(){
+  document.getElementById("app").innerHTML = vista();
+  bindEvents();
+}
+
+function vista(){
+  if(st.vista==="login") return vistaLogin();
+  return vistaHdr() + vistaContenido();
+}
+
+function vistaHdr(){
+  var nombre = st.usuario ? st.usuario.nombre : "";
+  var esAdmin = st.usuario && st.usuario.rol==="admin";
+  return '<div class="hdr-pf">'+
+    '<img src="assets/logo-casi.png" alt="">'+
+    '<div><div class="t">PF – CASI</div><div class="s">'+esc(nombre)+'</div></div>'+
+    '<div class="acciones">'+
+      '<button data-act="ver-chico" title="Ver como chico">👁 Ver</button>'+
+      (esAdmin ? '<button data-act="ir-alta">+ PF</button>' : "")+
+      (esAdmin ? '<button data-act="ir-config">⚙</button>' : "")+
+      '<button data-act="logout">Salir</button>'+
+    '</div></div>';
+}
+
+function vistaContenido(){
+  switch(st.vista){
+    case "rutinas":    return vistaRutinas();
+    case "seguimiento": return vistaSeguimiento();
+    case "papelera":   return vistaPapelera();
+    case "alta-pf":    return vistaAltaPF();
+    case "config":     return vistaConfig();
+    default:           return vistaRutinas();
+  }
+}
+
+// ── LOGIN ─────────────────────────────────────────────────
+function vistaLogin(){
+  return '<div class="login-wrap">'+
+    '<img src="assets/logo-casi.png" alt="" style="width:80px;height:80px;display:block;margin:0 auto 16px;border-radius:50%">'+
+    '<h1 class="cond">CASI Juveniles · PF</h1>'+
+    '<div class="campo"><label>Mail</label><input id="l-mail" type="email" autocomplete="email" placeholder="tu@mail.com"></div>'+
+    '<div class="campo"><label>Contraseña</label><input id="l-pass" type="password" autocomplete="current-password"></div>'+
+    '<div class="er-login" id="l-err">'+esc(st.err)+'</div>'+
+    '<button class="btn-prim" id="l-btn">Ingresar</button>'+
+    '<div style="text-align:center;margin-top:12px">'+
+      '<button class="link-txt" id="l-reset">Olvidé mi contraseña</button>'+
+    '</div>'+
+    '<div style="text-align:center;margin-top:28px;font-size:12px;color:#555">'+
+      '<a href="index.html" style="text-decoration:underline">← Volver a la vista de los chicos</a>'+
+    '</div></div>';
+}
+
+// ── RUTINAS ───────────────────────────────────────────────
+function vistaRutinas(){
+  var cats = st.usuario.rol==="admin" ? CATS_TODAS : (st.usuario.categorias||[]);
+  var semanas = generarSemanas(st.tempConfig);
+  var sem = semanas[st.w-1] || semanas[0];
+  var libreEsteTab = st.tipo==="campo" ? !!sem.libreCampo : !!sem.libreGym;
+
+  var h = '<div class="contenido">';
+  // Tab bar rutinas / seguimiento / papelera
+  h += tabBar();
+  // Selector de categoría
+  if(cats.length>1){
+    h += '<div class="tipo-bar">' +
+      cats.map(c=>'<button class="'+(st.cat===c?"on":"")+" cond"+'" data-cat="'+c+'">'+c+'</button>').join("")+
+    '</div>';
+  } else {
+    h += '<div style="padding:10px 16px 0;font-size:16px;font-weight:700">'+esc(st.cat||"")+'</div>';
+  }
+  // Selector Campo / Gimnasio
+  h += '<div class="tipo-bar" style="padding-top:4px">'+
+    '<button class="'+(st.tipo==="campo"?"on":"")+'" data-tipo="campo">Campo</button>'+
+    '<button class="'+(st.tipo==="gym"?"on":"")+'" data-tipo="gym">Gimnasio</button>'+
+  '</div>';
+  // Selector de semanas
+  h += '<div class="wk" id="wk">'+
+    semanas.map((s,i)=>'<button class="'+(st.w===s.n?"on":"")+" cond"+'" data-w="'+s.n+'">Semana '+s.n+'</button>').join("")+
+  '</div>';
+  // Opciones de semana
+  h += '<div class="semana-opt">'+
+    '<label><input type="checkbox" id="chk-libre" '+(libreEsteTab?"checked":"")+'>'+
+      (st.tipo==="campo" ? "Semana libre de campo" : "Semana libre de gimnasio")+
+    '</label>';
+  var notaActual = st.tipo==="campo" ? (sem.notaCampo||"") : (sem.notaGym||"");
+  h += '<div style="margin-top:6px;display:flex;gap:6px;align-items:center">'+
+    '<input id="nota-sem" placeholder="Nota de semana (ej: Descarga)" style="flex:1;min-height:36px;padding:4px 8px;border:1px solid #DDD;border-radius:6px;font:13px Barlow,sans-serif" value="'+esc(notaActual)+'">'+
+    '<button class="btn-prim" id="btn-guardar-sem" style="min-width:80px;min-height:36px;font-size:13px">Guardar</button>'+
+  '</div></div>';
+
+  // Acciones
+  if(st.avisoPublicado){
+    h += '<div class="aviso-pub">Los chicos lo van a ver en hasta 15 minutos.</div>';
+  }
+  h += '<div class="acciones-sem">'+
+    '<button class="primario" data-act="nueva-ses">+ Sesión</button>'+
+    '<button data-act="dia-libre">+ Día libre</button>'+
+    '<button data-act="copiar-anterior">Copiar sem. anterior</button>'+
+    (cats.length>1 ? '<button data-act="copiar-otra-cat">Copiar a otra cat.</button>' : "")+
+    '<button data-act="ir-papelera">🗑 Papelera</button>'+
+  '</div>';
+
+  // Lista de sesiones
+  if(st.sesiones.length===0){
+    h += '<div class="vacio">No hay sesiones cargadas en esta semana.<br>Usá "+ Sesión" para agregar.</div>';
+  } else {
+    st.sesiones.forEach((ses,i)=>{
+      var etq = (st.tipo==="gym"?"DÍA ":"SESIÓN ")+(ses.orden||i+1);
+      h += '<div class="ses-row">'+
+        '<div class="ses-info">'+
+          '<div class="ses-nom">'+(ses.libre?'<em style="color:#555">'+esc(etq+' · '+( ses.motivo||"Libre"))+'</em>':esc(ses.nombre||etq))+'</div>'+
+          '<div class="ses-meta">'+
+            (ses.libre?"":'<span class="'+(ses.publicado?"badge-pub":"badge-bor")+'">'+( ses.publicado?"Publicada":"Borrador")+'</span> ')+'Sem. '+ses.semana+
+          '</div>'+
+        '</div>'+
+        '<div class="ses-btns">'+
+          (ses.libre?"":'<button data-ses-edit="'+ses.id+'" title="Editar">✏</button>')+
+          (ses.libre?"":'<button data-ses-dup="'+ses.id+'" title="Duplicar">⧉</button>')+
+          '<button data-ord-up="'+i+'" title="Subir" '+(i===0?"disabled":"")+'>↑</button>'+
+          '<button data-ord-dn="'+i+'" title="Bajar" '+(i===st.sesiones.length-1?"disabled":"")+'>↓</button>'+
+          (ses.publicado&&!ses.libre ? '<button data-ses-desp="'+ses.id+'" title="Despublicar">↩</button>' : "")+
+          (!ses.publicado&&!ses.libre ? '<button data-ses-pub="'+ses.id+'" title="Publicar" style="background:#D4F0C8;border-color:#1A6B00;color:#1A6B00;font-weight:600">↑ Pub</button>' : "")+
+          '<button data-ses-del="'+ses.id+'" title="Eliminar" style="color:#A32D2D">🗑</button>'+
+        '</div>'+
+      '</div>';
+    });
+  }
+
+  h += '</div>'; // contenido
+
+  // Modal de formulario de sesión
+  if(st.modalSes!==null){
+    h += modalSesion();
+  }
+
+  return h;
+}
+
+function tabBar(){
+  return '<div class="tab-bar">'+
+    '<button class="'+(st.vista==="rutinas"?"on":"")+'" data-vista="rutinas">Rutinas</button>'+
+    '<button class="'+(st.vista==="seguimiento"?"on":"")+'" data-vista="seguimiento">Seguimiento</button>'+
+  '</div>';
+}
+
+function generarSemanas(cfg){
+  var inicio = cfg ? cfg.inicio : "2026-12-14";
+  var fin    = cfg ? cfg.fin    : "2027-02-14";
+  var sems=[], d=new Date(inicio+"T12:00:00"), f=new Date(fin+"T12:00:00"), n=1;
+  while(d<=f){
+    var lun=new Date(d); var dom=new Date(d); dom.setDate(dom.getDate()+6);
+    if(dom>f) dom=new Date(f);
+    sems.push({ n, desde:fmt(lun), hasta:fmt(dom) });
+    d.setDate(d.getDate()+7); n++;
+  }
+  return sems;
+}
+function fmt(d){ return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
+
+// ── Modal de sesión ───────────────────────────────────────
+function modalSesion(){
+  var ses = st.modalSes;
+  var esNueva = !ses.id;
+  var titulo = st.modalTipo==="libre" ? "Día libre" : (esNueva?"Nueva sesión":"Editar sesión");
+  var sugs = st.tipo==="gym" ? SUGERENCIAS_GYM : SUGERENCIAS_CAMPO;
+
+  var h = '<div class="modal-bg" id="modal-bg">'+
+    '<div class="modal">'+
+    '<div class="modal-head"><h3>'+titulo+'</h3><button data-act="cerrar-modal">✕</button></div>'+
+    '<div class="modal-body">';
+
+  if(st.modalTipo==="libre"){
+    h += '<div class="form-row"><label>Motivo</label>'+
+      '<input id="ses-motivo" value="'+esc(ses.motivo||"")+'"></div>';
+  } else {
+    // Nombre de sesión
+    h += '<div class="form-row"><label>Nombre de la sesión (opcional)</label>'+
+      '<input id="ses-nombre" maxlength="40" value="'+esc(ses.nombre||"")+'">'+
+      '<span class="ayuda">Objetivo o método principal. Por ejemplo: Pasadas, Intermitente. Si lo dejás vacío, la tarjeta se titula Sesión N / Día N.</span></div>';
+
+    // Bloques
+    var bloques = ses.bloques||[];
+    if(bloques.length===0) bloques=[{titulo:"",nota:"",ejercicios:[{nombre:"",dosis:"",nota:"",video:""}]}];
+
+    h += '<div id="bloques-wrap">';
+    bloques.forEach((b,bi)=>{
+      h += bloqueFrm(b, bi, sugs);
+    });
+    h += '</div>';
+    h += '<button data-act="add-bloque" style="min-height:40px;width:100%;border:1px dashed #AAA;background:none;border-radius:8px;font-size:14px;margin-bottom:12px">+ Bloque</button>';
+
+    // Vista previa
+    h += '<div class="preview-box"><div class="preview-label">VISTA PREVIA</div>';
+    h += renderTarjeta(ses, 0, st.tipo, true, {mostrarBoton:false, hecha:false});
+    h += '</div>';
+  }
+
+  h += '<div class="er" id="frm-err">'+esc(st.err||"")+'</div>';
+  h += '<div style="display:flex;gap:8px;margin-top:8px">'+
+    '<button class="btn-sec" data-act="cerrar-modal" style="flex:1">Cancelar</button>'+
+    '<button class="btn-prim" id="btn-guardar-ses" data-borrador="1" style="flex:1">Guardar borrador</button>'+
+    (st.modalTipo!=="libre" ? '<button class="btn-prim" id="btn-publicar-ses" style="flex:1">Publicar</button>' : "")+
+  '</div>';
+
+  h += '</div></div></div>';
+  return h;
+}
+
+function bloqueFrm(b, bi, sugs){
+  var h = '<div class="bloque-wrap" id="bloque-'+bi+'">'+
+    '<div class="bloque-head-edit">'+
+      '<div style="font-size:12px;color:#555;margin-right:4px">Bloque '+(bi+1)+'</div>'+
+      '<input class="bloque-titulo" data-bi="'+bi+'" placeholder="Título (ej: PARTE PRINCIPAL)" value="'+esc(b.titulo||"")+'">'+
+      '<button data-del-bloque="'+bi+'" style="color:#A32D2D" title="Eliminar bloque">✕</button>'+
+    '</div>'+
+    '<div class="sug-wrap" style="padding:4px 10px 0">'+
+      sugs.map(s=>'<button class="sug" data-sug-bloque="'+bi+'" data-sug="'+esc(s)+'">'+esc(s)+'</button>').join("")+
+    '</div>'+
+    '<div class="bloque-nota-edit">'+
+      '<input class="bloque-nota" data-bi="'+bi+'" placeholder="Nota del bloque (opcional)" value="'+esc(b.nota||"")+'">'+
+    '</div>'+
+    '<div class="ej-wrap" id="ejs-'+bi+'">';
+
+  (b.ejercicios||[]).forEach((e,ei)=>{
+    h += ejercicioFrm(e, bi, ei);
+  });
+
+  h += '</div>'+
+    '<button data-add-ej="'+bi+'" style="margin:0 10px 10px;min-height:34px;border:1px dashed #AAA;background:none;border-radius:6px;font-size:13px;width:calc(100% - 20px)">+ Ejercicio</button>'+
+  '</div>';
+  return h;
+}
+
+function ejercicioFrm(e, bi, ei){
+  return '<div class="ej-row" id="ej-'+bi+'-'+ei+'">'+
+    '<div class="ej-campos">'+
+      '<input class="ej-nombre" data-bi="'+bi+'" data-ei="'+ei+'" placeholder="Nombre (opcional)" value="'+esc(e.nombre||"")+'">'+
+      '<input class="ej-dosis"  data-bi="'+bi+'" data-ei="'+ei+'" placeholder="Dosis (ej: 3×10, 15′…)" value="'+esc(e.dosis||"")+'">'+
+      '<input class="ej-nota"   data-bi="'+bi+'" data-ei="'+ei+'" placeholder="Nota (opcional)" value="'+esc(e.nota||"")+'">'+
+      '<input class="ej-video"  data-bi="'+bi+'" data-ei="'+ei+'" placeholder="URL video (opcional)" value="'+esc(e.video||"")+'">'+
+    '</div>'+
+    '<button data-del-ej="'+bi+'-'+ei+'" title="Eliminar ejercicio" style="color:#A32D2D;align-self:flex-start;margin-top:2px">✕</button>'+
+  '</div>';
+}
+
+// ── Papelera ──────────────────────────────────────────────
+function vistaPapelera(){
+  var h = '<div class="contenido">'+tabBar()+'<div style="padding:12px 16px 4px"><button data-act="ir-rutinas">← Rutinas</button></div>';
+  if(st.papelera.length===0){
+    h += '<div class="vacio">La papelera está vacía.</div>';
+  } else {
+    st.papelera.forEach(ses=>{
+      var etq = (ses.tipo==="gym"?"DÍA ":"SESIÓN ")+(ses.orden||"?")+" | "+ses.categoria+" Sem."+ses.semana;
+      h += '<div class="papelera-row">'+
+        '<div class="p-info">'+
+          '<div style="font-size:15px;font-weight:600">'+esc(ses.nombre||etq)+'</div>'+
+          '<div style="font-size:12px;color:#555">'+esc(etq)+'</div>'+
+        '</div>'+
+        '<button data-restaurar="'+ses.id+'" style="min-height:34px;padding:0 12px;border-radius:7px;border:1px solid #1A6B00;color:#1A6B00;background:#D4F0C8;font-size:13px">Restaurar</button>'+
+      '</div>';
+    });
+  }
+  return h+'</div>';
+}
+
+// ── Seguimiento (versión básica para Bloque A) ────────────
+function vistaSeguimiento(){
+  return '<div class="contenido">'+tabBar()+'<div class="vacio" style="margin-top:16px"><b class="cond">Seguimiento</b>Disponible a partir del martes 15.</div></div>';
+}
+
+// ── Alta de PF (admin) ────────────────────────────────────
+function vistaAltaPF(){
+  return '<div class="contenido">'+
+    '<div style="padding:14px 16px 0;display:flex;align-items:center;gap:8px">'+
+      '<button data-act="ir-rutinas">←</button><h2 style="margin:0;font-size:20px">Alta de PF</h2>'+
+    '</div>'+
+    '<div style="padding:12px 16px">'+
+      '<div class="form-row"><label>Nombre</label><input id="pf-nombre" autocomplete="off"></div>'+
+      '<div class="form-row"><label>Mail</label><input id="pf-mail" type="email" autocomplete="off"></div>'+
+      '<div class="form-row"><label>Categorías</label>'+
+        '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:4px">'+
+          CATS_TODAS.map(c=>'<label style="display:flex;align-items:center;gap:5px;font-size:15px;cursor:pointer">'+
+            '<input type="checkbox" class="pf-cat" value="'+c+'" style="width:18px;height:18px">'+c+'</label>').join("")+
+        '</div>'+
+      '</div>'+
+      '<div class="er" id="alta-err"></div>'+
+      '<div style="font-size:12px;color:#555;margin-bottom:10px">El PF va a recibir un mail para elegir su contraseña. Avisale que revise la carpeta spam.</div>'+
+      '<button class="btn-prim" id="btn-alta-pf">Dar de alta</button>'+
+      '<div id="alta-ok" style="color:#1A6B00;font-size:14px;margin-top:8px"></div>'+
+    '</div>'+
+  '</div>';
+}
+
+// ── Config de temporada (admin) ───────────────────────────
+function vistaConfig(){
+  var cfg = st.tempConfig||{nombre:"Postemporada 2027",inicio:"2026-12-14",fin:"2027-02-14"};
+  return '<div class="contenido">'+
+    '<div style="padding:14px 16px 0;display:flex;align-items:center;gap:8px">'+
+      '<button data-act="ir-rutinas">←</button><h2 style="margin:0;font-size:20px">Temporada</h2>'+
+    '</div>'+
+    '<div style="padding:12px 16px">'+
+      '<div class="form-row"><label>Nombre</label><input id="cfg-nombre" value="'+esc(cfg.nombre||"")+'"></div>'+
+      '<div class="form-row"><label>Inicio (lunes)</label><input id="cfg-inicio" type="date" value="'+esc(cfg.inicio||"")+'"></div>'+
+      '<div class="form-row"><label>Fin</label><input id="cfg-fin" type="date" value="'+esc(cfg.fin||"")+'"></div>'+
+      '<a href="https://github.com/pf-casi/juveniles/actions/workflows/sync.yml" target="_blank" rel="noopener" class="btn-prim" style="display:block;text-align:center;text-decoration:none;padding:12px;border-radius:10px;margin:12px 0">⚡ Publicar ya (abre GitHub Actions)</a>'+
+      '<div class="er" id="cfg-err"></div>'+
+      '<button class="btn-prim" id="btn-guardar-cfg">Guardar</button>'+
+    '</div>'+
+  '</div>';
+}
+
+// ── Bind de eventos ───────────────────────────────────────
+function bindEvents(){
+  var ap = document.getElementById("app");
+
+  // Login
+  var lBtn = document.getElementById("l-btn");
+  if(lBtn) lBtn.addEventListener("click", async ()=>{
+    var mail = document.getElementById("l-mail").value.trim();
+    var pass = document.getElementById("l-pass").value;
+    document.getElementById("l-err").textContent="";
+    try{ await signInWithEmailAndPassword(auth, mail, pass); }
+    catch(e){ document.getElementById("l-err").textContent=tradErr(e.code); }
+  });
+  var lReset = document.getElementById("l-reset");
+  if(lReset) lReset.addEventListener("click", async ()=>{
+    var mail = document.getElementById("l-mail").value.trim();
+    if(!mail){document.getElementById("l-err").textContent="Ingresá tu mail primero."; return;}
+    try{ await sendPasswordResetEmail(auth,mail); document.getElementById("l-err").textContent=""; alert("Mail de recuperación enviado. Revisá tu carpeta spam."); }
+    catch(e){ document.getElementById("l-err").textContent=tradErr(e.code); }
+  });
+
+  // Guardar semana (libre + nota)
+  var btnGSem = document.getElementById("btn-guardar-sem");
+  if(btnGSem) btnGSem.addEventListener("click", async ()=>{
+    var libre = document.getElementById("chk-libre").checked;
+    var nota  = document.getElementById("nota-sem").value.trim();
+    var semId = st.cat+"_"+st.w;
+    var datos = { categoria:st.cat, n:st.w };
+    if(st.tipo==="campo"){ datos.libreCampo=libre; datos.notaCampo=nota; }
+    else                  { datos.libreGym=libre;  datos.notaGym=nota; }
+    try{
+      await setDoc(doc(db,"semanas",semId), datos, {merge:true});
+      await marcarCambio();
+      alert("Guardado.");
+    }catch(e){ alert("Error: "+e.message); }
+  });
+
+  // Formulario de sesión – cambios en inputs para actualizar vista previa
+  if(st.modalSes!==null){
+    ap.addEventListener("input", onInputModal);
+    bindModalBtns();
+  }
+
+  // Guardar sesión (borrador)
+  var btnGSes = document.getElementById("btn-guardar-ses");
+  if(btnGSes) btnGSes.addEventListener("click", ()=> guardarSesion(false));
+  var btnPSes = document.getElementById("btn-publicar-ses");
+  if(btnPSes) btnPSes.addEventListener("click", ()=> guardarSesion(true));
+
+  // Alta PF
+  var btnAlta = document.getElementById("btn-alta-pf");
+  if(btnAlta) btnAlta.addEventListener("click", altaPF);
+
+  // Config temporada
+  var btnCfg = document.getElementById("btn-guardar-cfg");
+  if(btnCfg) btnCfg.addEventListener("click", guardarConfig);
+
+  // Clicks delegados
+  ap.addEventListener("click", onClickApp);
+}
+
+function onClickApp(ev){
+  var t = ev.target.closest("[data-act],[data-cat],[data-tipo],[data-w],[data-vista],[data-ses-edit],[data-ses-dup],[data-ses-pub],[data-ses-desp],[data-ses-del],[data-restaurar],[data-add-ej],[data-del-ej],[data-add-bloque],[data-del-bloque],[data-sug-bloque],[data-ord-up],[data-ord-dn]");
+  if(!t||t.disabled) return;
+  var d = t.dataset;
+
+  if(d.act==="logout"){ signOut(auth); return; }
+  if(d.act==="ver-chico"){ window.location.href="index.html"; return; }
+  if(d.act==="ir-rutinas"){ st.vista="rutinas"; st.modalSes=null; render(); return; }
+  if(d.act==="ir-papelera"){ st.vista="papelera"; cargarPapelera().then(render); return; }
+  if(d.act==="ir-alta"){ st.vista="alta-pf"; render(); return; }
+  if(d.act==="ir-config"){ st.vista="config"; render(); return; }
+  if(d.vista){ st.vista=d.vista; if(d.vista==="papelera") cargarPapelera().then(render); else render(); return; }
+  if(d.cat){ st.cat=d.cat; st.w=1; cargarSesiones().then(render); return; }
+  if(d.tipo){ st.tipo=d.tipo; cargarSesiones().then(render); return; }
+  if(d.w){ st.w=+d.w; cargarSesiones().then(render); return; }
+
+  if(d.act==="nueva-ses"){
+    var ord = (st.sesiones.length ? Math.max(...st.sesiones.map(s=>s.orden||0))+1 : 1);
+    var propBloque = st.tipo==="gym" ? "BLOQUE A" : "";
+    st.modalSes={nombre:"",bloques:[{titulo:propBloque,nota:"",ejercicios:[{nombre:"",dosis:"",nota:"",video:""}]}],orden:ord};
+    st.modalTipo="nueva"; st.err=""; render(); return;
+  }
+  if(d.act==="dia-libre"){
+    var ord2 = (st.sesiones.length ? Math.max(...st.sesiones.map(s=>s.orden||0))+1 : 1);
+    st.modalSes={libre:true,motivo:"",orden:ord2}; st.modalTipo="libre"; st.err=""; render(); return;
+  }
+  if(d.act==="cerrar-modal"){ st.modalSes=null; render(); return; }
+  if(d.act==="add-bloque"){
+    var bl = st.modalSes.bloques||[];
+    var sigLetra = String.fromCharCode(65+bl.filter(b=>/^BLOQUE\b/i.test(b.titulo||"")).length);
+    var propTit = st.tipo==="gym" ? "BLOQUE "+sigLetra : "";
+    bl.push({titulo:propTit,nota:"",ejercicios:[{nombre:"",dosis:"",nota:"",video:""}]});
+    st.modalSes.bloques=bl; actualizarModalDesdeDOM(); render(); return;
+  }
+  if(d.addEj!=null){
+    var bi2=+d.addEj;
+    st.modalSes.bloques[bi2].ejercicios.push({nombre:"",dosis:"",nota:"",video:""});
+    actualizarModalDesdeDOM(); render(); return;
+  }
+  if(d.delEj!=null){
+    var [bii,eii]=d.delEj.split("-").map(Number);
+    var exs=st.modalSes.bloques[bii].ejercicios;
+    if(exs.length>1){ exs.splice(eii,1); actualizarModalDesdeDOM(); render(); }
+    return;
+  }
+  if(d.delBloque!=null){
+    var bix=+d.delBloque;
+    if(st.modalSes.bloques.length>1){ st.modalSes.bloques.splice(bix,1); actualizarModalDesdeDOM(); render(); }
+    return;
+  }
+  if(d.sugBloque!=null){
+    var bsug=+d.sugBloque, sug=d.sug;
+    var inp=document.querySelector('[data-bi="'+bsug+'"].bloque-titulo');
+    if(inp){ inp.value=sug; actualizarModalDesdeDOM(); }
+    return;
+  }
+
+  if(d.sesEdit){
+    var ses=st.sesiones.find(s=>s.id===d.sesEdit);
+    if(ses){ st.modalSes={...ses,bloques:JSON.parse(JSON.stringify(ses.bloques||[]))}; st.modalTipo="editar"; st.sesId=ses.id; st.err=""; render(); }
+    return;
+  }
+  if(d.sesDup){
+    var ses2=st.sesiones.find(s=>s.id===d.sesDup);
+    if(ses2){
+      var ord3=Math.max(...st.sesiones.map(s=>s.orden||0))+1;
+      st.modalSes={...ses2,id:undefined,publicado:false,bloques:JSON.parse(JSON.stringify(ses2.bloques||[])),orden:ord3};
+      st.modalTipo="nueva"; st.sesId=null; st.err=""; render();
+    }
+    return;
+  }
+  if(d.sesPub){ publicarSesion(d.sesPub,true); return; }
+  if(d.sesDesp){ publicarSesion(d.sesDesp,false); return; }
+  if(d.sesDel){ eliminarSesion(d.sesDel); return; }
+  if(d.restaurar){ restaurarSesion(d.restaurar); return; }
+
+  if(d.ordUp!=null){ reordenar(+d.ordUp,-1); return; }
+  if(d.ordDn!=null){ reordenar(+d.ordDn,+1); return; }
+
+  if(d.act==="copiar-anterior"){ copiarSemAnterior(); return; }
+  if(d.act==="copiar-otra-cat"){ copiarOtraCat(); return; }
+}
+
+function onInputModal(ev){
+  if(!ev.target.closest(".modal")) return;
+  actualizarModalDesdeDOM();
+  // Refrescar solo la vista previa
+  var prev=document.querySelector(".preview-box");
+  if(prev){
+    prev.innerHTML='<div class="preview-label">VISTA PREVIA</div>'+renderTarjeta(st.modalSes,0,st.tipo,true,{mostrarBoton:false,hecha:false});
+  }
+}
+
+function bindModalBtns(){
+  // Ya delegados en onClickApp
+}
+
+function actualizarModalDesdeDOM(){
+  if(!st.modalSes) return;
+  var nb=document.getElementById("ses-nombre"); if(nb) st.modalSes.nombre=nb.value;
+  var mot=document.getElementById("ses-motivo"); if(mot) st.modalSes.motivo=mot.value;
+  // Bloques
+  var titInputs=document.querySelectorAll(".bloque-titulo");
+  var notaInputs=document.querySelectorAll(".bloque-nota");
+  titInputs.forEach((inp,bi)=>{ if(st.modalSes.bloques[bi]) st.modalSes.bloques[bi].titulo=inp.value; });
+  notaInputs.forEach((inp,bi)=>{ if(st.modalSes.bloques[bi]) st.modalSes.bloques[bi].nota=inp.value; });
+  // Ejercicios
+  document.querySelectorAll(".ej-nombre").forEach(inp=>{
+    var bi=+inp.dataset.bi,ei=+inp.dataset.ei;
+    if(st.modalSes.bloques[bi]&&st.modalSes.bloques[bi].ejercicios[ei]) st.modalSes.bloques[bi].ejercicios[ei].nombre=inp.value;
+  });
+  document.querySelectorAll(".ej-dosis").forEach(inp=>{
+    var bi=+inp.dataset.bi,ei=+inp.dataset.ei;
+    if(st.modalSes.bloques[bi]&&st.modalSes.bloques[bi].ejercicios[ei]) st.modalSes.bloques[bi].ejercicios[ei].dosis=inp.value;
+  });
+  document.querySelectorAll(".ej-nota").forEach(inp=>{
+    var bi=+inp.dataset.bi,ei=+inp.dataset.ei;
+    if(st.modalSes.bloques[bi]&&st.modalSes.bloques[bi].ejercicios[ei]) st.modalSes.bloques[bi].ejercicios[ei].nota=inp.value;
+  });
+  document.querySelectorAll(".ej-video").forEach(inp=>{
+    var bi=+inp.dataset.bi,ei=+inp.dataset.ei;
+    if(st.modalSes.bloques[bi]&&st.modalSes.bloques[bi].ejercicios[ei]) st.modalSes.bloques[bi].ejercicios[ei].video=inp.value;
+  });
+}
+
+// ── Operaciones Firestore ─────────────────────────────────
+async function guardarSesion(publicar){
+  actualizarModalDesdeDOM();
+  var ses=st.modalSes;
+  // Validar
+  if(!ses.libre){
+    var ok=false;
+    for(var b of (ses.bloques||[])){
+      for(var e of (b.ejercicios||[])){
+        if((e.nombre||"").trim()||(e.dosis||"").trim()){ ok=true; break; }
+      }
+      if(ok) break;
+    }
+    if(!ok){ st.err="Agregá al menos un ejercicio con nombre o dosis."; render(); return; }
+    if((ses.bloques||[]).some(b=>(b.ejercicios||[]).length===0)){
+      st.err="Cada bloque necesita al menos un ejercicio."; render(); return; }
+  }
+  st.err="";
+
+  var ahora=serverTimestamp(), uid=st.usuario.uid;
+  var datos={
+    categoria:st.cat, tipo:st.tipo, semana:st.w, orden:ses.orden||1,
+    nombre:ses.nombre||"", libre:ses.libre||false, motivo:ses.motivo||"",
+    bloques:ses.bloques||[], publicado:publicar,
+    eliminado:false, actualizado:ahora, actualizadoPor:uid
+  };
+
+  try{
+    if(ses.id){
+      // Guardar versión anterior
+      var prev=await getDoc(doc(db,"sesiones",ses.id));
+      if(prev.exists()){
+        var colVer=collection(doc(db,"sesiones",ses.id),"versiones");
+        var vers=await getDocs(colVer);
+        // Mantener max 10 versiones
+        if(vers.size>=10){
+          var viejas=[...vers.docs].sort((a,b)=>a.data().guardadoEn?.toMillis()-b.data().guardadoEn?.toMillis());
+          await deleteDoc(viejas[0].ref);
+        }
+        await addDoc(colVer,{...prev.data(), guardadoEn:ahora, guardadoPor:uid});
+      }
+      await updateDoc(doc(db,"sesiones",ses.id), datos);
+    } else {
+      await addDoc(collection(db,"sesiones"), datos);
+    }
+    await marcarCambio();
+    if(publicar) st.avisoPublicado=true;
+    st.modalSes=null;
+    await cargarSesiones();
+    render();
+  }catch(e){ st.err="Error al guardar: "+e.message; render(); }
+}
+
+async function publicarSesion(id, pub){
+  try{
+    await updateDoc(doc(db,"sesiones",id),{publicado:pub,actualizado:serverTimestamp(),actualizadoPor:st.usuario.uid});
+    await marcarCambio();
+    if(pub) st.avisoPublicado=true;
+    await cargarSesiones(); render();
+  }catch(e){ alert("Error: "+e.message); }
+}
+
+async function eliminarSesion(id){
+  if(!confirm("¿Eliminar esta sesión? La podés restaurar desde la papelera.")) return;
+  try{
+    await updateDoc(doc(db,"sesiones",id),{eliminado:true,eliminadoPor:st.usuario.uid,eliminadoEn:serverTimestamp()});
+    await marcarCambio();
+    await cargarSesiones(); render();
+  }catch(e){ alert("Error: "+e.message); }
+}
+
+async function restaurarSesion(id){
+  try{
+    await updateDoc(doc(db,"sesiones",id),{eliminado:false,actualizadoPor:st.usuario.uid,actualizado:serverTimestamp()});
+    await marcarCambio();
+    await cargarPapelera(); render();
+  }catch(e){ alert("Error: "+e.message); }
+}
+
+async function reordenar(idx, dir){
+  var ses=st.sesiones, a=ses[idx], b=ses[idx+dir];
+  if(!a||!b) return;
+  var oa=a.orden||idx+1, ob=b.orden||(idx+dir+1);
+  try{
+    await updateDoc(doc(db,"sesiones",a.id),{orden:ob});
+    await updateDoc(doc(db,"sesiones",b.id),{orden:oa});
+    await cargarSesiones(); render();
+  }catch(e){ alert("Error: "+e.message); }
+}
+
+async function copiarSemAnterior(){
+  if(st.w<=1){ alert("No hay semana anterior."); return; }
+  var q=query(collection(db,"sesiones"),
+    where("categoria","==",st.cat),where("tipo","==",st.tipo),
+    where("semana","==",st.w-1),where("eliminado","==",false));
+  var snap=await getDocs(q);
+  if(snap.empty){ alert("La semana anterior no tiene sesiones."); return; }
+  var uid=st.usuario.uid;
+  for(var d of snap.docs){
+    var orig=d.data();
+    await addDoc(collection(db,"sesiones"),{...orig,semana:st.w,publicado:false,eliminado:false,actualizado:serverTimestamp(),actualizadoPor:uid,id:undefined});
+  }
+  await cargarSesiones(); render();
+}
+
+async function copiarOtraCat(){
+  var cats=st.usuario.categorias.filter(c=>c!==st.cat);
+  if(!cats.length){ alert("No tenés otra categoría asignada."); return; }
+  var dest=cats.length===1?cats[0]:prompt("¿A qué categoría copiar? ("+cats.join(", ")+")");
+  if(!dest||!cats.includes(dest)){ alert("Categoría no válida."); return; }
+  var q=query(collection(db,"sesiones"),
+    where("categoria","==",st.cat),where("tipo","==",st.tipo),
+    where("semana","==",st.w),where("eliminado","==",false));
+  var snap=await getDocs(q);
+  if(snap.empty){ alert("No hay sesiones para copiar."); return; }
+  var uid=st.usuario.uid;
+  for(var d of snap.docs){
+    var orig=d.data();
+    await addDoc(collection(db,"sesiones"),{...orig,categoria:dest,publicado:false,eliminado:false,actualizado:serverTimestamp(),actualizadoPor:uid,id:undefined});
+  }
+  alert("Sesiones copiadas a "+dest+" como borrador.");
+}
+
+async function marcarCambio(){
+  try{
+    await setDoc(doc(db,"config/estado"),{ultimoCambio:serverTimestamp()},{merge:true});
+  }catch(e){}
+}
+
+// ── Alta de PF ────────────────────────────────────────────
+async function altaPF(){
+  var nombre=document.getElementById("pf-nombre").value.trim();
+  var mail=document.getElementById("pf-mail").value.trim().toLowerCase();
+  var cats=[...document.querySelectorAll(".pf-cat:checked")].map(c=>c.value);
+  var errEl=document.getElementById("alta-err");
+  if(!nombre||!mail||!cats.length){ errEl.textContent="Completá todos los campos y elegí al menos una categoría."; return; }
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)){ errEl.textContent="Mail no válido."; return; }
+  errEl.textContent="";
+
+  // Segunda instancia para no cerrar sesión del admin
+  const { initializeApp } = await import("https://www.gstatic.com/firebasejs/11.1.0/firebase-app.js");
+  const { getAuth: getAuth2, createUserWithEmailAndPassword, sendPasswordResetEmail: spr } =
+    await import("https://www.gstatic.com/firebasejs/11.1.0/firebase-auth.js");
+
+  try{
+    var app2 = initializeApp(firebaseConfig, "alta-"+(Date.now()));
+    var auth2 = getAuth2(app2);
+    var pass = Math.random().toString(36).slice(-10)+"A1!";
+    var cred = await createUserWithEmailAndPassword(auth2, mail, pass);
+    var uid2 = cred.user.uid;
+    await spr(auth2, mail);
+    await setDoc(doc(db,"usuarios",uid2),{nombre,email:mail,rol:"profe",categorias:cats,activo:true});
+    document.getElementById("alta-ok").textContent="PF dado de alta. Se envió un mail para elegir contraseña. Si no llega en unos minutos, revisá spam.";
+    document.getElementById("pf-nombre").value="";
+    document.getElementById("pf-mail").value="";
+    document.querySelectorAll(".pf-cat").forEach(c=>c.checked=false);
+  }catch(e){
+    errEl.textContent="Error: "+(e.code==="auth/email-already-in-use"?"Ese mail ya tiene cuenta.":e.message);
+  }
+}
+
+// ── Guardar config de temporada ───────────────────────────
+async function guardarConfig(){
+  var nombre=document.getElementById("cfg-nombre").value.trim();
+  var inicio=document.getElementById("cfg-inicio").value;
+  var fin=document.getElementById("cfg-fin").value;
+  if(!nombre||!inicio||!fin){ document.getElementById("cfg-err").textContent="Completá todos los campos."; return; }
+  try{
+    await setDoc(doc(db,"config/temporada"),{nombre,inicio,fin,categorias:CATS_TODAS},{merge:true});
+    await marcarCambio();
+    st.tempConfig={nombre,inicio,fin,categorias:CATS_TODAS};
+    alert("Configuración guardada.");
+    render();
+  }catch(e){ document.getElementById("cfg-err").textContent="Error: "+e.message; }
+}
+
+// ── Helpers ───────────────────────────────────────────────
+function tradErr(code){
+  var m={
+    "auth/invalid-email":"Mail no válido.",
+    "auth/user-not-found":"No existe una cuenta con ese mail.",
+    "auth/wrong-password":"Contraseña incorrecta.",
+    "auth/invalid-credential":"Mail o contraseña incorrectos.",
+    "auth/too-many-requests":"Demasiados intentos. Esperá unos minutos.",
+    "auth/user-disabled":"Esta cuenta está desactivada."
+  };
+  return m[code]||"Error al ingresar. Verificá tus datos.";
+}
+</script>
+</body>
+</html>
