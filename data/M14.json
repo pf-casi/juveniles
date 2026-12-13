@@ -1,6 +1,6 @@
 {
   "categoria": "M14",
-  "actualizado": "2026-12-13T14:49:55.131Z",
+  "actualizado": "2026-12-13T15:07:23.827Z",
   "tablas": [],
   "semanas": [
     {
@@ -8,14 +8,14 @@
       "desde": "2026-12-14",
       "hasta": "2026-12-20",
       "libreCampo": false,
-      "notaCampo": "",
+      "notaCampo": "*Realizar una activación con consciencia y acorde a la tarea a realizar.",
       "libreGym": false,
       "notaGym": "",
       "campo": [
         {
-          "id": "ZSz4lhTs4ICMwmYsVWS8",
+          "id": "CNGh0wpesSPpSzaASJIT",
           "orden": 1,
-          "nombre": "Trote continuo",
+          "nombre": "",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -23,8 +23,8 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Trote continuo",
-                  "dosis": "12′",
+                  "nombre": "",
+                  "dosis": "Trote continuo 12 minutos.",
                   "nota": "",
                   "video": ""
                 }
@@ -33,9 +33,9 @@
           ]
         },
         {
-          "id": "lfu9OxfpzMfjZ0zLXT29",
+          "id": "6DXaz9scQh24An1iOxB6",
           "orden": 2,
-          "nombre": "Pasadas",
+          "nombre": "",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -43,9 +43,9 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "6 × 3′",
-                  "nota": "2′ de descanso por pasada",
+                  "nombre": "",
+                  "dosis": "6 pasadas de 3 minutos. 2 minutos de descanso por pasada.",
+                  "nota": "",
                   "video": ""
                 }
               ]
@@ -53,9 +53,9 @@
           ]
         },
         {
-          "id": "PiqTapYIxmi0HwTgUTSx",
+          "id": "YEUanouGKKTE0DKAyPau",
           "orden": 3,
-          "nombre": "Intermitente",
+          "nombre": "",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -63,14 +63,8 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Pasadas 20 m velocidad máxima",
-                  "dosis": "8 × 20 m",
-                  "nota": "1′ entre cada una",
-                  "video": ""
-                },
-                {
-                  "nombre": "Intermitente",
-                  "dosis": "15″ trote intenso / 45″ trote suave, hasta completar 6′ continuos",
+                  "nombre": "",
+                  "dosis": "8 pasadas de 20 metros a velocidad máxima. 1 minuto entre cada una. 15 segundos de trote intenso por 45 segundos de trote suave, hasta completar 6 minutos continuos.",
                   "nota": "",
                   "video": ""
                 }
@@ -86,14 +80,14 @@
       "desde": "2026-12-21",
       "hasta": "2026-12-27",
       "libreCampo": false,
-      "notaCampo": "",
+      "notaCampo": "*Realizar una activación con consciencia y acorde a la tarea a realizar.",
       "libreGym": false,
       "notaGym": "",
       "campo": [
         {
-          "id": "4GYLJwKxxitOPzuckN9V",
+          "id": "6v9R2M9WhX2LSOtuBXpR",
           "orden": 1,
-          "nombre": "Trote continuo",
+          "nombre": "",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -101,8 +95,8 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Trote continuo",
-                  "dosis": "15′",
+                  "nombre": "",
+                  "dosis": "Trote continuo 15 minutos.",
                   "nota": "",
                   "video": ""
                 }
@@ -111,9 +105,9 @@
           ]
         },
         {
-          "id": "EEtZiyl2iu26msI4jnVT",
+          "id": "87wpI0PCT12mBLKU2XtK",
           "orden": 2,
-          "nombre": "Pasadas",
+          "nombre": "",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -121,9 +115,9 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "3 × 6′",
-                  "nota": "Entre 2′ y 3′ de descanso por pasada",
+                  "nombre": "",
+                  "dosis": "3 pasadas de 6 minutos. Entre 2 y 3 minutos de descanso por pasada.",
+                  "nota": "",
                   "video": ""
                 }
               ]
@@ -131,9 +125,9 @@
           ]
         },
         {
-          "id": "rpr2W8B4I0OvhT1NGCiq",
+          "id": "aQaqQ1z8BOFvzkSIBQBV",
           "orden": 3,
-          "nombre": "Intermitente",
+          "nombre": "",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -141,14 +135,8 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Pasadas 25 m velocidad máxima",
-                  "dosis": "8 × 25 m",
-                  "nota": "1′30″ entre cada una",
-                  "video": ""
-                },
-                {
-                  "nombre": "Intermitente",
-                  "dosis": "20″ trote intenso / 40″ trote suave, hasta completar 6′ continuos",
+                  "nombre": "",
+                  "dosis": "8 pasadas de 25 metros a velocidad máxima. 1 minuto 30 entre cada una. 20 segundos de trote intenso por 40 segundos de trote suave, hasta completar 6 minutos continuos.",
                   "nota": "",
                   "video": ""
                 }
@@ -164,14 +152,14 @@
       "desde": "2026-12-28",
       "hasta": "2027-01-03",
       "libreCampo": false,
-      "notaCampo": "",
+      "notaCampo": "*Realizar una activación con consciencia y acorde a la tarea a realizar.",
       "libreGym": false,
       "notaGym": "",
       "campo": [
         {
-          "id": "96SQvJzkp0mXAMhPyOq4",
+          "id": "BFcfmIZiz3ipoQZex58b",
           "orden": 1,
-          "nombre": "Trote continuo",
+          "nombre": "",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -179,8 +167,8 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Trote continuo",
-                  "dosis": "2 × 9′",
+                  "nombre": "",
+                  "dosis": "Trote continuo 2 de 9 minutos.",
                   "nota": "",
                   "video": ""
                 }
@@ -189,9 +177,9 @@
           ]
         },
         {
-          "id": "6V7ss1HrUhNWa8WEk2nT",
+          "id": "eWR4v5CUCN8t8swoaNBi",
           "orden": 2,
-          "nombre": "Pasadas",
+          "nombre": "",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -199,9 +187,9 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "8 × 3′",
-                  "nota": "1′ de descanso entre pasada",
+                  "nombre": "",
+                  "dosis": "8 pasada de 3 minutos. 1 minuto de descanso entre pasada.",
+                  "nota": "",
                   "video": ""
                 }
               ]
@@ -209,9 +197,9 @@
           ]
         },
         {
-          "id": "91sqKirDGVqU93dkzGcj",
+          "id": "IvhZ6tvZRA1OkVaU8tmb",
           "orden": 3,
-          "nombre": "Intermitente",
+          "nombre": "",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -219,14 +207,8 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Pasadas 30 m velocidad máxima",
-                  "dosis": "6 × 30 m",
-                  "nota": "2′ entre cada una",
-                  "video": ""
-                },
-                {
-                  "nombre": "Intermitente",
-                  "dosis": "15″ trote intenso / 45″ trote suave, hasta completar 7′ continuos",
+                  "nombre": "",
+                  "dosis": "6 pasadas de 30 metros a velocidad máxima. 2 minutos entre cada una. 15 segundos de trote intenso por 45 segundos de trote suave, hasta completar 7 minutos continuos.",
                   "nota": "",
                   "video": ""
                 }
@@ -242,14 +224,14 @@
       "desde": "2027-01-04",
       "hasta": "2027-01-10",
       "libreCampo": false,
-      "notaCampo": "",
+      "notaCampo": "*Realizar una activación con consciencia y acorde a la tarea a realizar.",
       "libreGym": false,
       "notaGym": "",
       "campo": [
         {
-          "id": "6mvWiSNUdMNza1v1adR4",
+          "id": "eghIoJkLyC9BpPMa0cBH",
           "orden": 1,
-          "nombre": "Trote continuo",
+          "nombre": "",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -257,8 +239,8 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Trote continuo",
-                  "dosis": "18′",
+                  "nombre": "",
+                  "dosis": "Trote continuo 18 minutos.",
                   "nota": "",
                   "video": ""
                 }
@@ -267,9 +249,9 @@
           ]
         },
         {
-          "id": "5hyg3VhXhD2es0zasaSt",
+          "id": "6kcwFOWFPM7arPkQfRt2",
           "orden": 2,
-          "nombre": "Pasadas",
+          "nombre": "",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -277,9 +259,9 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "4 × 6′",
-                  "nota": "Entre 2′ y 3′ de descanso por pasada",
+                  "nombre": "",
+                  "dosis": "4 pasadas de 6 minutos. Entre 2 y 3 minutos de descanso por pasada.",
+                  "nota": "",
                   "video": ""
                 }
               ]
@@ -287,9 +269,9 @@
           ]
         },
         {
-          "id": "0ovldyOkIcmoOvttba1n",
+          "id": "09G0H6TKg3pQBJaPsNNc",
           "orden": 3,
-          "nombre": "Intermitente",
+          "nombre": "",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -297,14 +279,8 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Pasadas 35 m velocidad máxima",
-                  "dosis": "6 × 35 m",
-                  "nota": "3′ entre cada una",
-                  "video": ""
-                },
-                {
-                  "nombre": "Intermitente",
-                  "dosis": "20″ trote intenso / 40″ trote suave, hasta completar 7′ continuos",
+                  "nombre": "",
+                  "dosis": "6 pasadas de 35 metros a velocidad máxima. 3 minutos entre cada una. 20 segundos de trote intenso por 40 segundos de trote suave, hasta completar 7 minutos continuos.",
                   "nota": "",
                   "video": ""
                 }
@@ -320,14 +296,14 @@
       "desde": "2027-01-11",
       "hasta": "2027-01-17",
       "libreCampo": false,
-      "notaCampo": "",
+      "notaCampo": "*Realizar una activación con consciencia y acorde a la tarea a realizar.",
       "libreGym": false,
       "notaGym": "",
       "campo": [
         {
-          "id": "EHo2J86DFUX3V19IJ2pK",
+          "id": "OddddjmYNMMSzXj9LbpS",
           "orden": 1,
-          "nombre": "Trote continuo",
+          "nombre": "",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -335,8 +311,8 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Trote continuo",
-                  "dosis": "2 × 12′",
+                  "nombre": "",
+                  "dosis": "Trote continuo 2 de 12 minutos.",
                   "nota": "",
                   "video": ""
                 }
@@ -345,9 +321,9 @@
           ]
         },
         {
-          "id": "d0A3NXkXSBfAt4EP5vUb",
+          "id": "ON3h4Zo7hZNXOCUfPRkQ",
           "orden": 2,
-          "nombre": "Pasadas",
+          "nombre": "",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -355,15 +331,9 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "4 × 3′",
-                  "nota": "1′ de descanso entre pasada",
-                  "video": ""
-                },
-                {
-                  "nombre": "Pasadas",
-                  "dosis": "2 × 6′",
-                  "nota": "Entre 2′ y 3′ de descanso por pasada",
+                  "nombre": "",
+                  "dosis": "4 pasada de 3 minutos. 1 minuto de descanso entre pasada. 2 pasadas de 6 minutos. Entre 2 y 3 minutos de descanso por pasada.",
+                  "nota": "",
                   "video": ""
                 }
               ]
@@ -371,9 +341,9 @@
           ]
         },
         {
-          "id": "VjR7kCibDnD1AGkL0462",
+          "id": "6AoDtYQl3UJ3P6UxS5ql",
           "orden": 3,
-          "nombre": "Intermitente",
+          "nombre": "",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -381,14 +351,8 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Pasadas 40 m velocidad máxima",
-                  "dosis": "4 × 40 m",
-                  "nota": "3′ entre cada una",
-                  "video": ""
-                },
-                {
-                  "nombre": "Intermitente",
-                  "dosis": "15″ trote intenso / 45″ trote suave, hasta completar 8′ continuos",
+                  "nombre": "",
+                  "dosis": "4 pasadas de 40 metros a velocidad máxima. 3 minutos entre cada una. 15 segundos de trote intenso por 45 segundos de trote suave, hasta completar 8 minutos continuos.",
                   "nota": "",
                   "video": ""
                 }
@@ -404,14 +368,14 @@
       "desde": "2027-01-18",
       "hasta": "2027-01-24",
       "libreCampo": false,
-      "notaCampo": "",
+      "notaCampo": "*Realizar una activación con consciencia y acorde a la tarea a realizar.",
       "libreGym": false,
       "notaGym": "",
       "campo": [
         {
-          "id": "vJEEaFMkxfHPoa6KaYTM",
+          "id": "Xnp9O7LGIBwWZLdy2aaa",
           "orden": 1,
-          "nombre": "Trote continuo",
+          "nombre": "",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -419,8 +383,8 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Trote continuo",
-                  "dosis": "2 × 15′",
+                  "nombre": "",
+                  "dosis": "Trote continuo 2 de 15 minutos.",
                   "nota": "",
                   "video": ""
                 }
@@ -429,9 +393,9 @@
           ]
         },
         {
-          "id": "KVR70bdJE1HpyGpwGqxB",
+          "id": "CbDbkgoqAZf8AuqM1agl",
           "orden": 2,
-          "nombre": "Pasadas",
+          "nombre": "",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -439,15 +403,9 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "2 × 3′",
-                  "nota": "1′ de descanso entre pasada",
-                  "video": ""
-                },
-                {
-                  "nombre": "Pasadas",
-                  "dosis": "3 × 6′",
-                  "nota": "Entre 2′ y 3′ de descanso por pasada",
+                  "nombre": "",
+                  "dosis": "2 pasada de 3 minutos. 1 minuto de descanso entre pasada. 3 pasadas de 6 minutos. Entre 2 y 3 minutos de descanso por pasada.",
+                  "nota": "",
                   "video": ""
                 }
               ]
@@ -455,9 +413,9 @@
           ]
         },
         {
-          "id": "pXEdBGbJ6XvOVQHPvwHy",
+          "id": "hTbGct5PDxbec512gbJD",
           "orden": 3,
-          "nombre": "Intermitente",
+          "nombre": "",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -465,14 +423,8 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Pasadas 45 m velocidad máxima",
-                  "dosis": "4 × 45 m",
-                  "nota": "4′ entre cada una",
-                  "video": ""
-                },
-                {
-                  "nombre": "Intermitente",
-                  "dosis": "20″ trote intenso / 40″ trote suave, hasta completar 8′ continuos",
+                  "nombre": "",
+                  "dosis": "4 pasadas de 45 metros a velocidad máxima. 4 minutos entre cada una. 20 segundos de trote intenso por 40 segundos de trote suave, hasta completar 8 minutos continuos.",
                   "nota": "",
                   "video": ""
                 }
@@ -488,14 +440,14 @@
       "desde": "2027-01-25",
       "hasta": "2027-01-31",
       "libreCampo": false,
-      "notaCampo": "",
+      "notaCampo": "*Realizar una activación con consciencia y acorde a la tarea a realizar.",
       "libreGym": false,
       "notaGym": "",
       "campo": [
         {
-          "id": "WB2k0N0DWwKbW0AhSTJ1",
+          "id": "VvaFf90mvz88geTFtX3t",
           "orden": 1,
-          "nombre": "Trote continuo",
+          "nombre": "",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -503,8 +455,8 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Trote continuo",
-                  "dosis": "21′",
+                  "nombre": "",
+                  "dosis": "Trote continuo 21 minutos.",
                   "nota": "",
                   "video": ""
                 }
@@ -513,9 +465,9 @@
           ]
         },
         {
-          "id": "fmzYSd0YpFulHZz80cxd",
+          "id": "kAhPGke1UoVhpBTiMCLk",
           "orden": 2,
-          "nombre": "Pasadas",
+          "nombre": "",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -523,15 +475,9 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "1 × 3′",
-                  "nota": "1′ de descanso entre pasada",
-                  "video": ""
-                },
-                {
-                  "nombre": "Pasadas",
-                  "dosis": "4 × 6′",
-                  "nota": "Entre 2′ y 3′ de descanso por pasada",
+                  "nombre": "",
+                  "dosis": "1 pasada de 3 minutos. 1 minuto de descanso entre pasada. 4 pasadas de 6 minutos. Entre 2 y 3 minutos de descanso por pasada.",
+                  "nota": "",
                   "video": ""
                 }
               ]
@@ -539,9 +485,9 @@
           ]
         },
         {
-          "id": "PM2ruz27i83gZCw9NQPK",
+          "id": "luVEsUNwKM8dhl04dvS9",
           "orden": 3,
-          "nombre": "Intermitente",
+          "nombre": "",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -549,14 +495,8 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Pasadas 50 m velocidad máxima",
-                  "dosis": "4 × 50 m",
-                  "nota": "4′ entre cada una",
-                  "video": ""
-                },
-                {
-                  "nombre": "Intermitente",
-                  "dosis": "15″ trote intenso / 45″ trote suave, hasta completar 9′ continuos",
+                  "nombre": "",
+                  "dosis": "4 pasadas de 50 metros a velocidad máxima. 4 minutos entre cada una. 15 segundos de trote intenso por 45 segundos de trote suave, hasta completar 9 minutos continuos.",
                   "nota": "",
                   "video": ""
                 }

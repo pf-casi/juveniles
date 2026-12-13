@@ -1,7 +1,133 @@
 {
   "categoria": "M19",
-  "actualizado": "2026-12-13T14:49:55.131Z",
-  "tablas": [],
+  "actualizado": "2026-12-13T15:07:23.827Z",
+  "tablas": [
+    {
+      "tipo": "campo",
+      "titulo": "Tempo run",
+      "columnas": [
+        "Distancia",
+        "Tiempo Forwards",
+        "Tiempo Backs"
+      ],
+      "filas": [
+        [
+          "100 m",
+          "18″",
+          "16″"
+        ],
+        [
+          "150 m",
+          "28″",
+          "25″"
+        ],
+        [
+          "200 m",
+          "41″",
+          "36″"
+        ],
+        [
+          "300 m",
+          "70″",
+          "62″"
+        ],
+        [
+          "400 m",
+          "96″",
+          "85″"
+        ]
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "campo",
+      "titulo": "Fartlek · Zonas",
+      "columnas": [
+        "Zona",
+        "% Velocidad máxima"
+      ],
+      "filas": [
+        [
+          "Rápido",
+          "90%"
+        ],
+        [
+          "Ritmo",
+          "50%"
+        ],
+        [
+          "Trote",
+          "40%"
+        ],
+        [
+          "Caminata",
+          "-"
+        ]
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "campo",
+      "titulo": "Fartlek · Ciclos",
+      "columnas": [
+        "Ciclo (60″)",
+        "Rápido",
+        "Ritmo",
+        "Trote",
+        "Caminata"
+      ],
+      "filas": [
+        [
+          "A",
+          "10″",
+          "-",
+          "20″",
+          "30″"
+        ],
+        [
+          "B",
+          "10″",
+          "-",
+          "30″",
+          "20″"
+        ],
+        [
+          "C",
+          "10″",
+          "20″",
+          "30″",
+          "-"
+        ],
+        [
+          "D",
+          "15″",
+          "15″",
+          "30″",
+          "-"
+        ]
+      ],
+      "nota": ""
+    },
+    {
+      "tipo": "campo",
+      "titulo": "MIP y MAP",
+      "columnas": [
+        "",
+        ""
+      ],
+      "filas": [
+        [
+          "MIP",
+          "micropausa (pausa entre pasadas)"
+        ],
+        [
+          "MAP",
+          "macropausa (pausa entre series)"
+        ]
+      ],
+      "nota": ""
+    }
+  ],
   "semanas": [
     {
       "n": 1,
@@ -13,7 +139,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "bvKU0yQX8trFo9kSEXbP",
+          "id": "joygrYOAeK3cNv6aYP9Q",
           "orden": 1,
           "nombre": "Tempo run",
           "libre": false,
@@ -21,23 +147,24 @@
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
+              "nota": "2 series de: · MAP: 3′",
               "ejercicios": [
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "2 x 150 m (MIP: 1'30\")",
+                  "nombre": "",
+                  "dosis": "2 × 150 m (MIP: 1′30″)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "2 x 200 m (MIP: 2')",
+                  "nombre": "",
+                  "dosis": "2 × 200 m (MIP: 2′)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "1 x 300 m (MIP: 3')",
-                  "nota": "MAP: 3'",
+                  "nombre": "",
+                  "dosis": "1 × 300 m (MIP: 3′)",
+                  "nota": "",
                   "video": ""
                 }
               ]
@@ -45,9 +172,9 @@
           ]
         },
         {
-          "id": "zL0GZTyQHQaKNM3uYUhn",
+          "id": "kd6BVmHSc6Qq5NlYnl27",
           "orden": 2,
-          "nombre": "Intermitente",
+          "nombre": "Intermitentes",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -55,9 +182,9 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Intermitente",
-                  "dosis": "3 series x 8 rep (15\" trabajo / 15\" pausa, pausa entre series 3')",
-                  "nota": "m/pasada Fwd 68 / Back 71 — Metros totales Fwd 1632 / Back 1704",
+                  "nombre": "",
+                  "dosis": "Series: 3 · Repeticiones: 8 · Trabajo: 15″ · Pausa: 15″ · Pausa entre series: 3′",
+                  "nota": "m/pasada Forwards: 68 · m/pasada Backs: 71",
                   "video": ""
                 }
               ]
@@ -65,7 +192,7 @@
           ]
         },
         {
-          "id": "9sjtScx9pSdDRTwmx0vj",
+          "id": "ht9nWIGCk1gPjmz7tDRm",
           "orden": 3,
           "nombre": "Fartlek",
           "libre": false,
@@ -75,9 +202,9 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Fartlek",
-                  "dosis": "3 bloques de 6' (ciclo B), pausa entre bloques 2'",
-                  "nota": "Metros Fwd 3530 / Back 3790",
+                  "nombre": "",
+                  "dosis": "Bloques: 3 · Duración bloque: 6′ · Ciclo: B · Pausa entre bloques: 2′",
+                  "nota": "",
                   "video": ""
                 }
               ]
@@ -97,7 +224,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "WlFhPoCm9vIMDv6rhm1q",
+          "id": "TaTAOnAbni7mHoueZiXO",
           "orden": 1,
           "nombre": "Tempo run",
           "libre": false,
@@ -105,28 +232,29 @@
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
+              "nota": "1 serie de:",
               "ejercicios": [
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "4 x 100 m (MIP: 1'10\")",
+                  "nombre": "",
+                  "dosis": "4 × 100 m (MIP: 1′10″)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "2 x 150 m (MIP: 1'30\")",
+                  "nombre": "",
+                  "dosis": "2 × 150 m (MIP: 1′30″)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "2 x 200 m (MIP: 2')",
+                  "nombre": "",
+                  "dosis": "2 × 200 m (MIP: 2′)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "1 x 300 m (MIP: 3')",
+                  "nombre": "",
+                  "dosis": "1 × 300 m (MIP: 3′)",
                   "nota": "",
                   "video": ""
                 }
@@ -135,9 +263,9 @@
           ]
         },
         {
-          "id": "aU9wuKLhEEgLK8bjHm5d",
+          "id": "YensDUBU2bD1tApGgnxf",
           "orden": 2,
-          "nombre": "Intermitente",
+          "nombre": "Intermitentes",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -145,9 +273,9 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Intermitente",
-                  "dosis": "2 series x 6 rep (10\" trabajo / 20\" pausa, pausa entre series 3')",
-                  "nota": "m/pasada Fwd 55 / Back 58 — Metros totales Fwd 660 / Back 696",
+                  "nombre": "",
+                  "dosis": "Series: 2 · Repeticiones: 6 · Trabajo: 10″ · Pausa: 20″ · Pausa entre series: 3′",
+                  "nota": "m/pasada Forwards: 55 · m/pasada Backs: 58",
                   "video": ""
                 }
               ]
@@ -155,7 +283,7 @@
           ]
         },
         {
-          "id": "5CLEX3id1xseHW0o7sqj",
+          "id": "uES4qlFvJcemC4ldFFzI",
           "orden": 3,
           "nombre": "Fartlek",
           "libre": false,
@@ -165,9 +293,9 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Fartlek",
-                  "dosis": "2 bloques de 5' (ciclo A), pausa entre bloques 2'",
-                  "nota": "Metros Fwd 1780 / Back 1900",
+                  "nombre": "",
+                  "dosis": "Bloques: 2 · Duración bloque: 5′ · Ciclo: A · Pausa entre bloques: 2′",
+                  "nota": "",
                   "video": ""
                 }
               ]
@@ -187,7 +315,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "faZzC7SiQZECifkN1o46",
+          "id": "cuXRcMR6zvCbCZuCqMaJ",
           "orden": 1,
           "nombre": "Tempo run",
           "libre": false,
@@ -195,29 +323,30 @@
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
+              "nota": "2 series de: · MAP: 3′",
               "ejercicios": [
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "1 x 300 m (MIP: 3')",
+                  "nombre": "",
+                  "dosis": "1 × 300 m (MIP: 3′)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "2 x 200 m (MIP: 2')",
+                  "nombre": "",
+                  "dosis": "2 × 200 m (MIP: 2′)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "2 x 150 m (MIP: 1'30\")",
+                  "nombre": "",
+                  "dosis": "2 × 150 m (MIP: 1′30″)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "2 x 100 m (MIP: 1'10\")",
-                  "nota": "MAP: 3'",
+                  "nombre": "",
+                  "dosis": "2 × 100 m (MIP: 1′10″)",
+                  "nota": "",
                   "video": ""
                 }
               ]
@@ -225,9 +354,9 @@
           ]
         },
         {
-          "id": "09fmdt3Ndyn1tWvT593V",
+          "id": "VZVg8OASUUetpwQ9URIU",
           "orden": 2,
-          "nombre": "Intermitente",
+          "nombre": "Intermitentes",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -235,9 +364,9 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Intermitente",
-                  "dosis": "3 series x 6 rep (20\" trabajo / 20\" pausa, pausa entre series 3')",
-                  "nota": "m/pasada Fwd 90 / Back 95 — Metros totales Fwd 1620 / Back 1710",
+                  "nombre": "",
+                  "dosis": "Series: 3 · Repeticiones: 6 · Trabajo: 20″ · Pausa: 20″ · Pausa entre series: 3′",
+                  "nota": "m/pasada Forwards: 90 · m/pasada Backs: 95",
                   "video": ""
                 }
               ]
@@ -245,7 +374,7 @@
           ]
         },
         {
-          "id": "CWcl69q83xcmQez5E3qE",
+          "id": "EwJmigdmojrve4SGyfO3",
           "orden": 3,
           "nombre": "Fartlek",
           "libre": false,
@@ -255,9 +384,9 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Fartlek",
-                  "dosis": "3 bloques de 6' (ciclo B), pausa entre bloques 2'",
-                  "nota": "Metros Fwd 3530 / Back 3790",
+                  "nombre": "",
+                  "dosis": "Bloques: 3 · Duración bloque: 6′ · Ciclo: B · Pausa entre bloques: 2′",
+                  "nota": "",
                   "video": ""
                 }
               ]
@@ -277,7 +406,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "Kel7o6pWDxXC4bHGpV4F",
+          "id": "kD1vDQMZozgIiJr7M3kO",
           "orden": 1,
           "nombre": "Tempo run",
           "libre": false,
@@ -285,28 +414,29 @@
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
+              "nota": "1 serie de:",
               "ejercicios": [
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "2 x 400 m (MIP: 4')",
+                  "nombre": "",
+                  "dosis": "2 × 400 m (MIP: 4′)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "2 x 300 m (MIP: 3')",
+                  "nombre": "",
+                  "dosis": "2 × 300 m (MIP: 3′)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "3 x 200 m (MIP: 2')",
+                  "nombre": "",
+                  "dosis": "3 × 200 m (MIP: 2′)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "4 x 100 m (MIP: 1'10\")",
+                  "nombre": "",
+                  "dosis": "4 × 100 m (MIP: 1′10″)",
                   "nota": "",
                   "video": ""
                 }
@@ -315,9 +445,9 @@
           ]
         },
         {
-          "id": "KeNVIx8EMlx5HRZoir7G",
+          "id": "x2MnI6cmBCsR1UQqvg1A",
           "orden": 2,
-          "nombre": "Intermitente",
+          "nombre": "Intermitentes",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -325,9 +455,9 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Intermitente",
-                  "dosis": "3 series x 6 rep (20\" trabajo / 40\" pausa, pausa entre series 3')",
-                  "nota": "m/pasada Fwd 100 / Back 105 — Metros totales Fwd 1800 / Back 1890",
+                  "nombre": "",
+                  "dosis": "Series: 3 · Repeticiones: 6 · Trabajo: 20″ · Pausa: 40″ · Pausa entre series: 3′",
+                  "nota": "m/pasada Forwards: 100 · m/pasada Backs: 105",
                   "video": ""
                 }
               ]
@@ -335,7 +465,7 @@
           ]
         },
         {
-          "id": "FORajVkv4tLcxjA8Jb1W",
+          "id": "DygO2BPVxLLwnp95GqCk",
           "orden": 3,
           "nombre": "Fartlek",
           "libre": false,
@@ -345,9 +475,9 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Fartlek",
-                  "dosis": "4 bloques de 5' (ciclo C), pausa entre bloques 2'",
-                  "nota": "Metros Fwd 4960 / Back 5390",
+                  "nombre": "",
+                  "dosis": "Bloques: 4 · Duración bloque: 5′ · Ciclo: C · Pausa entre bloques: 2′",
+                  "nota": "",
                   "video": ""
                 }
               ]
@@ -367,7 +497,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "0NDXBhcvDrcnOze3f5QI",
+          "id": "wdNxUlXRVNXawswygCpW",
           "orden": 1,
           "nombre": "Tempo run",
           "libre": false,
@@ -375,29 +505,30 @@
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
+              "nota": "2 series de: · MAP: 3′",
               "ejercicios": [
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "2 x 300 m (MIP: 3')",
+                  "nombre": "",
+                  "dosis": "2 × 300 m (MIP: 3′)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "2 x 200 m (MIP: 2')",
+                  "nombre": "",
+                  "dosis": "2 × 200 m (MIP: 2′)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "2 x 150 m (MIP: 1'30\")",
+                  "nombre": "",
+                  "dosis": "2 × 150 m (MIP: 1′30″)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "1 x 100 m (MIP: 1'10\")",
-                  "nota": "MAP: 3'",
+                  "nombre": "",
+                  "dosis": "1 × 100 m (MIP: 1′10″)",
+                  "nota": "",
                   "video": ""
                 }
               ]
@@ -405,9 +536,9 @@
           ]
         },
         {
-          "id": "c0a7qeGj8Rd7hqrINq8z",
+          "id": "cfJby2kAO3VJfTfWpGbH",
           "orden": 2,
-          "nombre": "Intermitente",
+          "nombre": "Intermitentes",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -415,9 +546,9 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Intermitente",
-                  "dosis": "3 series x 6 rep (20\" trabajo / 10\" pausa, pausa entre series 3')",
-                  "nota": "m/pasada Fwd 85 / Back 90 — Metros totales Fwd 1530 / Back 1620",
+                  "nombre": "",
+                  "dosis": "Series: 3 · Repeticiones: 6 · Trabajo: 20″ · Pausa: 10″ · Pausa entre series: 3′",
+                  "nota": "m/pasada Forwards: 85 · m/pasada Backs: 90",
                   "video": ""
                 }
               ]
@@ -425,7 +556,7 @@
           ]
         },
         {
-          "id": "bFEPT36w8CpA5B7mFICt",
+          "id": "KApox3yLfsOdnH9SLwc5",
           "orden": 3,
           "nombre": "Fartlek",
           "libre": false,
@@ -435,9 +566,9 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Fartlek",
-                  "dosis": "4 bloques de 6' (ciclo C), pausa entre bloques 2'",
-                  "nota": "Metros Fwd 5950 / Back 6470",
+                  "nombre": "",
+                  "dosis": "Bloques: 4 · Duración bloque: 6′ · Ciclo: C · Pausa entre bloques: 2′",
+                  "nota": "",
                   "video": ""
                 }
               ]
@@ -457,7 +588,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "Tvd4o1LkKxwvXjbyey4c",
+          "id": "SDTkzAv2FxoJF9JsBl4o",
           "orden": 1,
           "nombre": "Tempo run",
           "libre": false,
@@ -465,29 +596,30 @@
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
+              "nota": "2 series de: · MAP: 3′",
               "ejercicios": [
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "1 x 400 m (MIP: 4')",
+                  "nombre": "",
+                  "dosis": "1 × 400 m (MIP: 4′)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "2 x 300 m (MIP: 3')",
+                  "nombre": "",
+                  "dosis": "2 × 300 m (MIP: 3′)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "2 x 200 m (MIP: 2')",
+                  "nombre": "",
+                  "dosis": "2 × 200 m (MIP: 2′)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "1 x 100 m (MIP: 1'10\")",
-                  "nota": "MAP: 3'",
+                  "nombre": "",
+                  "dosis": "1 × 100 m (MIP: 1′10″)",
+                  "nota": "",
                   "video": ""
                 }
               ]
@@ -495,9 +627,9 @@
           ]
         },
         {
-          "id": "P7WJ3IyguBNc1qTWvLfd",
+          "id": "wCVfvbDIy3zB08nngjTZ",
           "orden": 2,
-          "nombre": "Intermitente",
+          "nombre": "Intermitentes",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -505,9 +637,9 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Intermitente",
-                  "dosis": "3 series x 10 rep (15\" trabajo / 10\" pausa, pausa entre series 3')",
-                  "nota": "m/pasada Fwd 64 / Back 67 — Metros totales Fwd 1920 / Back 2010",
+                  "nombre": "",
+                  "dosis": "Series: 3 · Repeticiones: 10 · Trabajo: 15″ · Pausa: 10″ · Pausa entre series: 3′",
+                  "nota": "m/pasada Forwards: 64 · m/pasada Backs: 67",
                   "video": ""
                 }
               ]
@@ -515,7 +647,7 @@
           ]
         },
         {
-          "id": "hzop4x9NwH0XP6sINX8f",
+          "id": "Jji9Rl5SkGDLFyvq77Fp",
           "orden": 3,
           "nombre": "Fartlek",
           "libre": false,
@@ -525,9 +657,9 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Fartlek",
-                  "dosis": "4 bloques de 6' (ciclo C), pausa entre bloques 2'",
-                  "nota": "Metros Fwd 5950 / Back 6470",
+                  "nombre": "",
+                  "dosis": "Bloques: 4 · Duración bloque: 6′ · Ciclo: C · Pausa entre bloques: 2′",
+                  "nota": "",
                   "video": ""
                 }
               ]
@@ -547,7 +679,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "Mkb0O4PPPn4iTi7iXICJ",
+          "id": "nMDbXfRuY6tpyUclZBTX",
           "orden": 1,
           "nombre": "Tempo run",
           "libre": false,
@@ -555,23 +687,24 @@
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
+              "nota": "3 series de: · MAP: 2′",
               "ejercicios": [
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "1 x 300 m (MIP: 3')",
+                  "nombre": "",
+                  "dosis": "1 × 300 m (MIP: 3′)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "2 x 200 m (MIP: 2')",
+                  "nombre": "",
+                  "dosis": "2 × 200 m (MIP: 2′)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Pasadas",
-                  "dosis": "2 x 150 m (MIP: 1'30\")",
-                  "nota": "MAP: 2'",
+                  "nombre": "",
+                  "dosis": "2 × 150 m (MIP: 1′30″)",
+                  "nota": "",
                   "video": ""
                 }
               ]
@@ -579,9 +712,9 @@
           ]
         },
         {
-          "id": "eYeQgsJP7akhkt3y2JAt",
+          "id": "qKoBxgQrL9h6gVaJzoqs",
           "orden": 2,
-          "nombre": "Intermitente",
+          "nombre": "Intermitentes",
           "libre": false,
           "motivo": "",
           "bloques": [
@@ -589,9 +722,15 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Intermitente",
-                  "dosis": "2 series x 8 rep (15\" trabajo / 15\" pausa, pausa entre series 3')",
-                  "nota": "m/pasada Fwd 68 / Back 71 — Metros totales Fwd 1088 / Back 1136",
+                  "nombre": "",
+                  "dosis": "Series: 2 · Repeticiones: 10 · Trabajo: 10″ · Pausa: 10″ · Pausa entre series: 3′",
+                  "nota": "m/pasada Forwards: 50 · m/pasada Backs: 53",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "Series: 2 · Repeticiones: 8 · Trabajo: 15″ · Pausa: 15″ · Pausa entre series: 3′",
+                  "nota": "m/pasada Forwards: 68 · m/pasada Backs: 71",
                   "video": ""
                 }
               ]
@@ -599,7 +738,7 @@
           ]
         },
         {
-          "id": "pygYQPYslZG8nDeNcoCm",
+          "id": "Om81czAE7mtBlwB37EKF",
           "orden": 3,
           "nombre": "Fartlek",
           "libre": false,
@@ -609,9 +748,9 @@
               "titulo": "PARTE PRINCIPAL",
               "ejercicios": [
                 {
-                  "nombre": "Fartlek",
-                  "dosis": "4 bloques de 6' (ciclo D), pausa entre bloques 2'",
-                  "nota": "Metros Fwd 6340 / Back 6890",
+                  "nombre": "",
+                  "dosis": "Bloques: 4 · Duración bloque: 6′ · Ciclo: D · Pausa entre bloques: 2′",
+                  "nota": "",
                   "video": ""
                 }
               ]

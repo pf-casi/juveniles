@@ -1,7 +1,27 @@
 {
   "categoria": "M17",
-  "actualizado": "2026-12-13T14:49:55.131Z",
-  "tablas": [],
+  "actualizado": "2026-12-13T15:07:23.827Z",
+  "tablas": [
+    {
+      "tipo": "campo",
+      "titulo": "MIP y MAP",
+      "columnas": [
+        "",
+        ""
+      ],
+      "filas": [
+        [
+          "MIP",
+          "micropausa (pausa entre pasadas)"
+        ],
+        [
+          "MAP",
+          "macropausa (pausa entre series)"
+        ]
+      ],
+      "nota": ""
+    }
+  ],
   "semanas": [
     {
       "n": 1,
@@ -13,7 +33,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "YL4FfkrB8GoBzzJ7vz00",
+          "id": "9ndRNifQzECwtbSrdQJt",
           "orden": 1,
           "nombre": "Velocidad máxima",
           "libre": false,
@@ -24,39 +44,39 @@
               "ejercicios": [
                 {
                   "nombre": "March",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=gkf4699YjQA"
                 },
                 {
                   "nombre": "Ankle Dribble",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=jmGox3HQvZw"
                 },
                 {
                   "nombre": "Knee Dribble",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=LP2ZPHMaCjc"
                 },
                 {
                   "nombre": "A Skip",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=_MCDR-luwHU"
                 },
                 {
                   "nombre": "High Knee Run",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/342137975"
                 },
                 {
                   "nombre": "Straight Leg Run",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/351713926"
                 }
               ]
             },
@@ -65,77 +85,77 @@
               "ejercicios": [
                 {
                   "nombre": "Pogo Jump",
-                  "dosis": "2 x 12 (MAP: 1'30\")",
+                  "dosis": "2 × 12 (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=kM-fTtwC5eM"
                 },
                 {
                   "nombre": "Pogos Back and Forward",
-                  "dosis": "2 x 10 (MAP: 1'30\")",
+                  "dosis": "2 × 10 (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=A7Starm25pE"
                 },
                 {
                   "nombre": "Intensive Pogo Jumps",
-                  "dosis": "3 x 4 (MAP: 2')",
+                  "dosis": "3 × 4 (MAP: 2′)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=owjY6em7TyI"
                 },
                 {
                   "nombre": "High Knee Bound",
-                  "dosis": "2 x 20 m (MAP: 1'30\")",
+                  "dosis": "2 × 20 m (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/429301956"
                 },
                 {
                   "nombre": "10 mts Power 1-Leg Pogos",
-                  "dosis": "1 x c/pierna (MAP: 1'30\")",
+                  "dosis": "1 × c/pierna (MAP: 1′30″)",
+                  "nota": "",
+                  "video": "https://vimeo.com/397230992"
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS · ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 80% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 90% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 10 m al 95% (MIP: 45″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 15 m al 95% (MIP: 1′)",
                   "nota": "",
                   "video": ""
                 }
               ]
             },
             {
-              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "titulo": "SPRINTS · 100%",
               "ejercicios": [
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nombre": "",
+                  "dosis": "2 × 20 m desde 2 puntos (MIP: 2′)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 15 m al 95% (MIP: 1')",
-                  "nota": "",
-                  "video": ""
-                }
-              ]
-            },
-            {
-              "titulo": "SPRINTS - 100%",
-              "ejercicios": [
-                {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 20 m desde 2 puntos (MIP: 2')",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 20 m desde 3 puntos (MIP: 2')",
+                  "nombre": "",
+                  "dosis": "2 × 20 m desde 3 puntos (MIP: 2′)",
                   "nota": "",
                   "video": ""
                 }
@@ -144,7 +164,7 @@
           ]
         },
         {
-          "id": "xll9HYdB83xQ48R8UHMG",
+          "id": "KggCDpXuPh9xm8fqUgsa",
           "orden": 2,
           "nombre": "Aceleración",
           "libre": false,
@@ -155,39 +175,39 @@
               "ejercicios": [
                 {
                   "nombre": "Wall Drills- Piston",
-                  "dosis": "2 x 10 c/pierna",
+                  "dosis": "2 × 10 c/pierna",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/341092881"
                 },
                 {
                   "nombre": "Wall Drills- Quick Switch",
-                  "dosis": "3 x 3",
+                  "dosis": "3 × 3",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/393361197"
                 },
                 {
                   "nombre": "March",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=gkf4699YjQA"
                 },
                 {
                   "nombre": "A Skip",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=_MCDR-luwHU"
                 },
                 {
                   "nombre": "A Skip 1-Leg",
-                  "dosis": "2 x 20 m c/pierna",
+                  "dosis": "2 × 20 m c/pierna",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=eLqOBvXEZQc"
                 },
                 {
                   "nombre": "First Step",
-                  "dosis": "3 x c/pierna",
+                  "dosis": "3 × c/pierna",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=EqSrsBjdnzk"
                 }
               ]
             },
@@ -196,77 +216,77 @@
               "ejercicios": [
                 {
                   "nombre": "Forward Pogo Jump",
-                  "dosis": "2 x 12 (MAP: 1'30\")",
+                  "dosis": "2 × 12 (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=sLFo-BUvnIk"
                 },
                 {
                   "nombre": "Pogo Jump",
-                  "dosis": "2 x 10 (MAP: 1'30\")",
+                  "dosis": "2 × 10 (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=kM-fTtwC5eM"
                 },
                 {
                   "nombre": "Broad Jump",
-                  "dosis": "3 x 3 (MAP: 2')",
+                  "dosis": "3 × 3 (MAP: 2′)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=QE6dEnPAW4U"
                 },
                 {
                   "nombre": "Skater Jump Single",
-                  "dosis": "2 x 4 c/lado (MAP: 2')",
+                  "dosis": "2 × 4 c/lado (MAP: 2′)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=yP8oC_auT5w"
                 },
                 {
                   "nombre": "Sprinter Bounds",
-                  "dosis": "2 x 20 m (MAP: 1'30\")",
+                  "dosis": "2 × 20 m (MAP: 1′30″)",
+                  "nota": "",
+                  "video": "https://www.youtube.com/watch?v=bQKzKdTUGqY"
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS · ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 80% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 90% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 10 m al 95% (MIP: 45″)",
                   "nota": "",
                   "video": ""
                 }
               ]
             },
             {
-              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "titulo": "SPRINTS · 100%",
               "ejercicios": [
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nombre": "Lying Down Sprint",
+                  "dosis": "3 × 5 m (MIP: 30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=anOarSy_XFI"
                 },
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
+                  "nombre": "1/2 Kneeling Side Sprint",
+                  "dosis": "3 × 10 m (MIP: 45″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=WuXFrSHud0E"
                 },
                 {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
-                  "nota": "",
-                  "video": ""
-                }
-              ]
-            },
-            {
-              "titulo": "SPRINTS - 100%",
-              "ejercicios": [
-                {
-                  "nombre": "3 x 5 m",
-                  "dosis": "Lying Down Sprint (MIP: 30\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "3 x 10 m",
-                  "dosis": "1/2 Kneeling Side Sprint (MIP: 45\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 15 m desde 2 puntos (MIP: 1'10\")",
+                  "nombre": "",
+                  "dosis": "2 × 15 m desde 2 puntos (MIP: 1′10″)",
                   "nota": "",
                   "video": ""
                 }
@@ -275,19 +295,321 @@
           ]
         }
       ],
-      "gym": []
+      "gym": [
+        {
+          "id": "e01bLTA3h2nyAl6gxpVb",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P3 abajo",
+                  "dosis": "80% 3 × 2 85% 2 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Estocada fija zercher c/ déficit",
+                  "dosis": "RIR 1 - 6+6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Chin ups",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Twists c/ landmine",
+                  "dosis": "10+10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto rumano",
+                  "dosis": "RIR 1 - 8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press hombro c/ landmine",
+                  "dosis": "12+12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1hjm5QBXYMLCFvLa4e82",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Pecho plano",
+                  "dosis": "80% 5 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Estocada atras",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque P2",
+                  "dosis": "4 × 2 3 × 2",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo en plancha",
+                  "dosis": "6+6 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep martillo",
+                  "dosis": "12 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Tricep c/ banda",
+                  "dosis": "12 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos front c/ disco",
+                  "dosis": "12 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "N1aJlJWv0gPLNDveqTYv",
+          "orden": 3,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P1 abajo",
+                  "dosis": "75% 3 × 5",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto",
+                  "dosis": "8 × 2 5 × 2",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press 45 c/ manc",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla",
+                  "dosis": "75% 6 × 2 80% 5 × 2",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo TRX",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "NtzdVkt8rBMlbcUFZklK",
+          "orden": 4,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Dominadas",
+                  "dosis": "5 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Bulgaras",
+                  "dosis": "6+6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press hombro c/ landmine",
+                  "dosis": "10+10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque P3",
+                  "dosis": "3 × 5",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Swings",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto cajon",
+                  "dosis": "5 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "UTKWVpDARAWytyWqZuKY",
+          "orden": 5,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P2 parado",
+                  "dosis": "80% 2 × 5",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Caida + salto longitud",
+                  "dosis": "6 × 4",
+                  "nota": "Banco bajo",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla adelante",
+                  "dosis": "80% de CAR 4 × 5",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo banco 45 ISO + DIN",
+                  "dosis": "8 × 4 5″",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "FFBB",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo invertido",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Bicep + hombros",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "n": 2,
       "desde": "2026-12-21",
       "hasta": "2026-12-27",
       "libreCampo": false,
-      "notaCampo": "",
+      "notaCampo": "Descarga",
       "libreGym": false,
       "notaGym": "",
       "campo": [
         {
-          "id": "eFc9NY8Vbx0pyMyBWKcc",
+          "id": "RgDhqn8y5Ut8PAP9mtEC",
           "orden": 1,
           "nombre": "Velocidad máxima",
           "libre": false,
@@ -298,39 +620,39 @@
               "ejercicios": [
                 {
                   "nombre": "March",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=gkf4699YjQA"
                 },
                 {
                   "nombre": "Ankle Dribble",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=jmGox3HQvZw"
                 },
                 {
                   "nombre": "Knee Dribble",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=LP2ZPHMaCjc"
                 },
                 {
                   "nombre": "A Skip",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=_MCDR-luwHU"
                 },
                 {
                   "nombre": "High Knee Run",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/342137975"
                 },
                 {
                   "nombre": "Straight Leg Run",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/351713926"
                 }
               ]
             },
@@ -339,71 +661,71 @@
               "ejercicios": [
                 {
                   "nombre": "Pogo Jump",
-                  "dosis": "1 x 12",
+                  "dosis": "1 × 12",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=kM-fTtwC5eM"
                 },
                 {
                   "nombre": "Pogos Back and Forward",
-                  "dosis": "1 x 10",
+                  "dosis": "1 × 10",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=A7Starm25pE"
                 },
                 {
                   "nombre": "Intensive Pogo Jumps",
-                  "dosis": "2 x 4 (MAP: 2')",
+                  "dosis": "2 × 4 (MAP: 2′)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=owjY6em7TyI"
                 },
                 {
                   "nombre": "High Knee Bound",
-                  "dosis": "1 x 20 m",
+                  "dosis": "1 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/429301956"
                 },
                 {
                   "nombre": "10 mts Power 1-Leg Pogos",
-                  "dosis": "1 x c/pierna",
+                  "dosis": "1 × c/pierna",
+                  "nota": "",
+                  "video": "https://vimeo.com/397230992"
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS · ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 80% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 90% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 10 m al 95% (MIP: 45″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 15 m al 95% (MIP: 1′)",
                   "nota": "",
                   "video": ""
                 }
               ]
             },
             {
-              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "titulo": "SPRINTS · 100%",
               "ejercicios": [
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 15 m al 95% (MIP: 1')",
-                  "nota": "",
-                  "video": ""
-                }
-              ]
-            },
-            {
-              "titulo": "SPRINTS - 100%",
-              "ejercicios": [
-                {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 20 m desde 2 puntos (MIP: 2')",
+                  "nombre": "",
+                  "dosis": "2 × 20 m desde 2 puntos (MIP: 2′)",
                   "nota": "",
                   "video": ""
                 }
@@ -412,7 +734,7 @@
           ]
         },
         {
-          "id": "dHQHDLJLPsxhSkho4ftC",
+          "id": "elWorBDOW8oVgkl15sB7",
           "orden": 2,
           "nombre": "Aceleración",
           "libre": false,
@@ -423,39 +745,39 @@
               "ejercicios": [
                 {
                   "nombre": "Wall Drills- Piston",
-                  "dosis": "2 x 10 c/pierna",
+                  "dosis": "2 × 10 c/pierna",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/341092881"
                 },
                 {
                   "nombre": "Wall Drills- Quick Switch",
-                  "dosis": "3 x 3",
+                  "dosis": "3 × 3",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/393361197"
                 },
                 {
                   "nombre": "March",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=gkf4699YjQA"
                 },
                 {
                   "nombre": "A Skip",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=_MCDR-luwHU"
                 },
                 {
                   "nombre": "A Skip 1-Leg",
-                  "dosis": "2 x 20 m c/pierna",
+                  "dosis": "2 × 20 m c/pierna",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=eLqOBvXEZQc"
                 },
                 {
                   "nombre": "First Step",
-                  "dosis": "3 x c/pierna",
+                  "dosis": "3 × c/pierna",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=EqSrsBjdnzk"
                 }
               ]
             },
@@ -464,71 +786,71 @@
               "ejercicios": [
                 {
                   "nombre": "Forward Pogo Jump",
-                  "dosis": "1 x 12",
+                  "dosis": "1 × 12",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=sLFo-BUvnIk"
                 },
                 {
                   "nombre": "Pogo Jump",
-                  "dosis": "1 x 10",
+                  "dosis": "1 × 10",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=kM-fTtwC5eM"
                 },
                 {
                   "nombre": "Broad Jump",
-                  "dosis": "2 x 3 (MAP: 2')",
+                  "dosis": "2 × 3 (MAP: 2′)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=QE6dEnPAW4U"
                 },
                 {
                   "nombre": "Skater Jump Single",
-                  "dosis": "1 x 4 c/lado",
+                  "dosis": "1 × 4 c/lado",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=yP8oC_auT5w"
                 },
                 {
                   "nombre": "Sprinter Bounds",
-                  "dosis": "1 x 20 m",
+                  "dosis": "1 × 20 m",
+                  "nota": "",
+                  "video": "https://www.youtube.com/watch?v=bQKzKdTUGqY"
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS · ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 80% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 90% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 10 m al 95% (MIP: 45″)",
                   "nota": "",
                   "video": ""
                 }
               ]
             },
             {
-              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "titulo": "SPRINTS · 100%",
               "ejercicios": [
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nombre": "Falling 5 mts Sprint",
+                  "dosis": "3 × 5 m (MIP: 30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/394712077"
                 },
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
-                  "nota": "",
-                  "video": ""
-                }
-              ]
-            },
-            {
-              "titulo": "SPRINTS - 100%",
-              "ejercicios": [
-                {
-                  "nombre": "3 x 5 m",
-                  "dosis": "Falling 5 mts Sprint (MIP: 30\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 10 m desde 2 puntos (MIP: 45\")",
+                  "nombre": "",
+                  "dosis": "2 × 10 m desde 2 puntos (MIP: 45″)",
                   "nota": "",
                   "video": ""
                 }
@@ -537,7 +859,210 @@
           ]
         }
       ],
-      "gym": []
+      "gym": [
+        {
+          "id": "Ds35j9jvgJDuBmVox4S6",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P3 abajo",
+                  "dosis": "80% 3 × 5",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Estocada fija zercher c/ déficit",
+                  "dosis": "RIR 1 - 5+5 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Dominadas",
+                  "dosis": "RIR 1 - 4 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Twists c/ landmine",
+                  "dosis": "10+10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto rumano",
+                  "dosis": "RIR 1 - 6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press hombro c/ landmine",
+                  "dosis": "12+12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Bicep martillo",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "xysT2rcnCkeWY2dF5ySv",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque P2",
+                  "dosis": "3 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto cajon",
+                  "dosis": "5 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla",
+                  "dosis": "80% 4 × 5",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo en plancha",
+                  "dosis": "6+6 × 5",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Pecho plano",
+                  "dosis": "70% 8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo menton",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nyHoTsfgLLwGyXrSjiv3",
+          "orden": 3,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P2 parado",
+                  "dosis": "75% 3 × 5",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto",
+                  "dosis": "RIR 2 - 5 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press hombro c/ mancuernas",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Bulgaras",
+                  "dosis": "6+6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto longitud",
+                  "dosis": "5 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos lat",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eQXoz1zjVwUWPeZ6TYpa",
+          "orden": 4,
+          "nombre": "",
+          "libre": true,
+          "motivo": "Libre",
+          "bloques": []
+        },
+        {
+          "id": "wCVz7VAEfW02NwGtsMF5",
+          "orden": 5,
+          "nombre": "",
+          "libre": true,
+          "motivo": "Libre",
+          "bloques": []
+        }
+      ]
     },
     {
       "n": 3,
@@ -549,7 +1074,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "wWsInwhcASvUwtSdcFUl",
+          "id": "rb0NUvviKriG7MMnryqn",
           "orden": 1,
           "nombre": "Velocidad máxima",
           "libre": false,
@@ -560,45 +1085,45 @@
               "ejercicios": [
                 {
                   "nombre": "Ankle Dribble",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=jmGox3HQvZw"
                 },
                 {
                   "nombre": "Knee Dribble",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=LP2ZPHMaCjc"
                 },
                 {
                   "nombre": "A Skip",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=_MCDR-luwHU"
                 },
                 {
                   "nombre": "B Skip",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=Zy97yNE7WEE"
                 },
                 {
                   "nombre": "Straight Leg B Skip",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/429302228"
                 },
                 {
                   "nombre": "High Knee Butt",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/342137733"
                 },
                 {
                   "nombre": "Scissor Bounds (Straight Leg Run)",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/376229714"
                 }
               ]
             },
@@ -607,83 +1132,83 @@
               "ejercicios": [
                 {
                   "nombre": "Forward Pogo Jump",
-                  "dosis": "2 x 12 (MAP: 1'30\")",
+                  "dosis": "2 × 12 (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=sLFo-BUvnIk"
                 },
                 {
                   "nombre": "Pogos Back and Forward",
-                  "dosis": "2 x 10 (MAP: 1'30\")",
+                  "dosis": "2 × 10 (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=A7Starm25pE"
                 },
                 {
                   "nombre": "Intensive Pogo Jumps",
-                  "dosis": "3 x 5 (MAP: 2')",
+                  "dosis": "3 × 5 (MAP: 2′)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=owjY6em7TyI"
                 },
                 {
                   "nombre": "High Knee Bound",
-                  "dosis": "2 x 20 m (MAP: 1'30\")",
+                  "dosis": "2 × 20 m (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/429301956"
                 },
                 {
                   "nombre": "10 mts Power 1-Leg Pogos",
-                  "dosis": "1 x c/pierna (MAP: 1'30\")",
+                  "dosis": "1 × c/pierna (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/397230992"
                 },
                 {
                   "nombre": "Continuous Broad Jump",
-                  "dosis": "2 x 4 saltos (MAP: 2')",
+                  "dosis": "2 × 4 saltos (MAP: 2′)",
+                  "nota": "",
+                  "video": "https://www.youtube.com/watch?v=d71OFlh3m78"
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS · ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 80% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 90% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 10 m al 95% (MIP: 45″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 15 m al 95% (MIP: 1′)",
                   "nota": "",
                   "video": ""
                 }
               ]
             },
             {
-              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "titulo": "SPRINTS · 100%",
               "ejercicios": [
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nombre": "",
+                  "dosis": "2 × 20 m desde 2 puntos (MIP: 2′)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 15 m al 95% (MIP: 1')",
-                  "nota": "",
-                  "video": ""
-                }
-              ]
-            },
-            {
-              "titulo": "SPRINTS - 100%",
-              "ejercicios": [
-                {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 20 m desde 2 puntos (MIP: 2')",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 30 m desde 2 puntos (MIP: 3')",
+                  "nombre": "",
+                  "dosis": "2 × 30 m desde 2 puntos (MIP: 3′)",
                   "nota": "",
                   "video": ""
                 }
@@ -692,7 +1217,7 @@
           ]
         },
         {
-          "id": "pw2CzvQA8ilVXQJxica8",
+          "id": "SRauU0fn8qD6xHEFIzHv",
           "orden": 2,
           "nombre": "Aceleración",
           "libre": false,
@@ -703,45 +1228,45 @@
               "ejercicios": [
                 {
                   "nombre": "Wall Drills- 5 second Max Pistons",
-                  "dosis": "2 x c/pierna",
+                  "dosis": "2 × c/pierna",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/393361183"
                 },
                 {
                   "nombre": "Wall Drills- Alternating Quick Switch",
-                  "dosis": "3 x 4",
+                  "dosis": "3 × 4",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/341092997"
                 },
                 {
                   "nombre": "March Switch with Hops",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=hoNLLo3KFO8"
                 },
                 {
                   "nombre": "A Doubles",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/376311468"
                 },
                 {
                   "nombre": "Power Skips",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=EMW4y-UiAvE"
                 },
                 {
                   "nombre": "Kneeling 2 Point Stance Explosive Hip Drive",
-                  "dosis": "3 x c/pierna",
+                  "dosis": "3 × c/pierna",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/343484132"
                 },
                 {
                   "nombre": "4-Step Drill",
-                  "dosis": "3 x c/pierna",
+                  "dosis": "3 × c/pierna",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=0Ws8r8I2fFM"
                 }
               ]
             },
@@ -750,89 +1275,89 @@
               "ejercicios": [
                 {
                   "nombre": "Forward Pogo Jump",
-                  "dosis": "2 x 15 (MAP: 1'30\")",
+                  "dosis": "2 × 15 (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=sLFo-BUvnIk"
                 },
                 {
                   "nombre": "Intensive Pogo Jumps",
-                  "dosis": "3 x 5 (MAP: 2')",
+                  "dosis": "3 × 5 (MAP: 2′)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=owjY6em7TyI"
                 },
                 {
                   "nombre": "Continuous Broad Jump",
-                  "dosis": "3 x 3 saltos (MAP: 2')",
+                  "dosis": "3 × 3 saltos (MAP: 2′)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=d71OFlh3m78"
                 },
                 {
                   "nombre": "1-Leg Broad Jump",
-                  "dosis": "3 x 2 c/pierna (MAP: 2')",
+                  "dosis": "3 × 2 c/pierna (MAP: 2′)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=aS63F9Z1mpQ"
                 },
                 {
                   "nombre": "Sprinter Bounds",
-                  "dosis": "3 x 20 m (MAP: 1'30\")",
+                  "dosis": "3 × 20 m (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=bQKzKdTUGqY"
                 },
                 {
                   "nombre": "Lateral Broad Jump",
-                  "dosis": "2 x 3 c/lado (MAP: 2')",
+                  "dosis": "2 × 3 c/lado (MAP: 2′)",
+                  "nota": "",
+                  "video": "https://www.youtube.com/watch?v=_maJktgFIUE"
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS · ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 80% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 90% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 10 m al 95% (MIP: 45″)",
                   "nota": "",
                   "video": ""
                 }
               ]
             },
             {
-              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "titulo": "SPRINTS · 100%",
               "ejercicios": [
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nombre": "Knee Jump to Sprint",
+                  "dosis": "3 × 5 m (MIP: 30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=xxr-b2aMmWg"
                 },
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
+                  "nombre": "Drop to Sprint",
+                  "dosis": "3 × 10 m (MIP: 45″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=2QFjhIkwyjk"
                 },
                 {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
+                  "nombre": "1/2 Kneeling Side Sprint",
+                  "dosis": "2 × 10 m (MIP: 45″)",
                   "nota": "",
-                  "video": ""
-                }
-              ]
-            },
-            {
-              "titulo": "SPRINTS - 100%",
-              "ejercicios": [
-                {
-                  "nombre": "3 x 5 m",
-                  "dosis": "Knee Jump to Sprint (MIP: 30\")",
-                  "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=WuXFrSHud0E"
                 },
                 {
-                  "nombre": "3 x 10 m",
-                  "dosis": "Drop to Sprint (MIP: 45\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "2 x 10 m",
-                  "dosis": "1/2 Kneeling Side Sprint (MIP: 45\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 15 m desde 2 puntos (MIP: 1'10\")",
+                  "nombre": "",
+                  "dosis": "2 × 15 m desde 2 puntos (MIP: 1′10″)",
                   "nota": "",
                   "video": ""
                 }
@@ -841,7 +1366,210 @@
           ]
         }
       ],
-      "gym": []
+      "gym": [
+        {
+          "id": "yZjwz3RfZoaKS7o4wwoQ",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P3 abajo",
+                  "dosis": "85% 2 × 5",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Estocada fija zercher c/ déficit",
+                  "dosis": "RIR 1 - 4+4 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Dominadas",
+                  "dosis": "RIR 1 - 3 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Twists c/ landmine",
+                  "dosis": "12+12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto rumano",
+                  "dosis": "RIR 1 - 5 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press hombro c/ landmine",
+                  "dosis": "12+12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Bicep martillo",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "3aqfUFaB2WxhsrBLGaup",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque P2",
+                  "dosis": "3 × 3 2 × 2",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto cajon",
+                  "dosis": "5 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla",
+                  "dosis": "80% 4 × 2 85% 2 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo en plancha",
+                  "dosis": "6+6 × 5",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Pecho plano",
+                  "dosis": "70% 8 × 2 80% 5 × 2",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo menton",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "8adUMbIrdd8rFDlGSa2K",
+          "orden": 3,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P2 parado",
+                  "dosis": "80% 3 × 5",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto",
+                  "dosis": "RIR 1 - 5 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press hombro c/ mancuernas",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Bulgaras",
+                  "dosis": "5+5 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto longitud",
+                  "dosis": "5 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos lat",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "MJdPnpSBo1zWofDMv9Zv",
+          "orden": 4,
+          "nombre": "",
+          "libre": true,
+          "motivo": "Libre",
+          "bloques": []
+        },
+        {
+          "id": "YPHLMiQMXVeaWeBIPbGu",
+          "orden": 5,
+          "nombre": "",
+          "libre": true,
+          "motivo": "Libre",
+          "bloques": []
+        }
+      ]
     },
     {
       "n": 4,
@@ -853,7 +1581,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "XHp2pS8fH92sorkBgO2e",
+          "id": "XG0ukjqjB8UMJ8M6JfQw",
           "orden": 1,
           "nombre": "Velocidad máxima",
           "libre": false,
@@ -864,45 +1592,45 @@
               "ejercicios": [
                 {
                   "nombre": "Ankle Dribble",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=jmGox3HQvZw"
                 },
                 {
                   "nombre": "Knee Dribble",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=LP2ZPHMaCjc"
                 },
                 {
                   "nombre": "A Skip",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=_MCDR-luwHU"
                 },
                 {
                   "nombre": "B Skip",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=Zy97yNE7WEE"
                 },
                 {
                   "nombre": "Straight Leg B Skip",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/429302228"
                 },
                 {
                   "nombre": "High Knee Butt",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/342137733"
                 },
                 {
                   "nombre": "Scissor Bounds (Straight Leg Run)",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/376229714"
                 }
               ]
             },
@@ -911,83 +1639,83 @@
               "ejercicios": [
                 {
                   "nombre": "Forward Pogo Jump",
-                  "dosis": "2 x 12 (MAP: 1'30\")",
+                  "dosis": "2 × 12 (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=sLFo-BUvnIk"
                 },
                 {
                   "nombre": "Pogos Back and Forward",
-                  "dosis": "2 x 10 (MAP: 1'30\")",
+                  "dosis": "2 × 10 (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=A7Starm25pE"
                 },
                 {
                   "nombre": "Intensive Pogo Jumps",
-                  "dosis": "3 x 5 (MAP: 2')",
+                  "dosis": "3 × 5 (MAP: 2′)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=owjY6em7TyI"
                 },
                 {
                   "nombre": "High Knee Bound",
-                  "dosis": "2 x 20 m (MAP: 1'30\")",
+                  "dosis": "2 × 20 m (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/429301956"
                 },
                 {
                   "nombre": "10 mts Power 1-Leg Pogos",
-                  "dosis": "1 x c/pierna (MAP: 1'30\")",
+                  "dosis": "1 × c/pierna (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/397230992"
                 },
                 {
                   "nombre": "Continuous Broad Jump",
-                  "dosis": "2 x 4 saltos (MAP: 2')",
+                  "dosis": "2 × 4 saltos (MAP: 2′)",
+                  "nota": "",
+                  "video": "https://www.youtube.com/watch?v=d71OFlh3m78"
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS · ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 80% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 90% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 10 m al 95% (MIP: 45″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 15 m al 95% (MIP: 1′)",
                   "nota": "",
                   "video": ""
                 }
               ]
             },
             {
-              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "titulo": "SPRINTS · 100%",
               "ejercicios": [
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nombre": "",
+                  "dosis": "2 × 30 m desde 2 puntos (MIP: 3′)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 15 m al 95% (MIP: 1')",
-                  "nota": "",
-                  "video": ""
-                }
-              ]
-            },
-            {
-              "titulo": "SPRINTS - 100%",
-              "ejercicios": [
-                {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 30 m desde 2 puntos (MIP: 3')",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "2 x lanzado 10 + 20 m (MIP: 3')",
+                  "nombre": "",
+                  "dosis": "2 x lanzado 10 + 20 m (MIP: 3′)",
                   "nota": "",
                   "video": ""
                 }
@@ -996,7 +1724,7 @@
           ]
         },
         {
-          "id": "eajt3009WbVXDuMi68FH",
+          "id": "JURiesZjuS2mXnDFbz6K",
           "orden": 2,
           "nombre": "Aceleración",
           "libre": false,
@@ -1007,45 +1735,45 @@
               "ejercicios": [
                 {
                   "nombre": "Wall Drills- 5 second Max Pistons",
-                  "dosis": "2 x c/pierna",
+                  "dosis": "2 × c/pierna",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/393361183"
                 },
                 {
                   "nombre": "Wall Drills- Alternating Quick Switch",
-                  "dosis": "3 x 4",
+                  "dosis": "3 × 4",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/341092997"
                 },
                 {
                   "nombre": "March Switch with Hops",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=hoNLLo3KFO8"
                 },
                 {
                   "nombre": "A Doubles",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/376311468"
                 },
                 {
                   "nombre": "Power Skips",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=EMW4y-UiAvE"
                 },
                 {
                   "nombre": "Kneeling 2 Point Stance Explosive Hip Drive",
-                  "dosis": "3 x c/pierna",
+                  "dosis": "3 × c/pierna",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/343484132"
                 },
                 {
                   "nombre": "4-Step Drill",
-                  "dosis": "3 x c/pierna",
+                  "dosis": "3 × c/pierna",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=0Ws8r8I2fFM"
                 }
               ]
             },
@@ -1054,89 +1782,89 @@
               "ejercicios": [
                 {
                   "nombre": "Forward Pogo Jump",
-                  "dosis": "2 x 15 (MAP: 1'30\")",
+                  "dosis": "2 × 15 (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=sLFo-BUvnIk"
                 },
                 {
                   "nombre": "Intensive Pogo Jumps",
-                  "dosis": "3 x 5 (MAP: 2')",
+                  "dosis": "3 × 5 (MAP: 2′)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=owjY6em7TyI"
                 },
                 {
                   "nombre": "Continuous Broad Jump",
-                  "dosis": "3 x 3 saltos (MAP: 2')",
+                  "dosis": "3 × 3 saltos (MAP: 2′)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=d71OFlh3m78"
                 },
                 {
                   "nombre": "1-Leg Broad Jump",
-                  "dosis": "3 x 2 c/pierna (MAP: 2')",
+                  "dosis": "3 × 2 c/pierna (MAP: 2′)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=aS63F9Z1mpQ"
                 },
                 {
                   "nombre": "Sprinter Bounds",
-                  "dosis": "3 x 20 m (MAP: 1'30\")",
+                  "dosis": "3 × 20 m (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=bQKzKdTUGqY"
                 },
                 {
                   "nombre": "Lateral Broad Jump",
-                  "dosis": "2 x 3 c/lado (MAP: 2')",
+                  "dosis": "2 × 3 c/lado (MAP: 2′)",
+                  "nota": "",
+                  "video": "https://www.youtube.com/watch?v=_maJktgFIUE"
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS · ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 80% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 90% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 10 m al 95% (MIP: 45″)",
                   "nota": "",
                   "video": ""
                 }
               ]
             },
             {
-              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "titulo": "SPRINTS · 100%",
               "ejercicios": [
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nombre": "Lying Down Sprint",
+                  "dosis": "4 × 5 m (MIP: 30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=anOarSy_XFI"
                 },
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
+                  "nombre": "1/2 Kneeling Side Sprint",
+                  "dosis": "3 × 10 m (MIP: 45″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=WuXFrSHud0E"
                 },
                 {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
+                  "nombre": "Pogos to Sprint",
+                  "dosis": "3 × 10 m (MIP: 45″)",
                   "nota": "",
-                  "video": ""
-                }
-              ]
-            },
-            {
-              "titulo": "SPRINTS - 100%",
-              "ejercicios": [
-                {
-                  "nombre": "4 x 5 m",
-                  "dosis": "Lying Down Sprint (MIP: 30\")",
-                  "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/397773121"
                 },
                 {
-                  "nombre": "3 x 10 m",
-                  "dosis": "1/2 Kneeling Side Sprint (MIP: 45\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "3 x 10 m",
-                  "dosis": "Pogos to Sprint (MIP: 45\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 15 m desde 2 puntos (MIP: 1'10\")",
+                  "nombre": "",
+                  "dosis": "2 × 15 m desde 2 puntos (MIP: 1′10″)",
                   "nota": "",
                   "video": ""
                 }
@@ -1145,7 +1873,324 @@
           ]
         }
       ],
-      "gym": []
+      "gym": [
+        {
+          "id": "AUruVmagLt3EUXW8fVt6",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Estocada fija zercher en deficit",
+                  "dosis": "RIR 2 - 5+5 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo invertido",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "PM B stance c/ barra",
+                  "dosis": "RIR 2 - 6+6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "FFBB",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque P3",
+                  "dosis": "3 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto cajon",
+                  "dosis": "6 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Vuelos lat",
+                  "dosis": "10 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Oso + levanto brazo",
+                  "dosis": "8+8 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fsFwYAjWfkmsbty1wfgM",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P2",
+                  "dosis": "65% 4 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla",
+                  "dosis": "70% 5 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Dominadas",
+                  "dosis": "5 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto",
+                  "dosis": "RIR 2 - 6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pecho plano",
+                  "dosis": "70% 6 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep martillo",
+                  "dosis": "10 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Tricep c/ banda",
+                  "dosis": "10 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Plancha copenague",
+                  "dosis": "15″+15″ × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hyF1lKrv6Gn8UbCw7Nj4",
+          "orden": 3,
+          "nombre": "",
+          "libre": true,
+          "motivo": "Libre",
+          "bloques": []
+        },
+        {
+          "id": "MGfmjTTZNc59HKJNCJ1b",
+          "orden": 4,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Press hombro sentado",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sub banco",
+                  "dosis": "6+6 × 4",
+                  "nota": "Usar 3 discos de 25 apilados como banco",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Remo banco 45 ISO + DIN",
+                  "dosis": "6 × 4 5″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "PM 1 pie c/ 2 manc",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque C3",
+                  "dosis": "3 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto longitud",
+                  "dosis": "6 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Remo menton",
+                  "dosis": "10 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Plancha lat estrella",
+                  "dosis": "20″+20″ × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "G9QR9UVf9GlqYfOH0CAm",
+          "orden": 5,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P3 parado",
+                  "dosis": "70% 3 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla adelante",
+                  "dosis": "RIR 2 - 6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Chin ups",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto sumo",
+                  "dosis": "RIR 2 - 6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press 45 c/ mancuernas",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Vuelos posteriores banco 45",
+                  "dosis": "10 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Bicep + hombros",
+                  "dosis": "10 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Plancha baja",
+                  "dosis": "40″ × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "n": 5,
@@ -1157,7 +2202,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "8BvVc3r4YTuPfZA2vAZD",
+          "id": "kplX3TnVs8Km6T70D1pG",
           "orden": 1,
           "nombre": "Velocidad máxima",
           "libre": false,
@@ -1168,45 +2213,45 @@
               "ejercicios": [
                 {
                   "nombre": "Ankle Dribble",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=jmGox3HQvZw"
                 },
                 {
                   "nombre": "Knee Dribble",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=LP2ZPHMaCjc"
                 },
                 {
                   "nombre": "A Skip",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=_MCDR-luwHU"
                 },
                 {
                   "nombre": "B Skip",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=Zy97yNE7WEE"
                 },
                 {
                   "nombre": "Straight Leg B Skip",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/429302228"
                 },
                 {
                   "nombre": "High Knee Butt",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/342137733"
                 },
                 {
                   "nombre": "Scissor Bounds (Straight Leg Run)",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/376229714"
                 }
               ]
             },
@@ -1215,89 +2260,89 @@
               "ejercicios": [
                 {
                   "nombre": "Forward Pogo Jump",
-                  "dosis": "2 x 12 (MAP: 1'30\")",
+                  "dosis": "2 × 12 (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=sLFo-BUvnIk"
                 },
                 {
                   "nombre": "Pogos Back and Forward",
-                  "dosis": "2 x 10 (MAP: 1'30\")",
+                  "dosis": "2 × 10 (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=A7Starm25pE"
                 },
                 {
                   "nombre": "Intensive Pogo Jumps",
-                  "dosis": "3 x 5 (MAP: 2')",
+                  "dosis": "3 × 5 (MAP: 2′)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=owjY6em7TyI"
                 },
                 {
                   "nombre": "High Knee Bound",
-                  "dosis": "2 x 20 m (MAP: 1'30\")",
+                  "dosis": "2 × 20 m (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/429301956"
                 },
                 {
                   "nombre": "10 mts Power 1-Leg Pogos",
-                  "dosis": "1 x c/pierna (MAP: 1'30\")",
+                  "dosis": "1 × c/pierna (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/397230992"
                 },
                 {
                   "nombre": "Continuous Broad Jump",
-                  "dosis": "2 x 4 saltos (MAP: 2')",
+                  "dosis": "2 × 4 saltos (MAP: 2′)",
+                  "nota": "",
+                  "video": "https://www.youtube.com/watch?v=d71OFlh3m78"
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS · ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 80% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 90% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 10 m al 95% (MIP: 45″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 15 m al 95% (MIP: 1′)",
                   "nota": "",
                   "video": ""
                 }
               ]
             },
             {
-              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "titulo": "SPRINTS · 100%",
               "ejercicios": [
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nombre": "",
+                  "dosis": "1 × 20 m desde 2 puntos (MIP: 2′)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
+                  "nombre": "",
+                  "dosis": "2 × 30 m desde 2 puntos (MIP: 3′)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 15 m al 95% (MIP: 1')",
-                  "nota": "",
-                  "video": ""
-                }
-              ]
-            },
-            {
-              "titulo": "SPRINTS - 100%",
-              "ejercicios": [
-                {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 20 m desde 2 puntos (MIP: 2')",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 30 m desde 2 puntos (MIP: 3')",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 40 m desde 2 puntos (MIP: 4')",
+                  "nombre": "",
+                  "dosis": "1 × 40 m desde 2 puntos (MIP: 4′)",
                   "nota": "",
                   "video": ""
                 }
@@ -1306,7 +2351,7 @@
           ]
         },
         {
-          "id": "219bY4nhVxcwmsF6w6q0",
+          "id": "h70sac2nswYn49lvkjSD",
           "orden": 2,
           "nombre": "Aceleración",
           "libre": false,
@@ -1317,45 +2362,45 @@
               "ejercicios": [
                 {
                   "nombre": "Wall Drills- 5 second Max Pistons",
-                  "dosis": "2 x c/pierna",
+                  "dosis": "2 × c/pierna",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/393361183"
                 },
                 {
                   "nombre": "Wall Drills- Alternating Quick Switch",
-                  "dosis": "3 x 4",
+                  "dosis": "3 × 4",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/341092997"
                 },
                 {
                   "nombre": "March Switch with Hops",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=hoNLLo3KFO8"
                 },
                 {
                   "nombre": "A Doubles",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/376311468"
                 },
                 {
                   "nombre": "Power Skips",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=EMW4y-UiAvE"
                 },
                 {
                   "nombre": "Kneeling 2 Point Stance Explosive Hip Drive",
-                  "dosis": "3 x c/pierna",
+                  "dosis": "3 × c/pierna",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/343484132"
                 },
                 {
                   "nombre": "4-Step Drill",
-                  "dosis": "3 x c/pierna",
+                  "dosis": "3 × c/pierna",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=0Ws8r8I2fFM"
                 }
               ]
             },
@@ -1364,89 +2409,407 @@
               "ejercicios": [
                 {
                   "nombre": "Forward Pogo Jump",
-                  "dosis": "2 x 15 (MAP: 1'30\")",
+                  "dosis": "2 × 15 (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=sLFo-BUvnIk"
                 },
                 {
                   "nombre": "Intensive Pogo Jumps",
-                  "dosis": "3 x 5 (MAP: 2')",
+                  "dosis": "3 × 5 (MAP: 2′)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=owjY6em7TyI"
                 },
                 {
                   "nombre": "Continuous Broad Jump",
-                  "dosis": "3 x 3 saltos (MAP: 2')",
+                  "dosis": "3 × 3 saltos (MAP: 2′)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=d71OFlh3m78"
                 },
                 {
                   "nombre": "1-Leg Broad Jump",
-                  "dosis": "3 x 2 c/pierna (MAP: 2')",
+                  "dosis": "3 × 2 c/pierna (MAP: 2′)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=aS63F9Z1mpQ"
                 },
                 {
                   "nombre": "Sprinter Bounds",
-                  "dosis": "3 x 20 m (MAP: 1'30\")",
+                  "dosis": "3 × 20 m (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=bQKzKdTUGqY"
                 },
                 {
                   "nombre": "Lateral Broad Jump",
-                  "dosis": "2 x 3 c/lado (MAP: 2')",
+                  "dosis": "2 × 3 c/lado (MAP: 2′)",
+                  "nota": "",
+                  "video": "https://www.youtube.com/watch?v=_maJktgFIUE"
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS · ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 80% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 90% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 10 m al 95% (MIP: 45″)",
                   "nota": "",
                   "video": ""
                 }
               ]
             },
             {
-              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "titulo": "SPRINTS · 100%",
               "ejercicios": [
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nombre": "Falling 5 mts Sprint",
+                  "dosis": "3 × 5 m (MIP: 30″)",
+                  "nota": "",
+                  "video": "https://vimeo.com/394712077"
+                },
+                {
+                  "nombre": "Drop to Sprint",
+                  "dosis": "3 × 10 m (MIP: 45″)",
+                  "nota": "",
+                  "video": "https://www.youtube.com/watch?v=2QFjhIkwyjk"
+                },
+                {
+                  "nombre": "Pogo Jump to Sprint",
+                  "dosis": "3 × 10 m (MIP: 45″)",
+                  "nota": "",
+                  "video": "https://vimeo.com/376311598"
+                },
+                {
+                  "nombre": "1/2 Kneeling Skater Jump to Hold to Sprint",
+                  "dosis": "3 × 15 m (MIP: 1′10″)",
+                  "nota": "",
+                  "video": "https://vimeo.com/376229505"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gym": [
+        {
+          "id": "Y5eZzcGjV3xarLgakBce",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Estocada fija zercher en deficit",
+                  "dosis": "RIR 2 - 6+6 × 4",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
+                  "nombre": "Remo invertido",
+                  "dosis": "10 × 4",
                   "nota": "",
                   "video": ""
                 }
               ]
             },
             {
-              "titulo": "SPRINTS - 100%",
+              "titulo": "BLOQUE B",
               "ejercicios": [
                 {
-                  "nombre": "3 x 5 m",
-                  "dosis": "Falling 5 mts Sprint (MIP: 30\")",
+                  "nombre": "PM B stance c/ barra",
+                  "dosis": "RIR 2 - 8+8 × 4",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "3 x 10 m",
-                  "dosis": "Drop to Sprint (MIP: 45\")",
+                  "nombre": "FFBB",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque P3",
+                  "dosis": "3 × 4",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "3 x 10 m",
-                  "dosis": "Pogo Jump to Sprint (MIP: 45\")",
+                  "nombre": "Salto cajon",
+                  "dosis": "5 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Vuelos lat",
+                  "dosis": "12 × 3",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "3 x 15 m",
-                  "dosis": "1/2 Kneeling Skater Jump to Hold to Sprint (MIP: 1'10\")",
+                  "nombre": "Oso + levanto brazo",
+                  "dosis": "10+10 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "NmcpajIyTds8ZnQZWqLB",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P2",
+                  "dosis": "75% 3 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla",
+                  "dosis": "75% 6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Dominadas",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto",
+                  "dosis": "RIR 2 - 6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pecho plano",
+                  "dosis": "70% 8 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep martillo",
+                  "dosis": "12 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Tricep c/ banda",
+                  "dosis": "12 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Plancha copenague",
+                  "dosis": "20″+20″ × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "7Xuiohp273hEzj4QRwVr",
+          "orden": 3,
+          "nombre": "",
+          "libre": true,
+          "motivo": "Libre",
+          "bloques": []
+        },
+        {
+          "id": "HH0wmbtSH9jZb2fIJJy8",
+          "orden": 4,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Press hombro sentado",
+                  "dosis": "10 × 2 8 × 2",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sub banco",
+                  "dosis": "8+8 × 4",
+                  "nota": "Usar 3 discos de 25 apilados como banco",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Remo banco 45 ISO + DIN",
+                  "dosis": "7 × 4 5″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "PM 1 pie c/ 2 manc",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque C3",
+                  "dosis": "3 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto longitud",
+                  "dosis": "5 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Remo menton",
+                  "dosis": "12 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Plancha lat estrella",
+                  "dosis": "25″+25″ × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eXPtbGe5ukSPe51alitU",
+          "orden": 5,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P3 parado",
+                  "dosis": "75% 2 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla adelante",
+                  "dosis": "RIR 2 - 8 × 2 / RIR 2 - 6 × 2",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Chin ups",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto sumo",
+                  "dosis": "RIR 2 - 8 × 2 / RIR 2 - 6 × 2",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press 45 c/ mancuernas",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Vuelos posteriores banco 45",
+                  "dosis": "12 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Bicep + hombros",
+                  "dosis": "12 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Plancha baja",
+                  "dosis": "50″ × 3",
                   "nota": "",
                   "video": ""
                 }
@@ -1454,8 +2817,7 @@
             }
           ]
         }
-      ],
-      "gym": []
+      ]
     },
     {
       "n": 6,
@@ -1467,7 +2829,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "pxbSb8F1dAFL71D9d5y1",
+          "id": "bHN6i91hrkazwBsYMFIO",
           "orden": 1,
           "nombre": "Velocidad máxima",
           "libre": false,
@@ -1478,45 +2840,45 @@
               "ejercicios": [
                 {
                   "nombre": "Ankle Dribble",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=jmGox3HQvZw"
                 },
                 {
                   "nombre": "Knee Dribble",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=LP2ZPHMaCjc"
                 },
                 {
                   "nombre": "Double Quick Switch",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/429301858"
                 },
                 {
                   "nombre": "A Skip + B Skip",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/376563911"
                 },
                 {
                   "nombre": "Scissor Bounds to Hamstring Kicks",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/384410642"
                 },
                 {
                   "nombre": "Short & Long Scissor Bounds",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/382678565"
                 },
                 {
                   "nombre": "Progressive Sprint",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=OX7p6QlwAA8"
                 }
               ]
             },
@@ -1525,83 +2887,83 @@
               "ejercicios": [
                 {
                   "nombre": "Pogo Jump",
-                  "dosis": "2 x 15 (MAP: 1'30\")",
+                  "dosis": "2 × 15 (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=kM-fTtwC5eM"
                 },
                 {
                   "nombre": "Pogos Back and Forward",
-                  "dosis": "2 x 12 (MAP: 1'30\")",
+                  "dosis": "2 × 12 (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=A7Starm25pE"
                 },
                 {
                   "nombre": "Intensive Pogo Jumps",
-                  "dosis": "4 x 5 (MAP: 2')",
+                  "dosis": "4 × 5 (MAP: 2′)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=owjY6em7TyI"
                 },
                 {
                   "nombre": "1-Leg Bounding",
-                  "dosis": "2 x 20 m (MAP: 1'30\")",
+                  "dosis": "2 × 20 m (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=m_w_aekO8qA"
                 },
                 {
                   "nombre": "10 mts Power 1-Leg Pogos",
-                  "dosis": "1 x c/pierna (MAP: 1'30\")",
+                  "dosis": "1 × c/pierna (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/397230992"
                 },
                 {
                   "nombre": "Multiple Forward 1-Leg Jump",
-                  "dosis": "2 x 4 c/pierna (MAP: 2')",
+                  "dosis": "2 × 4 c/pierna (MAP: 2′)",
+                  "nota": "",
+                  "video": "https://www.youtube.com/watch?v=ZuLdq1T8Bt8"
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS · ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 80% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 90% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 10 m al 95% (MIP: 45″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 15 m al 95% (MIP: 1′)",
                   "nota": "",
                   "video": ""
                 }
               ]
             },
             {
-              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "titulo": "SPRINTS · 100%",
               "ejercicios": [
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nombre": "",
+                  "dosis": "3 x lanzado 10 + 20 m (MIP: 3′)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 15 m al 95% (MIP: 1')",
-                  "nota": "",
-                  "video": ""
-                }
-              ]
-            },
-            {
-              "titulo": "SPRINTS - 100%",
-              "ejercicios": [
-                {
-                  "nombre": "Sprint",
-                  "dosis": "3 x lanzado 10 + 20 m (MIP: 3')",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 30 m desde 3 puntos (MIP: 3')",
+                  "nombre": "",
+                  "dosis": "1 × 30 m desde 3 puntos (MIP: 3′)",
                   "nota": "",
                   "video": ""
                 }
@@ -1610,7 +2972,7 @@
           ]
         },
         {
-          "id": "x36WFgL04xz8Kv8IPuu5",
+          "id": "zKGFrqHfeX9fmsiF6yci",
           "orden": 2,
           "nombre": "Aceleración",
           "libre": false,
@@ -1621,45 +2983,45 @@
               "ejercicios": [
                 {
                   "nombre": "Wall Drills- Triple Piston",
-                  "dosis": "3 x 3 c/pierna",
+                  "dosis": "3 × 3 c/pierna",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/393361219"
                 },
                 {
                   "nombre": "Wall Drills- Wall Switch 1-2",
-                  "dosis": "3 x 4",
+                  "dosis": "3 × 4",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/341093157"
                 },
                 {
                   "nombre": "Wall Drills- Explosive Hip Hinge Knee Drive 1-2-3 Switch",
-                  "dosis": "3 x 3",
+                  "dosis": "3 × 3",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/341093703"
                 },
                 {
                   "nombre": "A Triples",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/376200585"
                 },
                 {
                   "nombre": "Skips For Distance",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/376167491"
                 },
                 {
                   "nombre": "Sprinter Knee Drive from Floor",
-                  "dosis": "3 x c/pierna",
+                  "dosis": "3 × c/pierna",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=RVCwGys5Ylo"
                 },
                 {
                   "nombre": "Dynamic Start First Step Acceleration Reaction Drill",
-                  "dosis": "4 x",
+                  "dosis": "4 ×",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/351814685"
                 }
               ]
             },
@@ -1668,89 +3030,407 @@
               "ejercicios": [
                 {
                   "nombre": "Forward Pogo Jump",
-                  "dosis": "2 x 15 (MAP: 1'30\")",
+                  "dosis": "2 × 15 (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=sLFo-BUvnIk"
                 },
                 {
                   "nombre": "Intensive Pogo Jumps",
-                  "dosis": "4 x 5 (MAP: 2')",
+                  "dosis": "4 × 5 (MAP: 2′)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=owjY6em7TyI"
                 },
                 {
                   "nombre": "Extensive Broad Jump (Continuous)",
-                  "dosis": "3 x 4 saltos (MAP: 1'30\")",
+                  "dosis": "3 × 4 saltos (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=7WO5nOz2N9s"
                 },
                 {
                   "nombre": "Multiple Forward 1-Leg Jump",
-                  "dosis": "2 x 4 c/pierna (MAP: 2')",
+                  "dosis": "2 × 4 c/pierna (MAP: 2′)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=ZuLdq1T8Bt8"
                 },
                 {
                   "nombre": "1-Leg Bounding",
-                  "dosis": "2 x 20 m (MAP: 1'30\")",
+                  "dosis": "2 × 20 m (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=m_w_aekO8qA"
                 },
                 {
                   "nombre": "Skater Jump Continuous",
-                  "dosis": "2 x 6 c/lado (MAP: 1'30\")",
+                  "dosis": "2 × 6 c/lado (MAP: 1′30″)",
+                  "nota": "",
+                  "video": "https://www.youtube.com/watch?v=GASFfpVpEu0"
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS · ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 80% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 90% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 10 m al 95% (MIP: 45″)",
                   "nota": "",
                   "video": ""
                 }
               ]
             },
             {
-              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "titulo": "SPRINTS · 100%",
               "ejercicios": [
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nombre": "Knee Jump to Sprint",
+                  "dosis": "4 × 5 m (MIP: 30″)",
+                  "nota": "",
+                  "video": "https://www.youtube.com/watch?v=xxr-b2aMmWg"
+                },
+                {
+                  "nombre": "1/2 Kneeling Side Sprint",
+                  "dosis": "4 × 10 m (MIP: 45″)",
+                  "nota": "",
+                  "video": "https://www.youtube.com/watch?v=WuXFrSHud0E"
+                },
+                {
+                  "nombre": "Drop to Sprint",
+                  "dosis": "3 × 10 m (MIP: 45″)",
+                  "nota": "",
+                  "video": "https://www.youtube.com/watch?v=2QFjhIkwyjk"
+                },
+                {
+                  "nombre": "Pogos to Sprint",
+                  "dosis": "2 × 15 m (MIP: 1′10″)",
+                  "nota": "",
+                  "video": "https://vimeo.com/397773121"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gym": [
+        {
+          "id": "JBKaPZAB1vhbrDMEVlNN",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Estocada fija zercher en deficit",
+                  "dosis": "RIR 2 - 8+8 × 4",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
+                  "nombre": "Remo invertido",
+                  "dosis": "12 × 4",
                   "nota": "",
                   "video": ""
                 }
               ]
             },
             {
-              "titulo": "SPRINTS - 100%",
+              "titulo": "BLOQUE B",
               "ejercicios": [
                 {
-                  "nombre": "4 x 5 m",
-                  "dosis": "Knee Jump to Sprint (MIP: 30\")",
+                  "nombre": "PM B stance c/ barra",
+                  "dosis": "RIR 2 - 8+8 × 4",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "4 x 10 m",
-                  "dosis": "1/2 Kneeling Side Sprint (MIP: 45\")",
+                  "nombre": "FFBB",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque P3",
+                  "dosis": "3 × 3 2 × 2",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "3 x 10 m",
-                  "dosis": "Drop to Sprint (MIP: 45\")",
+                  "nombre": "Salto cajon",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Vuelos lat",
+                  "dosis": "10 × 4",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "2 x 15 m",
-                  "dosis": "Pogos to Sprint (MIP: 1'10\")",
+                  "nombre": "Oso + levanto brazo",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "uEuRuOj1jgf1Ko2bJUgi",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P2",
+                  "dosis": "75% 3 × 5",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla",
+                  "dosis": "75% 5 × 5",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Dominadas",
+                  "dosis": "5 × 5",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto",
+                  "dosis": "RIR 2 - 5 × 5",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pecho plano",
+                  "dosis": "75% 5 × 5",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep martillo",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Tricep c/ banda",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Plancha copenague",
+                  "dosis": "15″+15″ × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fwv3rWw7uIGzWew0gt8F",
+          "orden": 3,
+          "nombre": "",
+          "libre": true,
+          "motivo": "Libre",
+          "bloques": []
+        },
+        {
+          "id": "X7ospaR6VtVVCu1e73Gh",
+          "orden": 4,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Press hombro sentado",
+                  "dosis": "12 10 × 2 8",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sub banco",
+                  "dosis": "8+8 × 4",
+                  "nota": "Usar 3 discos de 25 apilados como banco",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Remo banco 45 ISO + DIN",
+                  "dosis": "8 × 4 5″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "PM 1 pie c/ 2 manc",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque C3",
+                  "dosis": "3 × 3 2 × 2",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto longitud",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Remo menton",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Plancha lat estrella",
+                  "dosis": "20″+20″ × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "JjDKLF6LFJMMBDjCGd3B",
+          "orden": 5,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P3 parado",
+                  "dosis": "70% 4 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla adelante",
+                  "dosis": "RIR 2 - 8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Chin ups",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto sumo",
+                  "dosis": "RIR 2 - 8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press 45 c/ mancuernas",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Vuelos posteriores banco 45",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Bicep + hombros",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Plancha baja",
+                  "dosis": "45″ × 4",
                   "nota": "",
                   "video": ""
                 }
@@ -1758,8 +3438,7 @@
             }
           ]
         }
-      ],
-      "gym": []
+      ]
     },
     {
       "n": 7,
@@ -1771,7 +3450,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "5RZbMwkZzfHRm309Ia6Z",
+          "id": "nlOLkzRWdJaLvPqERRay",
           "orden": 1,
           "nombre": "Velocidad máxima",
           "libre": false,
@@ -1782,45 +3461,45 @@
               "ejercicios": [
                 {
                   "nombre": "Ankle Dribble",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=jmGox3HQvZw"
                 },
                 {
                   "nombre": "Knee Dribble",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=LP2ZPHMaCjc"
                 },
                 {
                   "nombre": "Double Quick Switch",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/429301858"
                 },
                 {
                   "nombre": "A Skip + B Skip",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/376563911"
                 },
                 {
                   "nombre": "Scissor Bounds to Hamstring Kicks",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/384410642"
                 },
                 {
                   "nombre": "Short & Long Scissor Bounds",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/382678565"
                 },
                 {
                   "nombre": "Progressive Sprint",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=OX7p6QlwAA8"
                 }
               ]
             },
@@ -1829,89 +3508,89 @@
               "ejercicios": [
                 {
                   "nombre": "Pogo Jump",
-                  "dosis": "2 x 15 (MAP: 1'30\")",
+                  "dosis": "2 × 15 (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=kM-fTtwC5eM"
                 },
                 {
                   "nombre": "Pogos Back and Forward",
-                  "dosis": "2 x 12 (MAP: 1'30\")",
+                  "dosis": "2 × 12 (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=A7Starm25pE"
                 },
                 {
                   "nombre": "Intensive Pogo Jumps",
-                  "dosis": "4 x 5 (MAP: 2')",
+                  "dosis": "4 × 5 (MAP: 2′)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=owjY6em7TyI"
                 },
                 {
                   "nombre": "1-Leg Bounding",
-                  "dosis": "2 x 20 m (MAP: 1'30\")",
+                  "dosis": "2 × 20 m (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=m_w_aekO8qA"
                 },
                 {
                   "nombre": "10 mts Power 1-Leg Pogos",
-                  "dosis": "1 x c/pierna (MAP: 1'30\")",
+                  "dosis": "1 × c/pierna (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/397230992"
                 },
                 {
                   "nombre": "Multiple Forward 1-Leg Jump",
-                  "dosis": "2 x 4 c/pierna (MAP: 2')",
+                  "dosis": "2 × 4 c/pierna (MAP: 2′)",
+                  "nota": "",
+                  "video": "https://www.youtube.com/watch?v=ZuLdq1T8Bt8"
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS · ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 80% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 90% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 10 m al 95% (MIP: 45″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 15 m al 95% (MIP: 1′)",
                   "nota": "",
                   "video": ""
                 }
               ]
             },
             {
-              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "titulo": "SPRINTS · 100%",
               "ejercicios": [
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nombre": "",
+                  "dosis": "2 × 30 m desde 2 puntos (MIP: 3′)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
+                  "nombre": "",
+                  "dosis": "1 x lanzado 10 + 20 m (MIP: 3′)",
                   "nota": "",
                   "video": ""
                 },
                 {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 15 m al 95% (MIP: 1')",
-                  "nota": "",
-                  "video": ""
-                }
-              ]
-            },
-            {
-              "titulo": "SPRINTS - 100%",
-              "ejercicios": [
-                {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 30 m desde 2 puntos (MIP: 3')",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "1 x lanzado 10 + 20 m (MIP: 3')",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 40 m desde 2 puntos (MIP: 4')",
+                  "nombre": "",
+                  "dosis": "1 × 40 m desde 2 puntos (MIP: 4′)",
                   "nota": "",
                   "video": ""
                 }
@@ -1920,7 +3599,7 @@
           ]
         },
         {
-          "id": "nKPJZJxw7JCJuFydzowu",
+          "id": "ALLk3IdweKZtsOnxlUdl",
           "orden": 2,
           "nombre": "Aceleración",
           "libre": false,
@@ -1931,45 +3610,45 @@
               "ejercicios": [
                 {
                   "nombre": "Wall Drills- Triple Piston",
-                  "dosis": "3 x 3 c/pierna",
+                  "dosis": "3 × 3 c/pierna",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/393361219"
                 },
                 {
                   "nombre": "Wall Drills- Wall Switch 1-2",
-                  "dosis": "3 x 4",
+                  "dosis": "3 × 4",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/341093157"
                 },
                 {
                   "nombre": "Wall Drills- Explosive Hip Hinge Knee Drive 1-2-3 Switch",
-                  "dosis": "3 x 3",
+                  "dosis": "3 × 3",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/341093703"
                 },
                 {
                   "nombre": "A Triples",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/376200585"
                 },
                 {
                   "nombre": "Skips For Distance",
-                  "dosis": "2 x 20 m",
+                  "dosis": "2 × 20 m",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/376167491"
                 },
                 {
                   "nombre": "Sprinter Knee Drive from Floor",
-                  "dosis": "3 x c/pierna",
+                  "dosis": "3 × c/pierna",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=RVCwGys5Ylo"
                 },
                 {
                   "nombre": "Dynamic Start First Step Acceleration Reaction Drill",
-                  "dosis": "4 x",
+                  "dosis": "4 ×",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/351814685"
                 }
               ]
             },
@@ -1978,89 +3657,89 @@
               "ejercicios": [
                 {
                   "nombre": "Forward Pogo Jump",
-                  "dosis": "2 x 15 (MAP: 1'30\")",
+                  "dosis": "2 × 15 (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=sLFo-BUvnIk"
                 },
                 {
                   "nombre": "Intensive Pogo Jumps",
-                  "dosis": "4 x 5 (MAP: 2')",
+                  "dosis": "4 × 5 (MAP: 2′)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=owjY6em7TyI"
                 },
                 {
                   "nombre": "Extensive Broad Jump (Continuous)",
-                  "dosis": "3 x 4 saltos (MAP: 1'30\")",
+                  "dosis": "3 × 4 saltos (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=7WO5nOz2N9s"
                 },
                 {
                   "nombre": "Multiple Forward 1-Leg Jump",
-                  "dosis": "2 x 4 c/pierna (MAP: 2')",
+                  "dosis": "2 × 4 c/pierna (MAP: 2′)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=ZuLdq1T8Bt8"
                 },
                 {
                   "nombre": "1-Leg Bounding",
-                  "dosis": "2 x 20 m (MAP: 1'30\")",
+                  "dosis": "2 × 20 m (MAP: 1′30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=m_w_aekO8qA"
                 },
                 {
                   "nombre": "Skater Jump Continuous",
-                  "dosis": "2 x 6 c/lado (MAP: 1'30\")",
+                  "dosis": "2 × 6 c/lado (MAP: 1′30″)",
+                  "nota": "",
+                  "video": "https://www.youtube.com/watch?v=GASFfpVpEu0"
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS · ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 80% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2 × 5 m al 90% (MIP: 30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 10 m al 95% (MIP: 45″)",
                   "nota": "",
                   "video": ""
                 }
               ]
             },
             {
-              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "titulo": "SPRINTS · 100%",
               "ejercicios": [
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nombre": "Lying Down Sprint",
+                  "dosis": "4 × 5 m (MIP: 30″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=anOarSy_XFI"
                 },
                 {
-                  "nombre": "Sprint",
-                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
+                  "nombre": "1/2 Kneeling Skater Jump to Hold to Sprint",
+                  "dosis": "3 × 10 m (MIP: 45″)",
                   "nota": "",
-                  "video": ""
+                  "video": "https://vimeo.com/376229505"
                 },
                 {
-                  "nombre": "Sprint",
-                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
+                  "nombre": "Drop to Sprint",
+                  "dosis": "3 × 10 m (MIP: 45″)",
                   "nota": "",
-                  "video": ""
-                }
-              ]
-            },
-            {
-              "titulo": "SPRINTS - 100%",
-              "ejercicios": [
-                {
-                  "nombre": "4 x 5 m",
-                  "dosis": "Lying Down Sprint (MIP: 30\")",
-                  "nota": "",
-                  "video": ""
+                  "video": "https://www.youtube.com/watch?v=2QFjhIkwyjk"
                 },
                 {
-                  "nombre": "3 x 10 m",
-                  "dosis": "1/2 Kneeling Skater Jump to Hold to Sprint (MIP: 45\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "3 x 10 m",
-                  "dosis": "Drop to Sprint (MIP: 45\")",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "Sprint",
-                  "dosis": "3 x 15 m desde 2 puntos (MIP: 1'10\")",
+                  "nombre": "",
+                  "dosis": "3 × 15 m desde 2 puntos (MIP: 1′10″)",
                   "nota": "",
                   "video": ""
                 }
@@ -2069,7 +3748,324 @@
           ]
         }
       ],
-      "gym": []
+      "gym": [
+        {
+          "id": "qieHgvAwIjtMZqZG7FE6",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Estocada fija zercher en deficit",
+                  "dosis": "RIR 2 - 8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo invertido",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "PM B stance c/ barra",
+                  "dosis": "RIR 2 - 8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "FFBB",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque P3",
+                  "dosis": "3 × 2 2 × 2 1 × 2",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto cajon",
+                  "dosis": "4 × 5",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Vuelos lat",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Oso + levanto brazo",
+                  "dosis": "10+10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wyVuiysow1kh61xbBiFI",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P2",
+                  "dosis": "75% 3 × 2 80% 2 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla",
+                  "dosis": "70% 6 × 2 80% 4 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Dominadas",
+                  "dosis": "6 × 5",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto",
+                  "dosis": "RIR 2 - 6 × 2 / RIR 2 - 4 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pecho plano",
+                  "dosis": "70% 6 × 2 80% 4 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep martillo",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Tricep c/ banda",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Plancha copenague",
+                  "dosis": "20″+20″ × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t4j6Y2mFcs8DAbnbxxKJ",
+          "orden": 3,
+          "nombre": "",
+          "libre": true,
+          "motivo": "Libre",
+          "bloques": []
+        },
+        {
+          "id": "2WzomWCbUxJl8oOjvAx9",
+          "orden": 4,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Press hombro sentado",
+                  "dosis": "12 × 2 10 × 2",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sub banco",
+                  "dosis": "8+8 × 4",
+                  "nota": "Usar 3 discos de 25 apilados como banco",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Remo banco 45 ISO + DIN",
+                  "dosis": "8 × 4 5″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "PM 1 pie c/ 2 manc",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque C3",
+                  "dosis": "3 × 3 2 × 2 1 × 2",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto longitud",
+                  "dosis": "5 × 5",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Remo menton",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Plancha lat estrella",
+                  "dosis": "20″+20″ × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "P9fGl3PM1wppi3qvsucr",
+          "orden": 5,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P3 parado",
+                  "dosis": "75% 3 × 3 80% 2 × 2",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla adelante",
+                  "dosis": "RIR 2 - 8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Chin ups",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto sumo",
+                  "dosis": "RIR 2 - 8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press 45 c/ mancuernas",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Vuelos posteriores banco 45",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Bicep + hombros",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Plancha baja",
+                  "dosis": "60″ × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "n": 8,
