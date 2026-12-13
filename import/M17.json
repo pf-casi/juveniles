@@ -1,0 +1,2003 @@
+{
+  "categoria": "M17",
+  "semanas": [
+    {
+      "n": 1,
+      "desde": "2026-12-14",
+      "hasta": "2026-12-20",
+      "campo": [
+        {
+          "orden": 1,
+          "nombre": "Velocidad máxima",
+          "bloques": [
+            {
+              "titulo": "DRILLES",
+              "ejercicios": [
+                {
+                  "nombre": "March",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Ankle Dribble",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Knee Dribble",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "A Skip",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "High Knee Run",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Straight Leg Run",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "PLIOMETRÍA",
+              "ejercicios": [
+                {
+                  "nombre": "Pogo Jump",
+                  "dosis": "2 x 12 (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pogos Back and Forward",
+                  "dosis": "2 x 10 (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensive Pogo Jumps",
+                  "dosis": "3 x 4 (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "High Knee Bound",
+                  "dosis": "2 x 20 m (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "10 mts Power 1-Leg Pogos",
+                  "dosis": "1 x c/pierna (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 15 m al 95% (MIP: 1')",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - 100%",
+              "ejercicios": [
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 20 m desde 2 puntos (MIP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 20 m desde 3 puntos (MIP: 2')",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "Aceleración",
+          "bloques": [
+            {
+              "titulo": "DRILLES",
+              "ejercicios": [
+                {
+                  "nombre": "Wall Drills- Piston",
+                  "dosis": "2 x 10 c/pierna",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Wall Drills- Quick Switch",
+                  "dosis": "3 x 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "March",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "A Skip",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "A Skip 1-Leg",
+                  "dosis": "2 x 20 m c/pierna",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "First Step",
+                  "dosis": "3 x c/pierna",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "PLIOMETRÍA",
+              "ejercicios": [
+                {
+                  "nombre": "Forward Pogo Jump",
+                  "dosis": "2 x 12 (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pogo Jump",
+                  "dosis": "2 x 10 (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Broad Jump",
+                  "dosis": "3 x 3 (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Skater Jump Single",
+                  "dosis": "2 x 4 c/lado (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprinter Bounds",
+                  "dosis": "2 x 20 m (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - 100%",
+              "ejercicios": [
+                {
+                  "nombre": "3 x 5 m",
+                  "dosis": "Lying Down Sprint (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "3 x 10 m",
+                  "dosis": "1/2 Kneeling Side Sprint (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 15 m desde 2 puntos (MIP: 1'10\")",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gym": []
+    },
+    {
+      "n": 2,
+      "desde": "2026-12-21",
+      "hasta": "2026-12-27",
+      "campo": [
+        {
+          "orden": 1,
+          "nombre": "Velocidad máxima",
+          "bloques": [
+            {
+              "titulo": "DRILLES",
+              "ejercicios": [
+                {
+                  "nombre": "March",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Ankle Dribble",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Knee Dribble",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "A Skip",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "High Knee Run",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Straight Leg Run",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "PLIOMETRÍA",
+              "ejercicios": [
+                {
+                  "nombre": "Pogo Jump",
+                  "dosis": "1 x 12",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pogos Back and Forward",
+                  "dosis": "1 x 10",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensive Pogo Jumps",
+                  "dosis": "2 x 4 (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "High Knee Bound",
+                  "dosis": "1 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "10 mts Power 1-Leg Pogos",
+                  "dosis": "1 x c/pierna",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 15 m al 95% (MIP: 1')",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - 100%",
+              "ejercicios": [
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 20 m desde 2 puntos (MIP: 2')",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "Aceleración",
+          "bloques": [
+            {
+              "titulo": "DRILLES",
+              "ejercicios": [
+                {
+                  "nombre": "Wall Drills- Piston",
+                  "dosis": "2 x 10 c/pierna",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Wall Drills- Quick Switch",
+                  "dosis": "3 x 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "March",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "A Skip",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "A Skip 1-Leg",
+                  "dosis": "2 x 20 m c/pierna",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "First Step",
+                  "dosis": "3 x c/pierna",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "PLIOMETRÍA",
+              "ejercicios": [
+                {
+                  "nombre": "Forward Pogo Jump",
+                  "dosis": "1 x 12",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pogo Jump",
+                  "dosis": "1 x 10",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Broad Jump",
+                  "dosis": "2 x 3 (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Skater Jump Single",
+                  "dosis": "1 x 4 c/lado",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprinter Bounds",
+                  "dosis": "1 x 20 m",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - 100%",
+              "ejercicios": [
+                {
+                  "nombre": "3 x 5 m",
+                  "dosis": "Falling 5 mts Sprint (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 10 m desde 2 puntos (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gym": []
+    },
+    {
+      "n": 3,
+      "desde": "2026-12-28",
+      "hasta": "2027-01-03",
+      "campo": [
+        {
+          "orden": 1,
+          "nombre": "Velocidad máxima",
+          "bloques": [
+            {
+              "titulo": "DRILLES",
+              "ejercicios": [
+                {
+                  "nombre": "Ankle Dribble",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Knee Dribble",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "A Skip",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "B Skip",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Straight Leg B Skip",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "High Knee Butt",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Scissor Bounds (Straight Leg Run)",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "PLIOMETRÍA",
+              "ejercicios": [
+                {
+                  "nombre": "Forward Pogo Jump",
+                  "dosis": "2 x 12 (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pogos Back and Forward",
+                  "dosis": "2 x 10 (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensive Pogo Jumps",
+                  "dosis": "3 x 5 (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "High Knee Bound",
+                  "dosis": "2 x 20 m (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "10 mts Power 1-Leg Pogos",
+                  "dosis": "1 x c/pierna (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Continuous Broad Jump",
+                  "dosis": "2 x 4 saltos (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 15 m al 95% (MIP: 1')",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - 100%",
+              "ejercicios": [
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 20 m desde 2 puntos (MIP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 30 m desde 2 puntos (MIP: 3')",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "Aceleración",
+          "bloques": [
+            {
+              "titulo": "DRILLES",
+              "ejercicios": [
+                {
+                  "nombre": "Wall Drills- 5 second Max Pistons",
+                  "dosis": "2 x c/pierna",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Wall Drills- Alternating Quick Switch",
+                  "dosis": "3 x 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "March Switch with Hops",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "A Doubles",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Power Skips",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Kneeling 2 Point Stance Explosive Hip Drive",
+                  "dosis": "3 x c/pierna",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "4-Step Drill",
+                  "dosis": "3 x c/pierna",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "PLIOMETRÍA",
+              "ejercicios": [
+                {
+                  "nombre": "Forward Pogo Jump",
+                  "dosis": "2 x 15 (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensive Pogo Jumps",
+                  "dosis": "3 x 5 (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Continuous Broad Jump",
+                  "dosis": "3 x 3 saltos (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "1-Leg Broad Jump",
+                  "dosis": "3 x 2 c/pierna (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprinter Bounds",
+                  "dosis": "3 x 20 m (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Lateral Broad Jump",
+                  "dosis": "2 x 3 c/lado (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - 100%",
+              "ejercicios": [
+                {
+                  "nombre": "3 x 5 m",
+                  "dosis": "Knee Jump to Sprint (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "3 x 10 m",
+                  "dosis": "Drop to Sprint (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "2 x 10 m",
+                  "dosis": "1/2 Kneeling Side Sprint (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 15 m desde 2 puntos (MIP: 1'10\")",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gym": []
+    },
+    {
+      "n": 4,
+      "desde": "2027-01-04",
+      "hasta": "2027-01-10",
+      "campo": [
+        {
+          "orden": 1,
+          "nombre": "Velocidad máxima",
+          "bloques": [
+            {
+              "titulo": "DRILLES",
+              "ejercicios": [
+                {
+                  "nombre": "Ankle Dribble",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Knee Dribble",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "A Skip",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "B Skip",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Straight Leg B Skip",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "High Knee Butt",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Scissor Bounds (Straight Leg Run)",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "PLIOMETRÍA",
+              "ejercicios": [
+                {
+                  "nombre": "Forward Pogo Jump",
+                  "dosis": "2 x 12 (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pogos Back and Forward",
+                  "dosis": "2 x 10 (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensive Pogo Jumps",
+                  "dosis": "3 x 5 (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "High Knee Bound",
+                  "dosis": "2 x 20 m (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "10 mts Power 1-Leg Pogos",
+                  "dosis": "1 x c/pierna (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Continuous Broad Jump",
+                  "dosis": "2 x 4 saltos (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 15 m al 95% (MIP: 1')",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - 100%",
+              "ejercicios": [
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 30 m desde 2 puntos (MIP: 3')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x lanzado 10 + 20 m (MIP: 3')",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "Aceleración",
+          "bloques": [
+            {
+              "titulo": "DRILLES",
+              "ejercicios": [
+                {
+                  "nombre": "Wall Drills- 5 second Max Pistons",
+                  "dosis": "2 x c/pierna",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Wall Drills- Alternating Quick Switch",
+                  "dosis": "3 x 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "March Switch with Hops",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "A Doubles",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Power Skips",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Kneeling 2 Point Stance Explosive Hip Drive",
+                  "dosis": "3 x c/pierna",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "4-Step Drill",
+                  "dosis": "3 x c/pierna",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "PLIOMETRÍA",
+              "ejercicios": [
+                {
+                  "nombre": "Forward Pogo Jump",
+                  "dosis": "2 x 15 (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensive Pogo Jumps",
+                  "dosis": "3 x 5 (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Continuous Broad Jump",
+                  "dosis": "3 x 3 saltos (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "1-Leg Broad Jump",
+                  "dosis": "3 x 2 c/pierna (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprinter Bounds",
+                  "dosis": "3 x 20 m (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Lateral Broad Jump",
+                  "dosis": "2 x 3 c/lado (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - 100%",
+              "ejercicios": [
+                {
+                  "nombre": "4 x 5 m",
+                  "dosis": "Lying Down Sprint (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "3 x 10 m",
+                  "dosis": "1/2 Kneeling Side Sprint (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "3 x 10 m",
+                  "dosis": "Pogos to Sprint (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 15 m desde 2 puntos (MIP: 1'10\")",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gym": []
+    },
+    {
+      "n": 5,
+      "desde": "2027-01-11",
+      "hasta": "2027-01-17",
+      "campo": [
+        {
+          "orden": 1,
+          "nombre": "Velocidad máxima",
+          "bloques": [
+            {
+              "titulo": "DRILLES",
+              "ejercicios": [
+                {
+                  "nombre": "Ankle Dribble",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Knee Dribble",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "A Skip",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "B Skip",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Straight Leg B Skip",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "High Knee Butt",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Scissor Bounds (Straight Leg Run)",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "PLIOMETRÍA",
+              "ejercicios": [
+                {
+                  "nombre": "Forward Pogo Jump",
+                  "dosis": "2 x 12 (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pogos Back and Forward",
+                  "dosis": "2 x 10 (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensive Pogo Jumps",
+                  "dosis": "3 x 5 (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "High Knee Bound",
+                  "dosis": "2 x 20 m (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "10 mts Power 1-Leg Pogos",
+                  "dosis": "1 x c/pierna (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Continuous Broad Jump",
+                  "dosis": "2 x 4 saltos (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 15 m al 95% (MIP: 1')",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - 100%",
+              "ejercicios": [
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 20 m desde 2 puntos (MIP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 30 m desde 2 puntos (MIP: 3')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 40 m desde 2 puntos (MIP: 4')",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "Aceleración",
+          "bloques": [
+            {
+              "titulo": "DRILLES",
+              "ejercicios": [
+                {
+                  "nombre": "Wall Drills- 5 second Max Pistons",
+                  "dosis": "2 x c/pierna",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Wall Drills- Alternating Quick Switch",
+                  "dosis": "3 x 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "March Switch with Hops",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "A Doubles",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Power Skips",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Kneeling 2 Point Stance Explosive Hip Drive",
+                  "dosis": "3 x c/pierna",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "4-Step Drill",
+                  "dosis": "3 x c/pierna",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "PLIOMETRÍA",
+              "ejercicios": [
+                {
+                  "nombre": "Forward Pogo Jump",
+                  "dosis": "2 x 15 (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensive Pogo Jumps",
+                  "dosis": "3 x 5 (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Continuous Broad Jump",
+                  "dosis": "3 x 3 saltos (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "1-Leg Broad Jump",
+                  "dosis": "3 x 2 c/pierna (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprinter Bounds",
+                  "dosis": "3 x 20 m (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Lateral Broad Jump",
+                  "dosis": "2 x 3 c/lado (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - 100%",
+              "ejercicios": [
+                {
+                  "nombre": "3 x 5 m",
+                  "dosis": "Falling 5 mts Sprint (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "3 x 10 m",
+                  "dosis": "Drop to Sprint (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "3 x 10 m",
+                  "dosis": "Pogo Jump to Sprint (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "3 x 15 m",
+                  "dosis": "1/2 Kneeling Skater Jump to Hold to Sprint (MIP: 1'10\")",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gym": []
+    },
+    {
+      "n": 6,
+      "desde": "2027-01-18",
+      "hasta": "2027-01-24",
+      "campo": [
+        {
+          "orden": 1,
+          "nombre": "Velocidad máxima",
+          "bloques": [
+            {
+              "titulo": "DRILLES",
+              "ejercicios": [
+                {
+                  "nombre": "Ankle Dribble",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Knee Dribble",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Double Quick Switch",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "A Skip + B Skip",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Scissor Bounds to Hamstring Kicks",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Short & Long Scissor Bounds",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Progressive Sprint",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "PLIOMETRÍA",
+              "ejercicios": [
+                {
+                  "nombre": "Pogo Jump",
+                  "dosis": "2 x 15 (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pogos Back and Forward",
+                  "dosis": "2 x 12 (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensive Pogo Jumps",
+                  "dosis": "4 x 5 (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "1-Leg Bounding",
+                  "dosis": "2 x 20 m (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "10 mts Power 1-Leg Pogos",
+                  "dosis": "1 x c/pierna (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Multiple Forward 1-Leg Jump",
+                  "dosis": "2 x 4 c/pierna (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 15 m al 95% (MIP: 1')",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - 100%",
+              "ejercicios": [
+                {
+                  "nombre": "Sprint",
+                  "dosis": "3 x lanzado 10 + 20 m (MIP: 3')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 30 m desde 3 puntos (MIP: 3')",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "Aceleración",
+          "bloques": [
+            {
+              "titulo": "DRILLES",
+              "ejercicios": [
+                {
+                  "nombre": "Wall Drills- Triple Piston",
+                  "dosis": "3 x 3 c/pierna",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Wall Drills- Wall Switch 1-2",
+                  "dosis": "3 x 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Wall Drills- Explosive Hip Hinge Knee Drive 1-2-3 Switch",
+                  "dosis": "3 x 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "A Triples",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Skips For Distance",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprinter Knee Drive from Floor",
+                  "dosis": "3 x c/pierna",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Dynamic Start First Step Acceleration Reaction Drill",
+                  "dosis": "4 x",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "PLIOMETRÍA",
+              "ejercicios": [
+                {
+                  "nombre": "Forward Pogo Jump",
+                  "dosis": "2 x 15 (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensive Pogo Jumps",
+                  "dosis": "4 x 5 (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Extensive Broad Jump (Continuous)",
+                  "dosis": "3 x 4 saltos (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Multiple Forward 1-Leg Jump",
+                  "dosis": "2 x 4 c/pierna (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "1-Leg Bounding",
+                  "dosis": "2 x 20 m (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Skater Jump Continuous",
+                  "dosis": "2 x 6 c/lado (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - 100%",
+              "ejercicios": [
+                {
+                  "nombre": "4 x 5 m",
+                  "dosis": "Knee Jump to Sprint (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "4 x 10 m",
+                  "dosis": "1/2 Kneeling Side Sprint (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "3 x 10 m",
+                  "dosis": "Drop to Sprint (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "2 x 15 m",
+                  "dosis": "Pogos to Sprint (MIP: 1'10\")",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gym": []
+    },
+    {
+      "n": 7,
+      "desde": "2027-01-25",
+      "hasta": "2027-01-31",
+      "campo": [
+        {
+          "orden": 1,
+          "nombre": "Velocidad máxima",
+          "bloques": [
+            {
+              "titulo": "DRILLES",
+              "ejercicios": [
+                {
+                  "nombre": "Ankle Dribble",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Knee Dribble",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Double Quick Switch",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "A Skip + B Skip",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Scissor Bounds to Hamstring Kicks",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Short & Long Scissor Bounds",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Progressive Sprint",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "PLIOMETRÍA",
+              "ejercicios": [
+                {
+                  "nombre": "Pogo Jump",
+                  "dosis": "2 x 15 (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pogos Back and Forward",
+                  "dosis": "2 x 12 (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensive Pogo Jumps",
+                  "dosis": "4 x 5 (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "1-Leg Bounding",
+                  "dosis": "2 x 20 m (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "10 mts Power 1-Leg Pogos",
+                  "dosis": "1 x c/pierna (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Multiple Forward 1-Leg Jump",
+                  "dosis": "2 x 4 c/pierna (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 15 m al 95% (MIP: 1')",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - 100%",
+              "ejercicios": [
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 30 m desde 2 puntos (MIP: 3')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x lanzado 10 + 20 m (MIP: 3')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 40 m desde 2 puntos (MIP: 4')",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "Aceleración",
+          "bloques": [
+            {
+              "titulo": "DRILLES",
+              "ejercicios": [
+                {
+                  "nombre": "Wall Drills- Triple Piston",
+                  "dosis": "3 x 3 c/pierna",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Wall Drills- Wall Switch 1-2",
+                  "dosis": "3 x 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Wall Drills- Explosive Hip Hinge Knee Drive 1-2-3 Switch",
+                  "dosis": "3 x 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "A Triples",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Skips For Distance",
+                  "dosis": "2 x 20 m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprinter Knee Drive from Floor",
+                  "dosis": "3 x c/pierna",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Dynamic Start First Step Acceleration Reaction Drill",
+                  "dosis": "4 x",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "PLIOMETRÍA",
+              "ejercicios": [
+                {
+                  "nombre": "Forward Pogo Jump",
+                  "dosis": "2 x 15 (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensive Pogo Jumps",
+                  "dosis": "4 x 5 (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Extensive Broad Jump (Continuous)",
+                  "dosis": "3 x 4 saltos (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Multiple Forward 1-Leg Jump",
+                  "dosis": "2 x 4 c/pierna (MAP: 2')",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "1-Leg Bounding",
+                  "dosis": "2 x 20 m (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Skater Jump Continuous",
+                  "dosis": "2 x 6 c/lado (MAP: 1'30\")",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - ENTRADA EN CALOR",
+              "ejercicios": [
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 80% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "2 x 5 m al 90% (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "1 x 10 m al 95% (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "SPRINTS - 100%",
+              "ejercicios": [
+                {
+                  "nombre": "4 x 5 m",
+                  "dosis": "Lying Down Sprint (MIP: 30\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "3 x 10 m",
+                  "dosis": "1/2 Kneeling Skater Jump to Hold to Sprint (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "3 x 10 m",
+                  "dosis": "Drop to Sprint (MIP: 45\")",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sprint",
+                  "dosis": "3 x 15 m desde 2 puntos (MIP: 1'10\")",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gym": []
+    }
+  ]
+}

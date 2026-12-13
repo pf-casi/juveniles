@@ -1,0 +1,245 @@
+{
+  "categoria": "M14",
+  "semanas": [
+    {
+      "n": 1, "desde": "2026-12-14", "hasta": "2026-12-20",
+      "campo": [
+        {
+          "orden": 1,
+          "nombre": "Trote continuo",
+          "bloques": [
+            { "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [ { "nombre": "Trote continuo", "dosis": "12′", "nota": "", "video": "" } ] }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "Pasadas",
+          "bloques": [
+            { "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [ { "nombre": "Pasadas", "dosis": "6 × 3′", "nota": "2′ de descanso por pasada", "video": "" } ] }
+          ]
+        },
+        {
+          "orden": 3,
+          "nombre": "Intermitente",
+          "bloques": [
+            { "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                { "nombre": "Pasadas 20 m velocidad máxima", "dosis": "8 × 20 m", "nota": "1′ entre cada una", "video": "" },
+                { "nombre": "Intermitente", "dosis": "15″ trote intenso / 45″ trote suave, hasta completar 6′ continuos", "nota": "", "video": "" }
+              ] }
+          ]
+        }
+      ],
+      "gym": []
+    },
+    {
+      "n": 2, "desde": "2026-12-21", "hasta": "2026-12-27",
+      "campo": [
+        {
+          "orden": 1,
+          "nombre": "Trote continuo",
+          "bloques": [
+            { "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [ { "nombre": "Trote continuo", "dosis": "15′", "nota": "", "video": "" } ] }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "Pasadas",
+          "bloques": [
+            { "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [ { "nombre": "Pasadas", "dosis": "3 × 6′", "nota": "Entre 2′ y 3′ de descanso por pasada", "video": "" } ] }
+          ]
+        },
+        {
+          "orden": 3,
+          "nombre": "Intermitente",
+          "bloques": [
+            { "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                { "nombre": "Pasadas 25 m velocidad máxima", "dosis": "8 × 25 m", "nota": "1′30″ entre cada una", "video": "" },
+                { "nombre": "Intermitente", "dosis": "20″ trote intenso / 40″ trote suave, hasta completar 6′ continuos", "nota": "", "video": "" }
+              ] }
+          ]
+        }
+      ],
+      "gym": []
+    },
+    {
+      "n": 3, "desde": "2026-12-28", "hasta": "2027-01-03",
+      "campo": [
+        {
+          "orden": 1,
+          "nombre": "Trote continuo",
+          "bloques": [
+            { "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [ { "nombre": "Trote continuo", "dosis": "2 × 9′", "nota": "", "video": "" } ] }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "Pasadas",
+          "bloques": [
+            { "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [ { "nombre": "Pasadas", "dosis": "8 × 3′", "nota": "1′ de descanso entre pasada", "video": "" } ] }
+          ]
+        },
+        {
+          "orden": 3,
+          "nombre": "Intermitente",
+          "bloques": [
+            { "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                { "nombre": "Pasadas 30 m velocidad máxima", "dosis": "6 × 30 m", "nota": "2′ entre cada una", "video": "" },
+                { "nombre": "Intermitente", "dosis": "15″ trote intenso / 45″ trote suave, hasta completar 7′ continuos", "nota": "", "video": "" }
+              ] }
+          ]
+        }
+      ],
+      "gym": []
+    },
+    {
+      "n": 4, "desde": "2027-01-04", "hasta": "2027-01-10",
+      "campo": [
+        {
+          "orden": 1,
+          "nombre": "Trote continuo",
+          "bloques": [
+            { "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [ { "nombre": "Trote continuo", "dosis": "18′", "nota": "", "video": "" } ] }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "Pasadas",
+          "bloques": [
+            { "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [ { "nombre": "Pasadas", "dosis": "4 × 6′", "nota": "Entre 2′ y 3′ de descanso por pasada", "video": "" } ] }
+          ]
+        },
+        {
+          "orden": 3,
+          "nombre": "Intermitente",
+          "bloques": [
+            { "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                { "nombre": "Pasadas 35 m velocidad máxima", "dosis": "6 × 35 m", "nota": "3′ entre cada una", "video": "" },
+                { "nombre": "Intermitente", "dosis": "20″ trote intenso / 40″ trote suave, hasta completar 7′ continuos", "nota": "", "video": "" }
+              ] }
+          ]
+        }
+      ],
+      "gym": []
+    },
+    {
+      "n": 5, "desde": "2027-01-11", "hasta": "2027-01-17",
+      "campo": [
+        {
+          "orden": 1,
+          "nombre": "Trote continuo",
+          "bloques": [
+            { "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [ { "nombre": "Trote continuo", "dosis": "2 × 12′", "nota": "", "video": "" } ] }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "Pasadas",
+          "bloques": [
+            { "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                { "nombre": "Pasadas", "dosis": "4 × 3′", "nota": "1′ de descanso entre pasada", "video": "" },
+                { "nombre": "Pasadas", "dosis": "2 × 6′", "nota": "Entre 2′ y 3′ de descanso por pasada", "video": "" }
+              ] }
+          ]
+        },
+        {
+          "orden": 3,
+          "nombre": "Intermitente",
+          "bloques": [
+            { "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                { "nombre": "Pasadas 40 m velocidad máxima", "dosis": "4 × 40 m", "nota": "3′ entre cada una", "video": "" },
+                { "nombre": "Intermitente", "dosis": "15″ trote intenso / 45″ trote suave, hasta completar 8′ continuos", "nota": "", "video": "" }
+              ] }
+          ]
+        }
+      ],
+      "gym": []
+    },
+    {
+      "n": 6, "desde": "2027-01-18", "hasta": "2027-01-24",
+      "campo": [
+        {
+          "orden": 1,
+          "nombre": "Trote continuo",
+          "bloques": [
+            { "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [ { "nombre": "Trote continuo", "dosis": "2 × 15′", "nota": "", "video": "" } ] }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "Pasadas",
+          "bloques": [
+            { "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                { "nombre": "Pasadas", "dosis": "2 × 3′", "nota": "1′ de descanso entre pasada", "video": "" },
+                { "nombre": "Pasadas", "dosis": "3 × 6′", "nota": "Entre 2′ y 3′ de descanso por pasada", "video": "" }
+              ] }
+          ]
+        },
+        {
+          "orden": 3,
+          "nombre": "Intermitente",
+          "bloques": [
+            { "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                { "nombre": "Pasadas 45 m velocidad máxima", "dosis": "4 × 45 m", "nota": "4′ entre cada una", "video": "" },
+                { "nombre": "Intermitente", "dosis": "20″ trote intenso / 40″ trote suave, hasta completar 8′ continuos", "nota": "", "video": "" }
+              ] }
+          ]
+        }
+      ],
+      "gym": []
+    },
+    {
+      "n": 7, "desde": "2027-01-25", "hasta": "2027-01-31",
+      "campo": [
+        {
+          "orden": 1,
+          "nombre": "Trote continuo",
+          "bloques": [
+            { "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [ { "nombre": "Trote continuo", "dosis": "21′", "nota": "", "video": "" } ] }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "Pasadas",
+          "bloques": [
+            { "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                { "nombre": "Pasadas", "dosis": "1 × 3′", "nota": "1′ de descanso entre pasada", "video": "" },
+                { "nombre": "Pasadas", "dosis": "4 × 6′", "nota": "Entre 2′ y 3′ de descanso por pasada", "video": "" }
+              ] }
+          ]
+        },
+        {
+          "orden": 3,
+          "nombre": "Intermitente",
+          "bloques": [
+            { "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                { "nombre": "Pasadas 50 m velocidad máxima", "dosis": "4 × 50 m", "nota": "4′ entre cada una", "video": "" },
+                { "nombre": "Intermitente", "dosis": "15″ trote intenso / 45″ trote suave, hasta completar 9′ continuos", "nota": "", "video": "" }
+              ] }
+          ]
+        }
+      ],
+      "gym": []
+    }
+  ]
+}
