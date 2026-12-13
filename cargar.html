@@ -73,8 +73,7 @@ import { app as fbApp, auth, db } from "./assets/firebase.js";
 import { renderTarjeta, resumen, esc, ICON } from "./assets/render.js";
 import {
   signInWithEmailAndPassword, signOut, sendPasswordResetEmail,
-  onAuthStateChanged, browserLocalPersistence, setPersistence,
-  initializeApp as initApp
+  onAuthStateChanged, browserLocalPersistence, setPersistence
 } from "https://www.gstatic.com/firebasejs/11.1.0/firebase-auth.js";
 import {
   collection, doc, getDoc, getDocs, setDoc, addDoc, updateDoc, deleteDoc,
@@ -115,18 +114,23 @@ var SUGERENCIAS_CAMPO = ["ENTRADA EN CALOR","PARTE PRINCIPAL","VUELTA A LA CALMA
 var SUGERENCIAS_GYM   = ["ENTRADA EN CALOR","BLOQUE A","BLOQUE B","BLOQUE C","BLOQUE D","VUELTA A LA CALMA"];
 
 // ── Auth ──────────────────────────────────────────────────
-await setPersistence(auth, browserLocalPersistence);
+// Mostrar login de inmediato sin esperar a Firebase
+render();
+
+setPersistence(auth, browserLocalPersistence).catch(()=>{});
 onAuthStateChanged(auth, async user => {
   if(!user){ st.usuario=null; st.vista="login"; render(); return; }
-  const snap = await getDoc(doc(db,"usuarios",user.uid));
-  if(!snap.exists()||!snap.data().activo){ await signOut(auth); return; }
-  const d = snap.data();
-  st.usuario = { uid:user.uid, nombre:d.nombre||user.email, rol:d.rol, categorias:d.categorias||[], activo:true };
-  st.cat = st.cat || st.usuario.categorias[0] || null;
-  st.vista = "rutinas";
-  await cargarConfig();
-  await cargarSesiones();
-  render();
+  try{
+    const snap = await getDoc(doc(db,"usuarios",user.uid));
+    if(!snap.exists()||!snap.data().activo){ await signOut(auth); return; }
+    const d = snap.data();
+    st.usuario = { uid:user.uid, nombre:d.nombre||user.email, rol:d.rol, categorias:d.categorias||[], activo:true };
+    st.cat = st.cat || st.usuario.categorias[0] || null;
+    st.vista = "rutinas";
+    await cargarConfig();
+    await cargarSesiones();
+    render();
+  }catch(e){ console.error("Auth error",e); st.vista="login"; render(); }
 });
 
 async function cargarConfig(){
