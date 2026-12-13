@@ -50,4 +50,4 @@ jobs:
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
           INPUT_CATEGORIA: ${{ github.event.inputs.categoria }}
           INPUT_TIPO: ${{ github.event.inputs.tipo }}
-        run: node --input-type=module scripts/importar.js
+        run: node scripts/importar.js
