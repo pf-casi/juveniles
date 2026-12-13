@@ -227,7 +227,7 @@ function vistaLogin(){
 // ── RUTINAS ───────────────────────────────────────────────
 function vistaRutinas(){
   var cats = st.usuario.rol==="admin" ? CATS_TODAS : (st.usuario.categorias||[]);
-  var semanas = generarSemanas(st.tempConfig);
+  var semanas = generarSemanas(st.tempConfig, st.cat);
   var sem = semanas[st.w-1] || semanas[0];
   var libreEsteTab = st.tipo==="campo" ? !!sem.libreCampo : !!sem.libreGym;
 
@@ -317,9 +317,11 @@ function tabBar(){
   '</div>';
 }
 
-function generarSemanas(cfg){
+function generarSemanas(cfg, cat){
   var inicio = cfg ? cfg.inicio : "2026-12-14";
-  var fin    = cfg ? cfg.fin    : "2027-02-14";
+  var fin = (cfg && cfg.finPorCategoria && cat && cfg.finPorCategoria[cat])
+            ? cfg.finPorCategoria[cat]
+            : (cfg ? cfg.fin : "2027-01-31");
   var sems=[], d=new Date(inicio+"T12:00:00"), f=new Date(fin+"T12:00:00"), n=1;
   while(d<=f){
     var lun=new Date(d); var dom=new Date(d); dom.setDate(dom.getDate()+6);

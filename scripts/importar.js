@@ -40,7 +40,11 @@ const TEMPORADA = {
   nombre: "Postemporada 2027",
   categorias: TODAS_CATS,
   inicio: "2026-12-14",
-  fin: "2027-02-14"
+  fin: "2027-01-31",          // semana 7 para la mayoría
+  finPorCategoria: {
+    "M12": "2027-02-14",      // semana 9
+    "M13": "2027-02-14"
+  }
 };
 
 async function crearTemporadaSiNoExiste() {

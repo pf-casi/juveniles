@@ -80,7 +80,7 @@ async function run() {
   // 5. Para cada categoría, leer sesiones publicadas y construir el JSON
   if (!existsSync(DATA_DIR)) mkdirSync(DATA_DIR);
 
-  const semanas = generarSemanas(temp.inicio, temp.fin);
+  // semanas base (usadas para leer semMarcas, se reemplaza por cat abajo)
 
   // Leer datos de semanas especiales (libres, notas)
   const semanasSnap = await db.collection("semanas").get();
@@ -95,6 +95,9 @@ async function run() {
   let algoCambio = false;
 
   for (const cat of (temp.categorias || CATS)) {
+    // Fin de temporada: por categoría si está definido, sino el general
+    const finCat = (temp.finPorCategoria && temp.finPorCategoria[cat]) || temp.fin;
+    const semanas = generarSemanas(temp.inicio, finCat);
     // Leer sesiones publicadas y no eliminadas
     const sesSnap = await db.collection("sesiones")
       .where("categoria", "==", cat)
