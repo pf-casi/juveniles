@@ -1,6 +1,6 @@
 {
   "categoria": "M19",
-  "actualizado": "2026-12-13T15:07:23.827Z",
+  "actualizado": "2026-12-13T15:32:51.218Z",
   "tablas": [
     {
       "tipo": "campo",
@@ -139,7 +139,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "joygrYOAeK3cNv6aYP9Q",
+          "id": "VnwP7oljw606kVV1uvUN",
           "orden": 1,
           "nombre": "Tempo run",
           "libre": false,
@@ -172,7 +172,7 @@
           ]
         },
         {
-          "id": "kd6BVmHSc6Qq5NlYnl27",
+          "id": "OEwNyro7HxOSMOfrPDwg",
           "orden": 2,
           "nombre": "Intermitentes",
           "libre": false,
@@ -192,7 +192,7 @@
           ]
         },
         {
-          "id": "ht9nWIGCk1gPjmz7tDRm",
+          "id": "MLPoh8FC3E2P2WRcaCoP",
           "orden": 3,
           "nombre": "Fartlek",
           "libre": false,
@@ -224,7 +224,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "TaTAOnAbni7mHoueZiXO",
+          "id": "QAuzIouRmvpcWWKZc6oX",
           "orden": 1,
           "nombre": "Tempo run",
           "libre": false,
@@ -263,7 +263,7 @@
           ]
         },
         {
-          "id": "YensDUBU2bD1tApGgnxf",
+          "id": "2CrGllklnGnsKTrAzasH",
           "orden": 2,
           "nombre": "Intermitentes",
           "libre": false,
@@ -283,7 +283,7 @@
           ]
         },
         {
-          "id": "uES4qlFvJcemC4ldFFzI",
+          "id": "Te8HV0o1rWX2WqhC9b6F",
           "orden": 3,
           "nombre": "Fartlek",
           "libre": false,
@@ -315,7 +315,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "cuXRcMR6zvCbCZuCqMaJ",
+          "id": "iBkpr6aOTOHR83OH9oBS",
           "orden": 1,
           "nombre": "Tempo run",
           "libre": false,
@@ -354,7 +354,7 @@
           ]
         },
         {
-          "id": "VZVg8OASUUetpwQ9URIU",
+          "id": "dAHxXxtEcs8m5DQn29dJ",
           "orden": 2,
           "nombre": "Intermitentes",
           "libre": false,
@@ -374,7 +374,7 @@
           ]
         },
         {
-          "id": "EwJmigdmojrve4SGyfO3",
+          "id": "UMzX22dGd7S3TePsN7Gt",
           "orden": 3,
           "nombre": "Fartlek",
           "libre": false,
@@ -406,7 +406,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "kD1vDQMZozgIiJr7M3kO",
+          "id": "etweDfA8eA0wjUs3gmXb",
           "orden": 1,
           "nombre": "Tempo run",
           "libre": false,
@@ -445,7 +445,7 @@
           ]
         },
         {
-          "id": "x2MnI6cmBCsR1UQqvg1A",
+          "id": "jnJQnMowDIUA7M0NIwn8",
           "orden": 2,
           "nombre": "Intermitentes",
           "libre": false,
@@ -465,7 +465,7 @@
           ]
         },
         {
-          "id": "DygO2BPVxLLwnp95GqCk",
+          "id": "u55YINXPSW2xCn7e8qI8",
           "orden": 3,
           "nombre": "Fartlek",
           "libre": false,
@@ -497,7 +497,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "wdNxUlXRVNXawswygCpW",
+          "id": "IwXPqMoIO9TBV8nYdyf8",
           "orden": 1,
           "nombre": "Tempo run",
           "libre": false,
@@ -536,7 +536,7 @@
           ]
         },
         {
-          "id": "cfJby2kAO3VJfTfWpGbH",
+          "id": "PtotYAGvtb85EK1jziwx",
           "orden": 2,
           "nombre": "Intermitentes",
           "libre": false,
@@ -556,7 +556,7 @@
           ]
         },
         {
-          "id": "KApox3yLfsOdnH9SLwc5",
+          "id": "qZdqwFOkjl8AbIckuDT5",
           "orden": 3,
           "nombre": "Fartlek",
           "libre": false,
@@ -588,7 +588,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "SDTkzAv2FxoJF9JsBl4o",
+          "id": "UqjCmMGAoMKv5za3NdNI",
           "orden": 1,
           "nombre": "Tempo run",
           "libre": false,
@@ -627,7 +627,7 @@
           ]
         },
         {
-          "id": "wCVfvbDIy3zB08nngjTZ",
+          "id": "b9TfPxyiJwGyNyJLDIDS",
           "orden": 2,
           "nombre": "Intermitentes",
           "libre": false,
@@ -647,7 +647,7 @@
           ]
         },
         {
-          "id": "Jji9Rl5SkGDLFyvq77Fp",
+          "id": "wtPIRKYXWomqDbyN0zd0",
           "orden": 3,
           "nombre": "Fartlek",
           "libre": false,
@@ -679,7 +679,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "nMDbXfRuY6tpyUclZBTX",
+          "id": "tmaKCehHm0c9HjAWNbHR",
           "orden": 1,
           "nombre": "Tempo run",
           "libre": false,
@@ -712,7 +712,7 @@
           ]
         },
         {
-          "id": "qKoBxgQrL9h6gVaJzoqs",
+          "id": "8Dx2IIKLetMyNhMT3r2g",
           "orden": 2,
           "nombre": "Intermitentes",
           "libre": false,
@@ -738,7 +738,7 @@
           ]
         },
         {
-          "id": "Om81czAE7mtBlwB37EKF",
+          "id": "jMWzZNra7xZpOQIr1NkP",
           "orden": 3,
           "nombre": "Fartlek",
           "libre": false,

@@ -1,6 +1,6 @@
 {
   "categoria": "M14",
-  "actualizado": "2026-12-13T15:07:23.827Z",
+  "actualizado": "2026-12-13T15:32:51.218Z",
   "tablas": [],
   "semanas": [
     {
@@ -13,7 +13,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "CNGh0wpesSPpSzaASJIT",
+          "id": "5n6zB57IUOjgAz9lqivi",
           "orden": 1,
           "nombre": "",
           "libre": false,
@@ -33,7 +33,7 @@
           ]
         },
         {
-          "id": "6DXaz9scQh24An1iOxB6",
+          "id": "0JzOwD0OICnuSNmdjSj6",
           "orden": 2,
           "nombre": "",
           "libre": false,
@@ -53,7 +53,7 @@
           ]
         },
         {
-          "id": "YEUanouGKKTE0DKAyPau",
+          "id": "9fq98BWb8bKGOFENFkm9",
           "orden": 3,
           "nombre": "",
           "libre": false,
@@ -85,7 +85,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "6v9R2M9WhX2LSOtuBXpR",
+          "id": "Js4fg9HNqZXYCVDm9jsj",
           "orden": 1,
           "nombre": "",
           "libre": false,
@@ -105,7 +105,7 @@
           ]
         },
         {
-          "id": "87wpI0PCT12mBLKU2XtK",
+          "id": "W77jeW0XaQ2L8AEjrzR2",
           "orden": 2,
           "nombre": "",
           "libre": false,
@@ -125,7 +125,7 @@
           ]
         },
         {
-          "id": "aQaqQ1z8BOFvzkSIBQBV",
+          "id": "UhGQlKbP9eX19CRWvbWo",
           "orden": 3,
           "nombre": "",
           "libre": false,
@@ -157,7 +157,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "BFcfmIZiz3ipoQZex58b",
+          "id": "gNlFNHNGoNfmEnjEGyiA",
           "orden": 1,
           "nombre": "",
           "libre": false,
@@ -177,7 +177,7 @@
           ]
         },
         {
-          "id": "eWR4v5CUCN8t8swoaNBi",
+          "id": "UheLYmA9BheVv0buctNr",
           "orden": 2,
           "nombre": "",
           "libre": false,
@@ -197,7 +197,7 @@
           ]
         },
         {
-          "id": "IvhZ6tvZRA1OkVaU8tmb",
+          "id": "aoQXF6F3GDNyy3WHUcGj",
           "orden": 3,
           "nombre": "",
           "libre": false,
@@ -229,7 +229,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "eghIoJkLyC9BpPMa0cBH",
+          "id": "vqRrKaTOz95XKmuhJn2p",
           "orden": 1,
           "nombre": "",
           "libre": false,
@@ -249,7 +249,7 @@
           ]
         },
         {
-          "id": "6kcwFOWFPM7arPkQfRt2",
+          "id": "nDZcKBaY8Bbxo2m0PbX8",
           "orden": 2,
           "nombre": "",
           "libre": false,
@@ -269,7 +269,7 @@
           ]
         },
         {
-          "id": "09G0H6TKg3pQBJaPsNNc",
+          "id": "YjzqoKnWF5ggUR18v5XH",
           "orden": 3,
           "nombre": "",
           "libre": false,
@@ -301,7 +301,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "OddddjmYNMMSzXj9LbpS",
+          "id": "uVNanN8IbNhZCv8z9WGf",
           "orden": 1,
           "nombre": "",
           "libre": false,
@@ -321,7 +321,7 @@
           ]
         },
         {
-          "id": "ON3h4Zo7hZNXOCUfPRkQ",
+          "id": "uw2eatJaDDf6LcTqTaIh",
           "orden": 2,
           "nombre": "",
           "libre": false,
@@ -341,7 +341,7 @@
           ]
         },
         {
-          "id": "6AoDtYQl3UJ3P6UxS5ql",
+          "id": "EZAqa2xDydTMcUqxLg1L",
           "orden": 3,
           "nombre": "",
           "libre": false,
@@ -373,7 +373,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "Xnp9O7LGIBwWZLdy2aaa",
+          "id": "zpecJdKFvOzaM9skKLtP",
           "orden": 1,
           "nombre": "",
           "libre": false,
@@ -393,7 +393,7 @@
           ]
         },
         {
-          "id": "CbDbkgoqAZf8AuqM1agl",
+          "id": "llMePIFqbtsoyzLzN0C7",
           "orden": 2,
           "nombre": "",
           "libre": false,
@@ -413,7 +413,7 @@
           ]
         },
         {
-          "id": "hTbGct5PDxbec512gbJD",
+          "id": "7tzbaxNgGiQHjzLO9hna",
           "orden": 3,
           "nombre": "",
           "libre": false,
@@ -445,7 +445,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "VvaFf90mvz88geTFtX3t",
+          "id": "PqZEvPqRGszrm2mrgoQg",
           "orden": 1,
           "nombre": "",
           "libre": false,
@@ -465,7 +465,7 @@
           ]
         },
         {
-          "id": "kAhPGke1UoVhpBTiMCLk",
+          "id": "qCKufDj2K9LN8DpxF66A",
           "orden": 2,
           "nombre": "",
           "libre": false,
@@ -485,7 +485,7 @@
           ]
         },
         {
-          "id": "luVEsUNwKM8dhl04dvS9",
+          "id": "tq8ZmqckhfzWThMbq7TW",
           "orden": 3,
           "nombre": "",
           "libre": false,
