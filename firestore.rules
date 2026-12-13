@@ -84,13 +84,11 @@ service cloud.firestore {
     // ── registros ─────────────────────────────────────────────
     // ID: {sesionId}_{hashEmail}
     match /registros/{regId} {
-      // Escritura pública con validación
+      // Escritura con o sin login, con validación estricta
       allow create: if
-        request.auth == null             // sin login
-        && request.resource.data.keys().hasAll(['categoria','tipo','semana','sesionId','orden','nombre','apellido','email','ts'])
+        request.resource.data.keys().hasAll(['categoria','tipo','semana','sesionId','orden','nombre','apellido','email','ts'])
         && request.resource.data.keys().hasOnly(['categoria','tipo','semana','sesionId','orden','nombre','apellido','email','ts'])
-        && request.resource.data.categoria is string
-        && request.resource.data.categoria.size() <= 4
+        && request.resource.data.categoria in ['M12','M13','M14','M15','M16','M17','M19']
         && request.resource.data.tipo in ['campo','gym']
         && request.resource.data.semana is int
         && request.resource.data.semana >= 1
