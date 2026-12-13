@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CASI Juveniles · Postemporada 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div id="app"><div class="cargando">Cargando…</div></div>
+<script type="module">
+import { db } from "./assets/firebase.js";
+import { doc, setDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/11.1.0/firebase-firestore.js";
+
+var LOGO = "assets/logo-casi.png";
+var CATS = ["M12","M13","M14","M15","M16","M17","M19"];
+var store = {
+  get: function(k){ try{ return JSON.parse(localStorage.getItem("casi-"+k)); }catch(e){ return null; } },
+  set: function(k,v){ try{ localStorage.setItem("casi-"+k, JSON.stringify(v)); }catch(e){} }
+};
+
+// Estado global
+var st = {
+  cat:    store.get("cat"),
+  tipo:   store.get("tipo") || "campo",
+  w:      null,
+  o:      -1,
+  ask:    -1,
+  err:    "",
+  tablas: false,
+  id:     store.get("id"),
+  done:   store.get("done") || {},
+  f:      { n:"", a:"", m:"" },
+  data:   null,   // data/<CAT>.json cargado
+  loading: false,
+  loadErr: ""
+};
+
+// Si la cat guardada ya no existe la limpiamos después de cargar datos
+var ICON = {
+  run: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="14" cy="4.5" r="1.8"/><path d="M6 20l4-5 3 2.5 1.5-5.5"/><path d="M8.5 11l3-3 4 2 2.5 3"/><path d="M11.5 8L9.5 13"/></svg>',
+  gym: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6M7 6v12M17 6v12M20 9v6M7 12h10"/></svg>',
+  up:  '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>',
+  dn:  '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>',
+  play:'<svg class="i" style="width:14px;height:14px" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>'
+};
+
+function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
+var MESES=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
+function rangoTxt(s){ var a=s.desde.split("-"), b=s.hasta.split("-"), dm=+a[2], mm=+a[1]-1, dh=+b[2], mh=+b[1]-1;
+  return mm===mh ? dm+" al "+dh+" de "+MESES[mh] : dm+" de "+MESES[mm]+" al "+dh+" de "+MESES[mh]; }
+function semanaActual(sem){ var hoy=new Date(), s=hoy.getFullYear()+"-"+String(hoy.getMonth()+1).padStart(2,"0")+"-"+String(hoy.getDate()).padStart(2,"0");
+  for(var i=0;i<sem.length;i++) if(s<=sem[i].hasta) return i; return sem.length-1; }
+function sinParen(d){ return String(d||"").replace(/\s*\([^)]*\)/g,"").trim(); }
+function cap(t){ t=String(t||"").toLowerCase(); return t.charAt(0).toUpperCase()+t.slice(1); }
+
+// resumen() – genera el texto de la tarjeta cerrada (punto 6.2 del brief)
+function resumen(ses){
+  var B=ses.bloques||[], txt="";
+  if(!B.length) return "";
+  var pr=B.filter(function(b){ return /PRINCIPAL/i.test(b.titulo||""); })[0];
+  if(pr){
+    var ex=pr.ejercicios||[];
+    if(!ex.length) return "";
+    // Todos con el mismo nombre (un ejercicio sin nombre cuenta como "")
+    var mismo=ex.every(function(e){ return (e.nombre||"")===(ex[0].nombre||""); });
+    if(mismo){
+      var ds=ex.map(function(e){ return sinParen(e.nombre ? e.dosis : (e.dosis||"")); }).join(" · ");
+      txt=(ex[0].nombre && ex[0].nombre!==ses.nombre) ? ex[0].nombre+": "+ds : ds;
+    } else {
+      txt=ex.slice(0,2).map(function(e){
+        return e.nombre ? e.nombre+" · "+sinParen(e.dosis) : sinParen(e.dosis);
+      }).join(" · ");
+    }
+  } else {
+    // Sin PRINCIPAL: ¿son genéricos? (vacío o empieza con "BLOQUE")
+    var gen=B.every(function(b){ var t=b.titulo||""; return t===""||/^BLOQUE\b/i.test(t); });
+    if(gen){
+      // Primer ejercicio de cada bloque que no sea CALOR ni CALMA
+      txt=B.filter(function(b){ return !/CALOR|CALMA/i.test(b.titulo||""); })
+           .map(function(b){ var e=(b.ejercicios||[])[0]; if(!e) return ""; return e.nombre||sinParen(e.dosis); })
+           .filter(Boolean).join(" · ");
+    } else {
+      var vis=[];
+      B.forEach(function(b){ var t=cap((b.titulo||"").split(" · ")[0]); if(t && vis.indexOf(t)<0) vis.push(t); });
+      txt=vis.join(" · ");
+    }
+  }
+  return txt.length>80 ? txt.slice(0,78).trim()+"…" : txt;
+}
+
+function key(i){ return st.cat+"|"+st.tipo+"|"+st.w+"|"+i; }
+function set(o){ for(var k in o) st[k]=o[k]; render(); }
+
+// ─── Carga de datos ───────────────────────────────────────
+async function cargarData(cat){
+  st.loading=true; st.loadErr=""; render();
+  // t= redondeado a 5 min para cache de browser
+  var t=Math.floor(Date.now()/300000)*300000;
+  try{
+    var r=await fetch("data/"+cat+".json?t="+t);
+    if(!r.ok) throw new Error("HTTP "+r.status);
+    var d=await r.json();
+    store.set("data-"+cat, d);
+    st.data=d; st.loading=false; st.loadErr="";
+    if(st.w===null) st.w=semanaActual(d.semanas);
+    render();
+  }catch(e){
+    // Fallback a localStorage
+    var cached=store.get("data-"+cat);
+    if(cached){ st.data=cached; st.loading=false; render(); }
+    else{ st.loading=false; st.loadErr="No se pudo cargar la rutina. Verificá tu conexión."; render(); }
+  }
+}
+
+// ─── Vistas ───────────────────────────────────────────────
+function vistaInicio(){
+  return '<div class="inicio">'+
+    '<img src="'+LOGO+'" alt="Club Atlético de San Isidro">'+
+    '<h1 class="cond">CASI Juveniles<br>Postemporada 2027</h1><p>Elegí tu categoría</p>'+
+    '<div class="cats">'+
+    CATS.map(function(c){
+      return '<button data-cat="'+c+'" class="cond">'+c+'</button>';
+    }).join("")+
+    '</div><a class="pf" href="cargar.html">Acceso PF</a></div>';
+}
+
+function tablasHtml(d){
+  if(!d||!d.tablas||!d.tablas.length) return "";
+  // Solo las tablas del tipo actual
+  var ts=d.tablas.filter(function(t){ return t.tipo===st.tipo; });
+  if(!ts.length) return "";
+  var h='<div class="tablas-wrap"><button data-act="tablas" aria-expanded="'+st.tablas+'">Tablas de referencia'+(st.tablas?ICON.up:ICON.dn)+'</button>';
+  if(st.tablas){
+    h+='<div class="in">'+ts.map(function(t){
+      return '<h3 class="cond">'+esc(t.titulo)+'</h3><table><thead><tr>'+
+        t.columnas.map(function(c){ return '<th>'+esc(c)+'</th>'; }).join("")+
+        '</tr></thead><tbody>'+
+        t.filas.map(function(f){ return '<tr>'+f.map(function(c){ return '<td>'+esc(c)+'</td>'; }).join("")+'</tr>'; }).join("")+
+        '</tbody></table>'+(t.nota?'<div class="tn">'+esc(t.nota)+'</div>':"");
+    }).join("")+'</div>';
+  }
+  return h+'</div>';
+}
+
+function vistaPrincipal(){
+  var d=st.data;
+  if(st.loading) return '<header>'+encabezado()+'</header><div class="cargando">Cargando…</div>'+navHtml();
+  if(st.loadErr) return '<header>'+encabezado()+'</header><div class="error-carga">'+esc(st.loadErr)+'</div>'+navHtml();
+  if(!d) return '<header>'+encabezado()+'</header><div class="cargando">…</div>'+navHtml();
+
+  var sem=d.semanas;
+  if(st.w===null) st.w=semanaActual(sem);
+  var s=sem[st.w];
+  var S=s[st.tipo]||[];
+  // Sesiones que cuentan (no libres)
+  var sesContables=S.filter(function(x){ return !x.libre; });
+  var tot=sesContables.length;
+  var nd=sesContables.filter(function(x,_i){ var idx=S.indexOf(x); return !!st.done[key(idx)]; }).length;
+
+  var h='<header>'+encabezado()+'</header>';
+
+  // Selector de semanas
+  h+='<div class="wk" id="wk">'+
+    sem.map(function(x,i){ return '<button class="'+(i===st.w?"on":"")+(st.tipo==="campo"?x.libreCampo?" libre-ind":"":x.libreGym?" libre-ind":"")+'" data-w="'+i+'">Semana '+x.n+'</button>'; }).join("")+
+  '</div>';
+
+  // Encabezado de semana
+  var libreEsteTab=(st.tipo==="campo" ? !!s.libreCampo : !!s.libreGym);
+  var notaTipo=(st.tipo==="campo" ? s.notaCampo : s.notaGym)||"";
+  h+='<div class="h2"><h2 class="cond">'+rangoTxt(s)+'</h2>'+
+    (!libreEsteTab && tot ? '<span>'+nd+' de '+tot+' hechas</span>' : "")+
+  '</div>';
+  if(!libreEsteTab && tot) h+='<div class="bar"><div style="width:'+Math.round(nd/tot*100)+'%"></div></div>';
+  if(notaTipo) h+='<span class="nota-sem">'+esc(notaTipo)+'</span>';
+
+  // Tablas de referencia (solo en la pestaña que corresponde)
+  h+=tablasHtml(d);
+
+  // Semana libre
+  if(libreEsteTab){
+    var label=st.tipo==="campo"?"campo":"gimnasio";
+    h+='<div class="vacio"><b class="cond">Semana libre</b>Esta semana no hay entrenamientos de '+label+'.</div>';
+    return h+navHtml();
+  }
+
+  // Sin contenido
+  if(!S.length){
+    h+='<div class="vacio">Tu PF todavía no cargó esta semana.</div>';
+    return h+navHtml();
+  }
+
+  // Tarjetas
+  S.forEach(function(x,i){
+    var etq=(st.tipo==="gym"?"DÍA ":"SESIÓN ")+(x.orden||i+1);
+    // Día libre
+    if(x.libre){
+      h+='<div class="card libre"><div class="top" style="cursor:default"><span class="l">'+
+        '<span class="n">'+esc(etq)+'</span>'+
+        '<div class="nm cond">'+esc(x.motivo||"Libre")+'</div></span></div></div>';
+      return;
+    }
+    var op=i===st.o, dn=!!st.done[key(i)], asking=op&&!dn&&st.ask===i;
+    // Sesión sin nombre: el título grande es el etq y NO se muestra la etiqueta chica
+    var tieneNombre=x.nombre && x.nombre.trim()!=="";
+    h+='<div class="card'+(op?" op":"")+'">'+
+      '<button class="top" data-i="'+i+'" aria-expanded="'+op+'"><span class="l">'+
+        (tieneNombre ? '<span class="n">'+esc(etq)+'</span><div class="nm cond">'+esc(x.nombre)+'</div>' : '<div class="nm cond">'+esc(etq)+'</div>')+
+        (tieneNombre ? '<div class="sum">'+esc(resumen(x))+'</div>' : "")+
+      '</span>'+
+      '<span class="rt">'+(dn?'<span class="ok">Hecha</span>':"")+
+        (op?ICON.up:ICON.dn)+
+      '</span></button>';
+
+    if(op){
+      h+='<div class="det">';
+      (x.bloques||[]).forEach(function(b){
+        // Sin BISERIE/TRISERIE auto (punto 1b del brief)
+        var tituloBloque=b.titulo||"";
+        h+='<div class="bt">'+esc(tituloBloque)+'</div>';
+        if(b.nota) h+='<div class="bn">'+esc(b.nota)+'</div>';
+        (b.ejercicios||[]).forEach(function(e){
+          var tieneNombreEj=e.nombre&&e.nombre.trim()!=="";
+          h+='<div class="ex"><div class="tx">';
+          if(tieneNombreEj){
+            h+='<div class="en">'+esc(e.nombre)+'</div>';
+            if(e.dosis) h+='<div class="ed">'+esc(e.dosis)+'</div>';
+          } else {
+            // Sin nombre: la dosis es la línea principal
+            if(e.dosis) h+='<div class="ed">'+esc(e.dosis)+'</div>';
+          }
+          if(e.nota) h+='<div class="eo">'+esc(e.nota)+'</div>';
+          h+='</div>';
+          if(e.video) h+='<a class="vid" href="'+esc(e.video)+'" target="_blank" rel="noopener noreferrer">'+ICON.play+'Video</a>';
+          h+='</div>';
+        });
+      });
+
+      // Botón marcar como hecha
+      if(dn){
+        h+='<button class="mk" disabled>Sesión registrada</button>';
+      } else if(asking){
+        h+='<div class="fm"><b>Completá tus datos (te los pedimos una sola vez)</b>'+
+          '<label>Nombre<input id="fn" autocomplete="given-name" value="'+esc(st.f.n)+'"></label>'+
+          '<label>Apellido<input id="fa" autocomplete="family-name" value="'+esc(st.f.a)+'"></label>'+
+          '<label>Mail<input id="fe" type="email" autocomplete="email" value="'+esc(st.f.m)+'"></label>'+
+          '<div class="er" role="alert">'+esc(st.err)+'</div>'+
+          '<div class="idt">Lo usan tus PF para ver tu cumplimiento.</div>'+
+          '<button class="mk" data-confirm="'+i+'">Confirmar</button></div>';
+      } else {
+        h+='<button class="mk" data-mark="'+i+'">Marcar como hecha</button>';
+        if(st.id) h+='<div class="idt">Se registra como '+esc(st.id.nombre)+
+          ' · <button data-act="noyo">¿No sos vos?</button></div>';
+      }
+      h+='</div>';
+    }
+    h+='</div>';
+  });
+
+  return h+navHtml();
+}
+
+function encabezado(){
+  return '<img src="'+LOGO+'" alt="">'+
+    '<div><div class="t cond">CASI Juveniles</div><div class="s">Postemporada 2027</div></div>'+
+    '<button class="chip" data-act="cambiar" aria-label="Cambiar categoría">'+esc(st.cat)+' ▾</button>';
+}
+
+function navHtml(){
+  return '<nav>'+
+    '<button class="'+(st.tipo==="campo"?"on":"")+" cond"+'" data-tipo="campo">'+ICON.run+'Campo</button>'+
+    '<button class="'+(st.tipo==="gym"?"on":"")+" cond"+'" data-tipo="gym">'+ICON.gym+'Gimnasio</button>'+
+  '</nav>';
+}
+
+function render(){
+  var app=document.getElementById("app");
+  if(!st.cat){ app.innerHTML=vistaInicio(); document.body.style.paddingBottom="0"; return; }
+  document.body.style.paddingBottom="";
+  app.innerHTML=vistaPrincipal();
+  // Scroll al chip de semana activo
+  var on=document.querySelector("#wk .on"); if(on) on.scrollIntoView({inline:"center",block:"nearest"});
+  // Listeners en inputs del formulario
+  ["fn","fa","fe"].forEach(function(id){
+    var el=document.getElementById(id);
+    if(el) el.addEventListener("input",function(){
+      st.f={n:document.getElementById("fn").value,a:document.getElementById("fa").value,m:document.getElementById("fe").value};
+      st.err=""; var er=document.querySelector(".er"); if(er) er.textContent="";
+    });
+  });
+}
+
+function capNom(s){ return s.trim().toLowerCase().replace(/(^|\s)\S/g,function(c){ return c.toUpperCase(); }); }
+
+// Cola offline para registros
+var COLA_KEY="casi-cola";
+function colaGet(){ try{ return JSON.parse(localStorage.getItem(COLA_KEY))||[]; }catch(e){ return []; } }
+function colaSet(c){ try{ localStorage.setItem(COLA_KEY,JSON.stringify(c)); }catch(e){} }
+
+async function guardarRegistro(sesId, datos){
+  var docId=sesId+"_"+hashEmail(datos.email);
+  var payload={ categoria:datos.categoria, tipo:datos.tipo, semana:datos.semana,
+    sesionId:sesId, orden:datos.orden, nombre:datos.nombre, apellido:datos.apellido,
+    email:datos.email, ts:serverTimestamp() };
+  try{
+    await setDoc(doc(db,"registros",docId), payload);
+    return true;
+  }catch(e){
+    // Encolar para reintento
+    var cola=colaGet();
+    cola.push({docId, payload:{...payload, ts:null, _queued:Date.now()}});
+    colaSet(cola);
+    return false;
+  }
+}
+
+function hashEmail(email){
+  // djb2 simple, suficiente para ID determinístico
+  var h=5381, s=String(email).toLowerCase();
+  for(var i=0;i<s.length;i++) h=((h<<5)+h)+s.charCodeAt(i);
+  return (h>>>0).toString(36);
+}
+
+async function flushCola(){
+  var cola=colaGet(); if(!cola.length) return;
+  var pendiente=[];
+  for(var item of cola){
+    try{
+      var p={...item.payload, ts:serverTimestamp()};
+      delete p._queued;
+      await setDoc(doc(db,"registros",item.docId), p);
+    }catch(e){ pendiente.push(item); }
+  }
+  colaSet(pendiente);
+}
+
+window.addEventListener("online", flushCola);
+
+// ─── Interacciones ────────────────────────────────────────
+document.addEventListener("click", async function(ev){
+  var t=ev.target.closest("button,[data-cat],[data-act],[data-tipo],[data-w],[data-i],[data-mark],[data-confirm]");
+  if(!t||t.disabled) return;
+  var d=t.dataset;
+
+  if(d.cat){
+    store.set("cat",d.cat); st.cat=d.cat; st.w=null; st.o=-1; st.ask=-1; st.tablas=false; st.data=null;
+    store.set("tipo","campo"); st.tipo="campo";
+    render(); window.scrollTo(0,0);
+    cargarData(d.cat); return;
+  }
+  if(d.act==="cambiar"){ store.set("cat",null); set({cat:null, data:null}); window.scrollTo(0,0); return; }
+  if(d.act==="tablas"){ set({tablas:!st.tablas}); return; }
+  if(d.act==="noyo"){ st.id=null; store.set("id",null); set({ask:st.o}); return; }
+  if(d.tipo){ store.set("tipo",d.tipo); set({tipo:d.tipo, o:-1, ask:-1}); return; }
+  if(d.w){ set({w:+d.w, o:-1, ask:-1}); return; }
+  if(d.i!=null){ var ii=+d.i; set({o:st.o===ii?-1:ii, ask:-1, err:""}); return; }
+
+  if(d.mark!=null){
+    var m=+d.mark;
+    if(st.id){ await registrarHecha(m); }
+    else set({ask:m, err:""});
+    return;
+  }
+
+  if(d.confirm!=null){
+    var c=+d.confirm, f=st.f;
+    if(!f.n.trim()||!f.a.trim()){ set({err:"Completá nombre y apellido"}); return; }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.m.trim())){ set({err:"Ingresá un mail válido"}); return; }
+    st.id={ nombre:capNom(f.n)+" "+capNom(f.a), apellido:capNom(f.a), nombre_solo:capNom(f.n), mail:f.m.trim().toLowerCase() };
+    store.set("id",st.id);
+    await registrarHecha(c);
+  }
+});
+
+async function registrarHecha(i){
+  var d=st.data, s=d.semanas[st.w], S=s[st.tipo]||[], ses=S[i];
+  if(!ses) return;
+  var datos={ categoria:st.cat, tipo:st.tipo, semana:s.n, orden:ses.orden||i+1,
+    nombre:st.id.nombre_solo||st.id.nombre.split(" ")[0],
+    apellido:st.id.apellido||st.id.nombre.split(" ").slice(1).join(" "),
+    email:st.id.mail };
+  var sesId=ses.id||"local_"+st.cat+"_"+st.tipo+"_"+s.n+"_"+(ses.orden||i+1);
+  st.done[key(i)]=1; store.set("done",st.done); set({ask:-1, err:""});
+  await guardarRegistro(sesId, datos);
+}
+
+// ─── Inicio ───────────────────────────────────────────────
+render();
+if(st.cat) cargarData(st.cat);
+// Intentar vaciar cola al cargar
+flushCola();
+</script>
+</body>
+</html>
