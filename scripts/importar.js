@@ -53,6 +53,13 @@ async function crearTemporadaSiNoExiste() {
   if (!snap.exists) {
     await ref.set(TEMPORADA);
     console.log("config/temporada creado.");
+  } else {
+    // Siempre actualizar fin y finPorCategoria para reflejar cambios en el código
+    await ref.update({
+      fin: TEMPORADA.fin,
+      finPorCategoria: TEMPORADA.finPorCategoria
+    });
+    console.log("config/temporada actualizado (fin + finPorCategoria).");
   }
 }
 
