@@ -1,6 +1,6 @@
 {
   "categoria": "M16",
-  "actualizado": "2026-12-13T15:32:51.218Z",
+  "actualizado": "2026-12-13T15:36:03.052Z",
   "tablas": [
     {
       "tipo": "campo",
@@ -96,7 +96,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "BPlPmAXtMYqjsUVnT4OO",
+          "id": "qDvIFOYVAxeCgRNKYHFA",
           "orden": 1,
           "nombre": "",
           "libre": false,
@@ -116,7 +116,7 @@
           ]
         },
         {
-          "id": "GqIty0UgeKUryyyvu9Ya",
+          "id": "ehJVznbIFdsoKYEd1c0B",
           "orden": 2,
           "nombre": "",
           "libre": false,
@@ -148,7 +148,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "HEbrY3aGoojJlvM06j5l",
+          "id": "qjkAn4lJfuxv4f4jjSAn",
           "orden": 1,
           "nombre": "",
           "libre": false,
@@ -168,7 +168,7 @@
           ]
         },
         {
-          "id": "SH6c9yxBua9Gow9nzpQi",
+          "id": "3Hj3NmnF5Z2lLon04dUZ",
           "orden": 2,
           "nombre": "",
           "libre": false,
@@ -200,7 +200,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "kOZyRscErfdBcMgyjeVk",
+          "id": "UoOgQcff02yPHFUGJCMr",
           "orden": 1,
           "nombre": "",
           "libre": false,
@@ -220,7 +220,7 @@
           ]
         },
         {
-          "id": "Ver8RAP0ueW6dDL4SGwm",
+          "id": "lJUT4nNUVGxOfvCoJcIH",
           "orden": 2,
           "nombre": "",
           "libre": false,
@@ -252,7 +252,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "OMApELehtwzjp58bd9hO",
+          "id": "CjOHKLSAchdszCARkUgO",
           "orden": 1,
           "nombre": "",
           "libre": false,
@@ -272,7 +272,7 @@
           ]
         },
         {
-          "id": "wakgVAVboFLlyo9uQ58S",
+          "id": "zERtD1LHz5Fk60gi5b4V",
           "orden": 2,
           "nombre": "",
           "libre": false,
@@ -292,28 +292,6 @@
           ]
         }
       ],
-      "gym": []
-    },
-    {
-      "n": 8,
-      "desde": "2027-02-01",
-      "hasta": "2027-02-07",
-      "libreCampo": false,
-      "notaCampo": "",
-      "libreGym": false,
-      "notaGym": "",
-      "campo": [],
-      "gym": []
-    },
-    {
-      "n": 9,
-      "desde": "2027-02-08",
-      "hasta": "2027-02-14",
-      "libreCampo": false,
-      "notaCampo": "",
-      "libreGym": false,
-      "notaGym": "",
-      "campo": [],
       "gym": []
     }
   ]

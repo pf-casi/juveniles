@@ -1,6 +1,6 @@
 {
   "categoria": "M17",
-  "actualizado": "2026-12-13T15:32:51.218Z",
+  "actualizado": "2026-12-13T15:36:03.052Z",
   "tablas": [
     {
       "tipo": "campo",
@@ -33,7 +33,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "jGf0JQULJbz3IJqMkhYX",
+          "id": "RLXt965Z7E1eN63yRa9T",
           "orden": 1,
           "nombre": "Velocidad máxima",
           "libre": false,
@@ -164,7 +164,7 @@
           ]
         },
         {
-          "id": "b0vOlEOAIsQZmtzIw0k6",
+          "id": "foMJs3igdrewWqT9oVIx",
           "orden": 2,
           "nombre": "Aceleración",
           "libre": false,
@@ -297,7 +297,7 @@
       ],
       "gym": [
         {
-          "id": "OH10f4RtxvLsH4ekeOzU",
+          "id": "8D9RExeyaf0661kePXUg",
           "orden": 1,
           "nombre": "",
           "libre": false,
@@ -357,7 +357,7 @@
           ]
         },
         {
-          "id": "2t12rvAi2xyoynXSD8mv",
+          "id": "OqNNTLWT3Z8XN54ZTegx",
           "orden": 2,
           "nombre": "",
           "libre": false,
@@ -423,7 +423,7 @@
           ]
         },
         {
-          "id": "i08zwgMRnHfZTyAR2OBI",
+          "id": "ILewe43d3s0904J8tfNv",
           "orden": 3,
           "nombre": "",
           "libre": false,
@@ -477,7 +477,7 @@
           ]
         },
         {
-          "id": "iRCi2QgyKBIpdz979vC7",
+          "id": "NWn0xZuxl5mz9bOPkmMw",
           "orden": 4,
           "nombre": "",
           "libre": false,
@@ -532,7 +532,7 @@
           ]
         },
         {
-          "id": "n9Zv5vXd16bGPctfOUwy",
+          "id": "xwqOqxnUBPs5yJm8wqo7",
           "orden": 5,
           "nombre": "",
           "libre": false,
@@ -609,7 +609,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "IV59t1caiSBYcuzD0tBW",
+          "id": "c8XpcHhNJsiEOGOM9YFZ",
           "orden": 1,
           "nombre": "Velocidad máxima",
           "libre": false,
@@ -734,7 +734,7 @@
           ]
         },
         {
-          "id": "8GJYF85y0bh50Fu7hiY9",
+          "id": "R88FYEyyslN200XS6Rk3",
           "orden": 2,
           "nombre": "Aceleración",
           "libre": false,
@@ -861,7 +861,7 @@
       ],
       "gym": [
         {
-          "id": "Z3x6bu9AScIxNxxCtNE4",
+          "id": "XWNjZYYWe6Z5UIxb7uY3",
           "orden": 1,
           "nombre": "",
           "libre": false,
@@ -927,7 +927,7 @@
           ]
         },
         {
-          "id": "YtzvfLzFl5s6cisu0Njs",
+          "id": "cIdiosn5nUJ9cBXPwwYl",
           "orden": 2,
           "nombre": "",
           "libre": false,
@@ -987,7 +987,7 @@
           ]
         },
         {
-          "id": "fUtYhGZp5GDxag6oU8dk",
+          "id": "NU52HzFNceJ8wN8QrLHu",
           "orden": 3,
           "nombre": "",
           "libre": false,
@@ -1047,7 +1047,7 @@
           ]
         },
         {
-          "id": "6aQmX5xABTWyVkuxMv4j",
+          "id": "GSiIl1eDMb5aR5SdQwDN",
           "orden": 4,
           "nombre": "",
           "libre": true,
@@ -1055,7 +1055,7 @@
           "bloques": []
         },
         {
-          "id": "RkoQdX5wtSJf0WTN4c69",
+          "id": "EWTW5UCJxxukeUZbAcGf",
           "orden": 5,
           "nombre": "",
           "libre": true,
@@ -1074,7 +1074,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "mvLx7M0Db4Z0aWQVQchM",
+          "id": "ohozLLexHCTfHTJL4IUS",
           "orden": 1,
           "nombre": "Velocidad máxima",
           "libre": false,
@@ -1217,7 +1217,7 @@
           ]
         },
         {
-          "id": "MJFcncTDHvpabh1dCzHs",
+          "id": "HBNXWNKcim8JZx7TxQn3",
           "orden": 2,
           "nombre": "Aceleración",
           "libre": false,
@@ -1368,7 +1368,7 @@
       ],
       "gym": [
         {
-          "id": "J8u2FrnV88RpRiSnevP2",
+          "id": "YwsS1uQ0xSpYRfuq3CX0",
           "orden": 1,
           "nombre": "",
           "libre": false,
@@ -1434,7 +1434,7 @@
           ]
         },
         {
-          "id": "G9pr2TUZxlzC4cDNohiy",
+          "id": "tMdbscnxIrA3L9NjT5Wj",
           "orden": 2,
           "nombre": "",
           "libre": false,
@@ -1494,7 +1494,7 @@
           ]
         },
         {
-          "id": "wYhIC89veWzunxUzvsy7",
+          "id": "AJwSIH6L5plJlB9U9SOo",
           "orden": 3,
           "nombre": "",
           "libre": false,
@@ -1554,7 +1554,7 @@
           ]
         },
         {
-          "id": "ekQYcaSSNBpW4z5Q5LDC",
+          "id": "U5Qg7z3oONdVTUxImKkR",
           "orden": 4,
           "nombre": "",
           "libre": true,
@@ -1562,7 +1562,7 @@
           "bloques": []
         },
         {
-          "id": "GOVsoO4UUb8boDlXYiR4",
+          "id": "fC6Z40BGxskIwgvd22X2",
           "orden": 5,
           "nombre": "",
           "libre": true,
@@ -1581,7 +1581,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "rUZ7PvrCciQrZvhwhANN",
+          "id": "J0nJGa142K5bCON3reKn",
           "orden": 1,
           "nombre": "Velocidad máxima",
           "libre": false,
@@ -1724,7 +1724,7 @@
           ]
         },
         {
-          "id": "86KkxAm2Sc5HIrbtGCjO",
+          "id": "HroYTAnMWHTIEG79tAEi",
           "orden": 2,
           "nombre": "Aceleración",
           "libre": false,
@@ -1875,7 +1875,7 @@
       ],
       "gym": [
         {
-          "id": "znaXD4j3BYrvHopOr5os",
+          "id": "yWnfjxydanWftO3GSlLj",
           "orden": 1,
           "nombre": "",
           "libre": false,
@@ -1952,7 +1952,7 @@
           ]
         },
         {
-          "id": "ogvKYMrxzZeWxtXnvpO2",
+          "id": "ls1DZfcMbBOXXRHXt6zM",
           "orden": 2,
           "nombre": "",
           "libre": false,
@@ -2029,7 +2029,7 @@
           ]
         },
         {
-          "id": "ASzPb58uPUHRO0rjU3zw",
+          "id": "zcsVPUA1b3YVBPff9ZuY",
           "orden": 3,
           "nombre": "",
           "libre": true,
@@ -2037,7 +2037,7 @@
           "bloques": []
         },
         {
-          "id": "qA2rFvx2rWWoq62mJtLD",
+          "id": "V6YBbBdybtED3pCs14Yo",
           "orden": 4,
           "nombre": "",
           "libre": false,
@@ -2114,7 +2114,7 @@
           ]
         },
         {
-          "id": "Oo6gjujeoiztvggHYHLb",
+          "id": "wljI7PXpjW6INzZrdFus",
           "orden": 5,
           "nombre": "",
           "libre": false,
@@ -2202,7 +2202,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "IRn6lGA4ORhX9uQKBkP0",
+          "id": "NPMpUmoOwHKZMzjuh5SK",
           "orden": 1,
           "nombre": "Velocidad máxima",
           "libre": false,
@@ -2351,7 +2351,7 @@
           ]
         },
         {
-          "id": "j6gt42yy3UOOw5isqZh1",
+          "id": "ynAFVsSjJFGomn8lNbFA",
           "orden": 2,
           "nombre": "Aceleración",
           "libre": false,
@@ -2502,7 +2502,7 @@
       ],
       "gym": [
         {
-          "id": "y7XbJf1hXvRRM1FNoHGv",
+          "id": "tag1gnyMdIUohuiyGvOd",
           "orden": 1,
           "nombre": "",
           "libre": false,
@@ -2579,7 +2579,7 @@
           ]
         },
         {
-          "id": "2f4UGzJpGBga4oKm0gMK",
+          "id": "gsthX1iOwJfeUUjBdc93",
           "orden": 2,
           "nombre": "",
           "libre": false,
@@ -2656,7 +2656,7 @@
           ]
         },
         {
-          "id": "9Nedu4EsWRo858ZifHft",
+          "id": "3sNsh3dE7m9yBkqsD8a9",
           "orden": 3,
           "nombre": "",
           "libre": true,
@@ -2664,7 +2664,7 @@
           "bloques": []
         },
         {
-          "id": "XCStDBgYzGPHICYFpkWf",
+          "id": "hnkM4UJBFRM7Ox4Uadt0",
           "orden": 4,
           "nombre": "",
           "libre": false,
@@ -2741,7 +2741,7 @@
           ]
         },
         {
-          "id": "p8cuc5pTIMp8BBlH98Jb",
+          "id": "lc3Z5sNhvMefRvRLunJw",
           "orden": 5,
           "nombre": "",
           "libre": false,
@@ -2829,7 +2829,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "pwtU0iz0559ENGJdWiDp",
+          "id": "bqnpUFCumWQaWXByfhvd",
           "orden": 1,
           "nombre": "Velocidad máxima",
           "libre": false,
@@ -2972,7 +2972,7 @@
           ]
         },
         {
-          "id": "DUdni4InuelSHNhyyi28",
+          "id": "lfSxrqzd4TabcdXye9WE",
           "orden": 2,
           "nombre": "Aceleración",
           "libre": false,
@@ -3123,7 +3123,7 @@
       ],
       "gym": [
         {
-          "id": "oezeZGTlsht7st76R9dr",
+          "id": "GtLzkb2egqyjVDE7tmwQ",
           "orden": 1,
           "nombre": "",
           "libre": false,
@@ -3200,7 +3200,7 @@
           ]
         },
         {
-          "id": "wzH83m1pHR86CfLUllYz",
+          "id": "VGfOkHMcOHGbUoFd2DHP",
           "orden": 2,
           "nombre": "",
           "libre": false,
@@ -3277,7 +3277,7 @@
           ]
         },
         {
-          "id": "RihuFwb5rmazi3TtzpxS",
+          "id": "vQqP1suqBeCNmQXUjxEq",
           "orden": 3,
           "nombre": "",
           "libre": true,
@@ -3285,7 +3285,7 @@
           "bloques": []
         },
         {
-          "id": "gCiQyDwlL82sAi2z94Jw",
+          "id": "JQnW0JJ28NO59BysuetV",
           "orden": 4,
           "nombre": "",
           "libre": false,
@@ -3362,7 +3362,7 @@
           ]
         },
         {
-          "id": "sFFTuhjDsqVn5cBmoi4R",
+          "id": "nkco0y35hrVIjCBtl2nJ",
           "orden": 5,
           "nombre": "",
           "libre": false,
@@ -3450,7 +3450,7 @@
       "notaGym": "",
       "campo": [
         {
-          "id": "B6xaYsUeAsI1dmsYrp54",
+          "id": "qP51N4K9V2sGx80KJD2c",
           "orden": 1,
           "nombre": "Velocidad máxima",
           "libre": false,
@@ -3599,7 +3599,7 @@
           ]
         },
         {
-          "id": "M7BdNfBGIfvyrsArTu0H",
+          "id": "rlD7fPyKpAgd9Z54MmJ8",
           "orden": 2,
           "nombre": "Aceleración",
           "libre": false,
@@ -3750,7 +3750,7 @@
       ],
       "gym": [
         {
-          "id": "Jkch00G0AqDui78XG5ug",
+          "id": "yqLcEoGTJ5pz1HX0eEQf",
           "orden": 1,
           "nombre": "",
           "libre": false,
@@ -3827,7 +3827,7 @@
           ]
         },
         {
-          "id": "9JPHQelGPD5cP0uhrzHx",
+          "id": "jowZti5U4yLCePXVe8xk",
           "orden": 2,
           "nombre": "",
           "libre": false,
@@ -3904,7 +3904,7 @@
           ]
         },
         {
-          "id": "Rkvp5VSRFgY9eXMK9B6h",
+          "id": "mNcOIZTfEJXITQdpFsmE",
           "orden": 3,
           "nombre": "",
           "libre": true,
@@ -3912,7 +3912,7 @@
           "bloques": []
         },
         {
-          "id": "n4yyiyhDIU8wiNQH6saY",
+          "id": "eprBSfHORJwZQKuHc3uU",
           "orden": 4,
           "nombre": "",
           "libre": false,
@@ -3989,7 +3989,7 @@
           ]
         },
         {
-          "id": "iZs3hIfwn81n5UVRmJJ2",
+          "id": "RN7EnpYVcpdB7kASMeKt",
           "orden": 5,
           "nombre": "",
           "libre": false,
@@ -4066,28 +4066,6 @@
           ]
         }
       ]
-    },
-    {
-      "n": 8,
-      "desde": "2027-02-01",
-      "hasta": "2027-02-07",
-      "libreCampo": false,
-      "notaCampo": "",
-      "libreGym": false,
-      "notaGym": "",
-      "campo": [],
-      "gym": []
-    },
-    {
-      "n": 9,
-      "desde": "2027-02-08",
-      "hasta": "2027-02-14",
-      "libreCampo": false,
-      "notaCampo": "",
-      "libreGym": false,
-      "notaGym": "",
-      "campo": [],
-      "gym": []
     }
   ]
 }
