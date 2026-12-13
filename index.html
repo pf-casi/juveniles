@@ -48,7 +48,8 @@
 import { db } from "./assets/firebase.js";
 import { doc, setDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/11.1.0/firebase-firestore.js";
 
-var LOGO = "assets/logo-casi.png";
+var LOGO        = "assets/logo-casi.png";         // con círculo → pantalla inicio
+var LOGO_HEADER = "assets/logo-casi-header.png";  // sin círculo → header
 var CATS = ["M12","M13","M14","M15","M16","M17","M19"];
 var store = {
   get: function(k){ try{ return JSON.parse(localStorage.getItem("casi-"+k)); }catch(e){ return null; } },
@@ -299,7 +300,7 @@ function vistaPrincipal(){
 }
 
 function encabezado(){
-  return '<img src="'+LOGO+'" alt="">'+
+  return '<img src="'+LOGO_HEADER+'" alt="">'+
     '<div><div class="t cond">CASI Juveniles</div><div class="s">Postemporada 2027</div></div>'+
     '<button class="chip" data-act="cambiar" aria-label="Cambiar categoría">'+esc(st.cat)+' ▾</button>';
 }
