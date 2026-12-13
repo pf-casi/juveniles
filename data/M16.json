@@ -1,0 +1,352 @@
+{
+  "categoria": "M16",
+  "actualizado": "2026-12-13T14:49:55.131Z",
+  "tablas": [],
+  "semanas": [
+    {
+      "n": 1,
+      "desde": "2026-12-14",
+      "hasta": "2026-12-20",
+      "libreCampo": false,
+      "notaCampo": "",
+      "libreGym": false,
+      "notaGym": "",
+      "campo": [
+        {
+          "id": "WNOWg4qhdYvLizxMwQ2z",
+          "orden": 1,
+          "nombre": "Pasadas",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Pasadas",
+                  "dosis": "8x150 (pausa entre pasadas 1:15′)",
+                  "nota": "Consultar tiempo de pasada en tabla. Volumen 2000m, resistencia 500m",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jd2MDTd1rbgkKBlbMlAS",
+          "orden": 2,
+          "nombre": "Intermitente",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Intermitente",
+                  "dosis": "(50m-10″x20″- Duración 4′) x2 (Macropausa 2′) (50m-10″x10″-Duracion 4′) x2 (Macropausa 2.30′)",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gym": []
+    },
+    {
+      "n": 2,
+      "desde": "2026-12-21",
+      "hasta": "2026-12-27",
+      "libreCampo": false,
+      "notaCampo": "",
+      "libreGym": false,
+      "notaGym": "",
+      "campo": [
+        {
+          "id": "LgTNo1p3mV8dN76G08NM",
+          "orden": 1,
+          "nombre": "Pasadas",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Pasadas",
+                  "dosis": "11x200 (pausa entre pasadas 1:15′)",
+                  "nota": "Consultar tiempo de pasada en tabla. Volumen 2200m, resistencia 600m",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "SCUiuYNCYokuo8NVu0xx",
+          "orden": 2,
+          "nombre": "Bronco partida",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Bronco partida",
+                  "dosis": "(20m-40m-60m x5)",
+                  "nota": "Vuelta siempre al trote. Pausa 2′. 2 bloques",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gym": []
+    },
+    {
+      "n": 3,
+      "desde": "2026-12-28",
+      "hasta": "2027-01-03",
+      "libreCampo": false,
+      "notaCampo": "",
+      "libreGym": false,
+      "notaGym": "",
+      "campo": [
+        {
+          "id": "0BFK6Fm19uZDYL4Q8ZxR",
+          "orden": 1,
+          "nombre": "Pasadas",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Pasadas",
+                  "dosis": "3x300 + 6x150 + 6x100 (pausa entre pasadas 1:15′)",
+                  "nota": "Consultar tiempo de pasada en tabla. Volumen 2400m, resistencia 700m",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "VlU7Ntyo6brTXFa6rmiD",
+          "orden": 2,
+          "nombre": "Pasadas velocidad",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Pasadas velocidad",
+                  "dosis": "(20mts x6) (30mts x6) (40mts x6)",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gym": []
+    },
+    {
+      "n": 4,
+      "desde": "2027-01-04",
+      "hasta": "2027-01-10",
+      "libreCampo": false,
+      "notaCampo": "",
+      "libreGym": false,
+      "notaGym": "",
+      "campo": [],
+      "gym": []
+    },
+    {
+      "n": 5,
+      "desde": "2027-01-11",
+      "hasta": "2027-01-17",
+      "libreCampo": false,
+      "notaCampo": "",
+      "libreGym": false,
+      "notaGym": "",
+      "campo": [],
+      "gym": []
+    },
+    {
+      "n": 6,
+      "desde": "2027-01-18",
+      "hasta": "2027-01-24",
+      "libreCampo": false,
+      "notaCampo": "",
+      "libreGym": false,
+      "notaGym": "",
+      "campo": [],
+      "gym": []
+    },
+    {
+      "n": 7,
+      "desde": "2027-01-25",
+      "hasta": "2027-01-31",
+      "libreCampo": false,
+      "notaCampo": "",
+      "libreGym": false,
+      "notaGym": "",
+      "campo": [
+        {
+          "id": "SJGxSY4t9v083rj9XP2k",
+          "orden": 1,
+          "nombre": "I.L.C.O.",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "I.L.C.O.",
+                  "dosis": "x2 + 1x200 (pausa entre pasadas 1:15′)",
+                  "nota": "Consultar tiempo de pasada en tabla",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "x6ouOPt1t3h2O5jkvBHZ",
+          "orden": 2,
+          "nombre": "Vuelta cancha",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Vuelta cancha",
+                  "dosis": "1:1 - 50mts 3/4 de V.Max. y 50mts trote, 2 vueltas, 2 bloques",
+                  "nota": "2′ de pausa entre bloques",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gym": []
+    },
+    {
+      "n": 8,
+      "desde": "2027-02-01",
+      "hasta": "2027-02-07",
+      "libreCampo": false,
+      "notaCampo": "",
+      "libreGym": false,
+      "notaGym": "",
+      "campo": [
+        {
+          "id": "Vatp7ewkLItP83F4sCGL",
+          "orden": 1,
+          "nombre": "Pasadas",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Pasadas",
+                  "dosis": "2x400 + 10x200 (pausa entre pasadas 1:15′)",
+                  "nota": "Consultar tiempo de pasada en tabla. Volumen 2800m, resistencia 900m",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "4ydmoZdXKJvFlNhCQso7",
+          "orden": 2,
+          "nombre": "Bronco partido",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Bronco partido",
+                  "dosis": "(20mts-40mts-60mts) x5",
+                  "nota": "Completar en 1′ - pausa 2′",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gym": []
+    },
+    {
+      "n": 9,
+      "desde": "2027-02-08",
+      "hasta": "2027-02-14",
+      "libreCampo": false,
+      "notaCampo": "",
+      "libreGym": false,
+      "notaGym": "",
+      "campo": [
+        {
+          "id": "I6O47KXnTbPQdCU5VXn2",
+          "orden": 1,
+          "nombre": "Pasadas",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Pasadas",
+                  "dosis": "3x500 + 150x10 (pausa entre pasadas 1:15′)",
+                  "nota": "Consultar tiempo de pasada en tabla. Volumen 3000m, resistencia 1000m",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lqkClsQVWR5CkhPwkzca",
+          "orden": 2,
+          "nombre": "Pasadas velocidad",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Pasadas velocidad",
+                  "dosis": "(30mts x6) pausa 40″ (40mts x6) pausa 1′ (50mts x6)",
+                  "nota": "Pausa 1:15′",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gym": []
+    }
+  ]
+}
