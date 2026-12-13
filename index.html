@@ -106,6 +106,8 @@ async function cargarData(cat){
     store.set("data-"+cat, d);
     st.data=d; st.loading=false; st.loadErr="";
     if(st.w===null) st.w=semanaActual(d.semanas);
+    // Si la categoría no tiene gym y el tipo guardado era gym, resetear a campo
+    if(st.tipo==="gym" && !tieneGym(d)){ st.tipo="campo"; store.set("tipo","campo"); }
     render();
   }catch(e){
     // Fallback a localStorage
@@ -208,7 +210,7 @@ function vistaPrincipal(){
     h+='<div class="card'+(op?" op":"")+'">'+
       '<button class="top" data-i="'+i+'" aria-expanded="'+op+'"><span class="l">'+
         (tieneNombre ? '<span class="n">'+esc(etq)+'</span><div class="nm cond">'+esc(x.nombre)+'</div>' : '<div class="nm cond">'+esc(etq)+'</div>')+
-        (tieneNombre ? '<div class="sum">'+esc(resumen(x))+'</div>' : "")+
+        (function(){ var r=resumen(x); return r ? '<div class="sum">'+esc(r)+'</div>' : ""; })()+
       '</span>'+
       '<span class="rt">'+(dn?'<span class="ok">Hecha</span>':"")+
         (op?ICON.up:ICON.dn)+
@@ -268,7 +270,13 @@ function encabezado(){
     '<button class="chip" data-act="cambiar" aria-label="Cambiar categoría">'+esc(st.cat)+' ▾</button>';
 }
 
+function tieneGym(d){
+  return d && d.semanas && d.semanas.some(function(s){ return (s.gym||[]).length>0; });
+}
+
 function navHtml(){
+  var hayGym=tieneGym(st.data);
+  if(!hayGym) return '<nav><button class="on cond" data-tipo="campo" style="grid-column:1/-1">'+ICON.run+'Campo</button></nav>';
   return '<nav>'+
     '<button class="'+(st.tipo==="campo"?"on":"")+" cond"+'" data-tipo="campo">'+ICON.run+'Campo</button>'+
     '<button class="'+(st.tipo==="gym"?"on":"")+" cond"+'" data-tipo="gym">'+ICON.gym+'Gimnasio</button>'+
