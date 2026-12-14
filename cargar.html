@@ -1410,31 +1410,18 @@ async function cargarListaPF(){
 function vistaAltaPF(){
   var lista=stPF.lista;
   return '<div class="contenido">'+
-    '<div style="padding:14px 16px 0;display:flex;align-items:center;gap:8px">'+
+    '<div style="padding:14px 16px 8px;display:flex;align-items:center;gap:8px">'+
       '<button class="btn-sec" data-act="ir-rutinas">←</button>'+
       '<span style="font-size:18px;font-weight:600;font-family:\'Barlow Condensed\',sans-serif">Profes</span>'+
     '</div>'+
-    '<div style="padding:12px 16px 0">'+
-      '<div style="font-size:13px;font-weight:600;color:#555;margin-bottom:8px">Alta de PF</div>'+
-      '<div class="form-row"><label>Nombre</label><input id="pf-nombre" autocomplete="off"></div>'+
-      '<div class="form-row"><label>Mail</label><input id="pf-mail" type="email" autocomplete="off"></div>'+
-      '<div class="form-row"><label>Categorías</label>'+
-        '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:4px">'+
-          CATS_TODAS.map(c=>'<label style="display:flex;align-items:center;gap:5px;font-size:15px;cursor:pointer;min-height:44px">'+
-            '<input type="checkbox" class="pf-cat" value="'+c+'" style="width:18px;height:18px">'+c+'</label>').join("")+
-        '</div>'+
-      '</div>'+
-      '<div class="er" id="alta-err"></div>'+
-      '<div style="font-size:12px;color:#555;margin-bottom:12px">El PF va a recibir un mail para elegir su contraseña.</div>'+
-      '<button class="btn-prim" id="btn-alta-pf" style="min-height:48px;width:100%;font-size:16px">Dar de alta</button>'+
-      '<div id="alta-ok" style="color:#1A6B00;font-size:14px;margin-top:8px"></div>'+
-    '</div>'+
-    // ── Lista de PF ──────────────────────────────────────────
-    '<div style="padding:0 16px 8px">'+
-      '<div style="font-size:13px;font-weight:600;color:#555;margin:16px 0 8px">Lista de profes</div>'+
-      (stPF.cargando?'<div style="color:#555;font-size:14px;padding:8px 0">Cargando…</div>':
-       stPF.err?'<div style="color:#A32D2D;font-size:13px">'+esc(stPF.err)+'</div>':
-       !lista.length?'<div style="color:#555;font-size:14px;padding:8px 0">Sin profes aún.</div>':
+    // ── Lista primero ────────────────────────────────────────
+    '<div style="padding:0 16px">'+
+      (stPF.cargando?
+        '<div style="color:#555;font-size:14px;padding:12px 0">Cargando lista…</div>':
+       stPF.err?
+        '<div style="color:#A32D2D;font-size:13px;padding:8px 0;background:#FFF0F0;border-radius:8px;padding:10px 12px;margin-bottom:8px">'+esc(stPF.err)+'</div>':
+       !lista.length?
+        '<div style="color:#555;font-size:14px;padding:12px 0">Sin profes aún.</div>':
        lista.map(function(u){
          var activo=u.activo!==false;
          var cats=(u.categorias||[]).map(c=>'<span style="font-size:11px;font-weight:600;padding:2px 7px;border-radius:9px;background:#F0F0F0;color:#444">'+esc(c)+'</span>').join(" ");
@@ -1448,6 +1435,22 @@ function vistaAltaPF(){
              (activo?"Activo":"Desactivado")+'</div>'+
          '</div>';
        }).join(""))+
+    '</div>'+
+    // ── Alta ────────────────────────────────────────────────
+    '<div style="padding:4px 16px 0;border-top:1px solid #EEEEEE;margin-top:8px">'+
+      '<div style="font-size:13px;font-weight:600;color:#555;margin:12px 0 8px">Dar de alta</div>'+
+      '<div class="form-row"><label>Nombre</label><input id="pf-nombre" autocomplete="off"></div>'+
+      '<div class="form-row"><label>Mail</label><input id="pf-mail" type="email" autocomplete="off"></div>'+
+      '<div class="form-row"><label>Categorías</label>'+
+        '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:4px">'+
+          CATS_TODAS.map(c=>'<label style="display:flex;align-items:center;gap:5px;font-size:15px;cursor:pointer;min-height:44px">'+
+            '<input type="checkbox" class="pf-cat" value="'+c+'" style="width:18px;height:18px">'+c+'</label>').join("")+
+        '</div>'+
+      '</div>'+
+      '<div class="er" id="alta-err"></div>'+
+      '<div style="font-size:12px;color:#555;margin-bottom:12px">El PF va a recibir un mail para elegir su contraseña.</div>'+
+      '<button class="btn-prim" id="btn-alta-pf" style="min-height:48px;width:100%;font-size:16px">Dar de alta</button>'+
+      '<div id="alta-ok" style="color:#1A6B00;font-size:14px;margin-top:8px"></div>'+
     '</div>'+
   '</div>'+tabBar();
 }
