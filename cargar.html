@@ -138,9 +138,9 @@ import {
 } from "https://www.gstatic.com/firebasejs/11.1.0/firebase-firestore.js";
 
 // ── Íconos de tab bar (mismos que index.html) ──────────────
-var ICON_RUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>';
+var ICON_RUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>';
 var ICON_GYM = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6.5h1M4 9v6M7 6v12M17 6v12M20 9v6M7 12h10"/></svg>';
-var ICON_SEG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M5 20l4-6 3 3 2-4 4 7"/><path d="M9 14l-1-5 4-2 3 2"/></svg>';
+var ICON_SEG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M9 10l-2 5 3 2 2-3 2 3 3-2-2-5"/><path d="M12 7v3"/></svg>';
 
 // ── Estado global ─────────────────────────────────────────
 var st = {
@@ -369,7 +369,7 @@ function vistaRutinas(){
   // Tarjetas "+ Sesión" y "+ Día libre"
   h += '<div style="padding:0 16px 8px">'+
     '<button class="add-ses-card" data-act="nueva-ses">+ '+(st.tipo==="gym"?"Día":"Sesión")+'</button>'+
-    '<button class="add-ses-card" style="font-size:14px;color:#777;border-color:#DDD" data-act="dia-libre">+ Día libre</button>'+
+    '<button class="add-ses-card" style="font-size:14px;color:#777;border-color:#DDD" data-act="abrir-dia-libre">+ Día libre</button>'+
   '</div>';
 
   h += '</div>'; // contenido
@@ -509,6 +509,7 @@ function vistaPanel(){
       '<button class="panel-item" data-act-ord="'+p.sesId+'" data-dir="-1">Subir</button>'+
       '<button class="panel-item" data-act-ord="'+p.sesId+'" data-dir="1">Bajar</button>'+
       (otraCat ? '<button class="panel-item" data-act-ses-otra-cat="'+p.sesId+'">Copiar a '+esc(otraCat)+'</button>' : '')+
+      (!ses.libre ? '<button class="panel-item" data-act-ses-conv-libre="'+p.sesId+'">Convertir en día libre</button>' : '')+
       (ses.publicado ? '<button class="panel-item" data-act-ses-desp="'+p.sesId+'">Despublicar</button>' : '')+
       '<div class="panel-sep"></div>'+
       '<button class="panel-item rojo" data-act-ses-del="'+p.sesId+'">Eliminar</button>'+
@@ -542,6 +543,18 @@ function vistaPanel(){
     h += '<div class="panel" id="panel-historial">'+
       '<div class="panel-head"><h3>Historial</h3><button data-act="cerrar-panel">✕</button></div>'+
       '<div id="hist-body"><div class="vacio">Cargando…</div></div>'+
+    '</div>';
+
+  } else if(p.tipo==="motivo-libre"){
+    // Panel para nuevo día libre o convertir sesión en día libre
+    h += '<div class="panel">'+
+      '<div class="panel-head"><h3>Día libre</h3><button data-act="cerrar-panel">✕</button></div>'+
+      '<div style="padding:8px 20px 24px">'+
+        '<label style="font-size:13px;color:#555;display:block;margin-bottom:6px">Motivo (opcional)</label>'+
+        '<input id="inp-motivo" class="edit-block" placeholder="Ej: Gimnasio cerrado, Feriado…" value="'+esc(p.motivo||"")+'" style="min-height:48px;font-size:16px">'+
+        '<div style="height:12px"></div>'+
+        '<button class="btn-prim" id="btn-motivo-ok" data-ses="'+(p.sesId||"")+'" style="width:100%;min-height:48px;font-size:16px">'+(p.sesId?"Convertir en día libre":"Agregar día libre")+'</button>'+
+      '</div>'+
     '</div>';
 
   } else if(p.tipo==="editar-campo"){
@@ -1224,6 +1237,23 @@ function bindEvents(){
     if(txt.trim()) pegarVarios(st.panel.sesId, +st.panel.bi, txt);
   });
 
+  // Día libre: confirmar motivo
+  var btnMotivoOK = document.getElementById("btn-motivo-ok");
+  if(btnMotivoOK) btnMotivoOK.addEventListener("click", async ()=>{
+    var motivo = (document.getElementById("inp-motivo")?.value||"").replace(/^\s+|\s+$/g,"");
+    var sesId = btnMotivoOK.dataset.ses;
+    if(sesId){
+      // Convertir sesión existente en día libre
+      await updateDoc(doc(db,"sesiones",sesId),{libre:true,motivo,nombre:"",bloques:[],borrador:null,publicado:false,actualizado:serverTimestamp(),actualizadoPor:st.usuario.uid});
+      st.sesAbierta=null;
+    } else {
+      // Nueva sesión libre
+      await nuevaSesion(true, motivo);
+    }
+    st.panel=null;
+    await cargarSesiones(); render();
+  });
+
   // Campo inline OK
   var btnCampoOK = document.getElementById("btn-campo-ok");
   if(btnCampoOK) btnCampoOK.addEventListener("click", aplicarCampoInline);
@@ -1271,7 +1301,7 @@ function bindEvents(){
 }
 
 function onClickApp(ev){
-  var t = ev.target.closest("[data-act],[data-tab],[data-w],[data-cat],[data-alt-cat],[data-abrir],[data-cerrar],[data-panel-ses],[data-panel-ej],[data-panel-pegar],[data-add-ej],[data-add-bloque],[data-ej-nota],[data-ej-video],[data-ej-subir],[data-ej-bajar],[data-ej-del],[data-act-ses-dup],[data-act-ses-historial],[data-act-ord],[data-act-ses-otra-cat],[data-act-ses-desp],[data-act-ses-del],[data-restaurar],[data-restaurar-ver],[data-seg-cat],[data-tbl-del],[data-tbl-addfila],[data-tbl-delfila],[data-tbl-addcol]");
+  var t = ev.target.closest("[data-act],[data-tab],[data-w],[data-cat],[data-alt-cat],[data-abrir],[data-cerrar],[data-panel-ses],[data-panel-ej],[data-panel-pegar],[data-add-ej],[data-add-bloque],[data-ej-nota],[data-ej-video],[data-ej-subir],[data-ej-bajar],[data-ej-del],[data-act-ses-dup],[data-act-ses-historial],[data-act-ord],[data-act-ses-otra-cat],[data-act-ses-conv-libre],[data-act-ses-desp],[data-act-ses-del],[data-restaurar],[data-restaurar-ver],[data-seg-cat],[data-tbl-del],[data-tbl-addfila],[data-tbl-delfila],[data-tbl-addcol]");
   if(!t||t.disabled) return;
   var d = t.dataset;
 
@@ -1312,7 +1342,7 @@ function onClickApp(ev){
 
   // Sesiones
   if(d.act==="nueva-ses"){ nuevaSesion(false); return; }
-  if(d.act==="dia-libre"){ nuevaSesion(true,"Libre"); return; }
+  if(d.act==="abrir-dia-libre"){ st.panel={tipo:"motivo-libre",sesId:"",motivo:""}; render(); return; }
   if(d.abrir){ st.sesAbierta=d.abrir; render(); return; }
   if(d.cerrar){ st.sesAbierta=null; render(); return; }
 
@@ -1335,6 +1365,7 @@ function onClickApp(ev){
   if(d.actSesHistorial){ st.panel={tipo:"historial",sesId:d.actSesHistorial}; render(); mostrarHistorial(d.actSesHistorial); return; }
   if(d.actOrd){ reordenarSesion(d.actOrd, +d.dir); return; }
   if(d.actSesOtraCat){ copiarOtraCat(d.actSesOtraCat); return; }
+  if(d.actSesConvLibre){ st.panel={tipo:"motivo-libre",sesId:d.actSesConvLibre,motivo:""}; render(); return; }
   if(d.actSesDesp){ despublicarSesion(d.actSesDesp); return; }
   if(d.actSesDel){ eliminarSesion(d.actSesDel); return; }
 

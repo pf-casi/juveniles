@@ -2,7 +2,7 @@
 // Usada por index.html (vista chicos) y cargar.html (vista previa del PF)
 
 export var ICON = {
-  run: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="14" cy="4.5" r="1.8"/><path d="M6 20l4-5 3 2.5 1.5-5.5"/><path d="M8.5 11l3-3 4 2 2.5 3"/><path d="M11.5 8L9.5 13"/></svg>',
+  run: '<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>',
   gym: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6M7 6v12M17 6v12M20 9v6M7 12h10"/></svg>',
   up:  '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>',
   dn:  '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>',
