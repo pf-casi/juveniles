@@ -1075,20 +1075,31 @@ function tablasEditorRow(t, ti){
   return h;
 }
 
-var stSeg = { registros:[], cargando:false, filtCat:"", filtSem:"" };
+var stSeg = { registros:[], cargando:false, filtCat:"", filtSem:"", err:"" };
 async function cargarRegistros(){
   if(!st.usuario) return;
-  stSeg.cargando=true; render();
+  stSeg.cargando=true; stSeg.err=""; render();
   try{
     var cats=st.usuario.rol==="admin"?CATS_TODAS:(st.usuario.categorias||[]);
     var filtCat=stSeg.filtCat||cats[0]||"";
+    // Sin orderBy en la query para evitar requerir índice compuesto; ordenamos en cliente
     var q=filtCat
-      ? query(collection(db,"registros"),where("categoria","==",filtCat),orderBy("ts","desc"),limit(500))
-      : query(collection(db,"registros"),orderBy("ts","desc"),limit(500));
+      ? query(collection(db,"registros"),where("categoria","==",filtCat),limit(500))
+      : query(collection(db,"registros"),limit(500));
     var snap=await getDocs(q);
-    stSeg.registros=snap.docs.map(d=>({id:d.id,...d.data()}));
+    var docs=snap.docs.map(d=>({id:d.id,...d.data()}));
+    // Ordenar por ts descendente en cliente
+    docs.sort(function(a,b){
+      var ta=a.ts&&a.ts.toMillis?a.ts.toMillis():0;
+      var tb=b.ts&&b.ts.toMillis?b.ts.toMillis():0;
+      return tb-ta;
+    });
+    stSeg.registros=docs;
     if(!stSeg.filtCat&&cats.length) stSeg.filtCat=cats[0];
-  }catch(e){ console.error(e); }
+  }catch(e){
+    console.error(e);
+    stSeg.err="Error al cargar registros: "+e.message+(e.message&&e.message.includes("index")?" — necesita índice compuesto en Firestore":"");
+  }
   stSeg.cargando=false; render();
 }
 function exportarCSV(){
@@ -1121,6 +1132,7 @@ function vistaSeguimiento(){
     '<button class="btn-prim" data-act="seg-exportar">CSV</button>'+
   '</div>';
   if(stSeg.cargando){ h+='<div class="vacio">Cargando…</div>'; }
+  else if(stSeg.err){ h+='<div class="vacio" style="color:#A32D2D;white-space:pre-wrap">'+esc(stSeg.err)+'</div>'; }
   else if(!stSeg.registros.length){ h+='<div class="vacio">Sin registros aún.</div>'; }
   else {
     var total=rows.length, unicos=new Set(rows.map(r=>r.email||r.nombre)).size;
