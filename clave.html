@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CASI Juveniles · Contraseña</title>
+<meta name="theme-color" content="#0A0A0A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{background:#F2F2F2;font-family:Barlow,sans-serif;color:#0A0A0A;min-height:100dvh;display:flex;flex-direction:column;align-items:center}
+.header{width:100%;max-width:480px;background:#0A0A0A;display:flex;align-items:center;padding:10px 16px;gap:12px}
+.header img{width:64px;height:64px;object-fit:contain;flex:none}
+.header-title{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:20px;color:#FFF;letter-spacing:.5px}
+.card{width:100%;max-width:480px;background:#FFF;border-radius:16px;padding:28px 20px 32px;margin:24px 16px;box-shadow:0 2px 8px rgba(0,0,0,.07)}
+h1{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:26px;margin-bottom:6px}
+.mail{font-size:15px;color:#555;margin-bottom:24px;word-break:break-all}
+label{display:block;font-size:13px;font-weight:600;color:#555;margin-bottom:5px}
+input[type=password]{width:100%;min-height:48px;border:1.5px solid #BDBDBD;border-radius:10px;padding:0 14px;font-family:Barlow,sans-serif;font-size:16px;background:#FFF;color:#0A0A0A;outline:none;transition:border-color .15s}
+input[type=password]:focus{border-color:#5BB8F5}
+.campo{margin-bottom:18px}
+.err{font-size:13px;color:#A32D2D;margin-top:5px;min-height:18px}
+.btn-prim{display:block;width:100%;min-height:48px;border:0;border-radius:10px;background:#5BB8F5;color:#0A0A0A;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:18px;cursor:pointer;margin-top:8px;transition:opacity .15s}
+.btn-prim:disabled{opacity:.5;cursor:default}
+.ok-titulo{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:26px;margin-bottom:12px}
+.ok-sub{font-size:16px;color:#555;margin-bottom:28px}
+.msg-error{font-size:15px;color:#0A0A0A;margin-bottom:24px;line-height:1.5}
+</style>
+</head>
+<body>
+<header class="header">
+  <img src="assets/logo-casi-header.png" alt="CASI">
+  <span class="header-title">CASI Juveniles</span>
+</header>
+<div id="app"><div style="padding:40px 20px;text-align:center;color:#555">Cargando…</div></div>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/11.1.0/firebase-app.js";
+import { getAuth, verifyPasswordResetCode, confirmPasswordReset }
+  from "https://www.gstatic.com/firebasejs/11.1.0/firebase-auth.js";
+import { firebaseConfig } from "./assets/firebase.js";
+
+var auth = getAuth(initializeApp(firebaseConfig, "clave-app"));
+var app  = document.getElementById("app");
+
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+
+var params = new URLSearchParams(location.search);
+var mode   = params.get("mode");
+var oobCode = params.get("oobCode");
+
+if(mode === "resetPassword" && oobCode){
+  verifyPasswordResetCode(auth, oobCode).then(function(email){
+    renderForm(email);
+  }).catch(function(){
+    renderLinkVencido();
+  });
+} else if(mode){
+  renderGenerico();
+} else {
+  renderGenerico();
+}
+
+function renderForm(email){
+  app.innerHTML =
+    '<div class="card">' +
+      '<h1>Elegi tu contrasena</h1>' +
+      '<p class="mail">' + esc(email) + '</p>' +
+      '<div class="campo">' +
+        '<label for="inp-clave">Contrasena</label>' +
+        '<input type="password" id="inp-clave" autocomplete="new-password" placeholder="Minimo 6 caracteres">' +
+        '<div class="err" id="err-clave"></div>' +
+      '</div>' +
+      '<div class="campo">' +
+        '<label for="inp-clave2">Repetir contrasena</label>' +
+        '<input type="password" id="inp-clave2" autocomplete="new-password" placeholder="Repetir">' +
+        '<div class="err" id="err-clave2"></div>' +
+      '</div>' +
+      '<button class="btn-prim" id="btn-guardar">Guardar</button>' +
+      '<div class="err" id="err-general" style="margin-top:10px"></div>' +
+    '</div>';
+
+  document.getElementById("btn-guardar").addEventListener("click", function(){
+    var c1 = document.getElementById("inp-clave").value;
+    var c2 = document.getElementById("inp-clave2").value;
+    var e1 = document.getElementById("err-clave");
+    var e2 = document.getElementById("err-clave2");
+    var eg = document.getElementById("err-general");
+    e1.textContent = ""; e2.textContent = ""; eg.textContent = "";
+    var ok = true;
+    if(c1.length < 6){ e1.textContent = "Minimo 6 caracteres"; ok = false; }
+    if(c2 !== c1){ e2.textContent = "Las contrasenas no coinciden"; ok = false; }
+    if(!ok) return;
+    var btn = document.getElementById("btn-guardar");
+    btn.disabled = true;
+    btn.textContent = "Guardando...";
+    confirmPasswordReset(auth, oobCode, c1).then(function(){
+      renderOk();
+    }).catch(function(err){
+      btn.disabled = false;
+      btn.textContent = "Guardar";
+      if(err.code === "auth/expired-action-code" || err.code === "auth/invalid-action-code"){
+        renderLinkVencido();
+      } else {
+        eg.textContent = "No se pudo guardar. Intentalo de nuevo.";
+      }
+    });
+  });
+}
+
+function renderOk(){
+  app.innerHTML =
+    '<div class="card">' +
+      '<p class="ok-titulo">Listo, ya tenes tu contrasena</p>' +
+      '<p class="ok-sub">Ya podés entrar a la app con tu mail y esta contrasena.</p>' +
+      '<a href="cargar.html"><button class="btn-prim">Entrar</button></a>' +
+    '</div>';
+}
+
+function renderLinkVencido(){
+  app.innerHTML =
+    '<div class="card">' +
+      '<p class="ok-titulo" style="color:#A32D2D">Este link ya no sirve</p>' +
+      '<p class="msg-error">El link venció o ya fue usado. Pedi uno nuevo desde Acceso PF → Olvide mi contrasena.</p>' +
+      '<a href="cargar.html"><button class="btn-prim">Ir a Acceso PF</button></a>' +
+    '</div>';
+}
+
+function renderGenerico(){
+  app.innerHTML =
+    '<div class="card">' +
+      '<p class="ok-titulo">Link no válido</p>' +
+      '<p class="msg-error">Este link no corresponde a ninguna accion reconocida.</p>' +
+      '<a href="index.html"><button class="btn-prim">Ir al inicio</button></a>' +
+    '</div>';
+}
+</script>
+</body>
+</html>
