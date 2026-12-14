@@ -99,6 +99,8 @@ select.chip-cat{appearance:none;-webkit-appearance:none;background:#5BB8F5 url("
 .seg-box{width:28px;height:28px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;font-family:'Barlow Condensed',sans-serif;flex:none}
 .seg-box.hecha{background:#5BB8F5;color:#0A0A0A}
 .seg-box.no{background:#E6E6E6;color:#888}
+.pf-row{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #F0F0F0;cursor:pointer;min-height:56px}
+.pf-row:active{background:#F9F9F9}
 .seg-btn-csv{display:block;width:calc(100% - 32px);margin:16px 16px 0;min-height:44px;border-radius:12px;border:1.5px solid #0A0A0A;background:#FFF;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:16px;cursor:pointer}
 
 /* ── Botón publicar (sticky bottom encima del tab bar) ──── */
@@ -173,6 +175,7 @@ var ICON_SEG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strok
 // ── Estado global ─────────────────────────────────────────
 var st = {
   usuario: null,     // {uid, nombre, rol, categorias, activo}
+  errLogin: "",      // mensaje de error persistente en pantalla de login
   vista: "login",    // login | rutinas | seguimiento | tablas | papelera | alta-pf | config
   cat: null,
   tipo: "campo",
@@ -197,7 +200,7 @@ onAuthStateChanged(auth, async user => {
   if(!user){ st.usuario=null; st.vista="login"; render(); return; }
   try{
     const snap = await getDoc(doc(db,"usuarios",user.uid));
-    if(!snap.exists()||!snap.data().activo){ await signOut(auth); return; }
+    if(!snap.exists()||!snap.data().activo){ st.errLogin="Tu usuario está desactivado. Hablá con Agustín."; await signOut(auth); return; }
     const d = snap.data();
     st.usuario = { uid:user.uid, nombre:d.nombre||user.email, rol:d.rol, categorias:d.categorias||[], activo:true };
     st.cat = st.cat || st.usuario.categorias[0] || null;
@@ -304,7 +307,7 @@ function vistaLogin(){
     '<h1 class="cond">CASI · PF</h1>'+
     '<div class="campo"><label>Mail</label><input id="l-mail" type="email" autocomplete="email" placeholder="tu@mail.com"></div>'+
     '<div class="campo"><label>Contraseña</label><input id="l-pass" type="password" autocomplete="current-password"></div>'+
-    '<div class="er-login" id="l-err">'+esc(st.err)+'</div>'+
+    '<div class="er-login" id="l-err">'+esc(st.errLogin||st.err||"")+'</div>'+
     '<button class="btn-prim" id="l-btn">Ingresar</button>'+
     '<div style="text-align:center;margin-top:12px">'+
       '<button class="link-txt" id="l-reset">Olvidé mi contraseña</button>'+
@@ -633,6 +636,34 @@ function vistaPanel(){
       '</div>'+
     '</div>';
 
+  } else if(p.tipo==="det-pf"){
+    var u=stPF.lista.find(function(x){ return x.uid===p.uid; })||{uid:p.uid,nombre:p.uid,categorias:[],activo:true};
+    var esSelf=u.uid===st.usuario.uid;
+    var activo=u.activo!==false;
+    h+='<div class="panel">'+
+      '<div class="panel-head"><h3>'+esc(u.nombre||u.email||u.uid)+'</h3><button data-act="cerrar-panel">✕</button></div>'+
+      '<div style="padding:8px 20px 24px">'+
+        '<div style="font-size:13px;color:#777;margin-bottom:14px">'+esc(u.email||"")+'</div>'+
+        // Categorías
+        '<div style="font-size:13px;font-weight:600;margin-bottom:8px">Categorías</div>'+
+        '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px">'+
+          CATS_TODAS.map(c=>'<label style="display:flex;align-items:center;gap:4px;font-size:15px;cursor:pointer;min-height:40px">'+
+            '<input type="checkbox" class="pf-edit-cat" value="'+c+'"'+(( u.categorias||[]).includes(c)?" checked":"")+' style="width:18px;height:18px">'+c+'</label>').join("")+
+        '</div>'+
+        '<div class="er" id="pf-edit-err"></div>'+
+        '<button class="btn-prim" id="btn-pf-cats" data-uid="'+esc(u.uid)+'" style="min-height:44px;width:100%;margin-bottom:12px">Guardar categorías</button>'+
+        // Password
+        '<button class="btn-sec" id="btn-pf-pass" data-uid="'+esc(u.uid)+'" data-email="'+esc(u.email||"")+'" style="min-height:44px;width:100%;margin-bottom:4px">Reenviar mail de contraseña</button>'+
+        '<div style="font-size:11px;color:#999;margin-bottom:14px">Puede caer en spam.</div>'+
+        // Activar / Desactivar (no para sí mismo)
+        (!esSelf?
+          '<button class="btn-sec" id="btn-pf-toggle" data-uid="'+esc(u.uid)+'" data-activo="'+(activo?"true":"false")+'" style="min-height:44px;width:100%;color:'+(activo?"#A32D2D":"#1A6B00")+'">'+
+            (activo?"Desactivar usuario":"Reactivar usuario")+
+          '</button>'
+          :
+          '<div style="font-size:12px;color:#999;text-align:center">No podés desactivarte a vos mismo.</div>')+
+      '</div>'+
+    '</div>';
   } else if(p.tipo==="editar-campo"){
     h += '<div class="panel">'+
       '<div class="panel-head"><h3>'+esc(p.label||"Editar")+'</h3><button data-act="cerrar-panel">✕</button></div>'+
@@ -1153,6 +1184,7 @@ function tablasEditorRow(t, ti){
 
 // ── SEGUIMIENTO ────────────────────────────────────────────
 var stSeg = { registros:[], sesiones:[], cargando:false, err:"", vista:"semana", semSeg:1, filtro:"todos", detChico:null };
+var stPF  = { lista:[], cargando:false, err:"" };
 
 function fmtJugador(apellido, nombre){
   if(apellido) return apellido+", "+nombre;
@@ -1365,13 +1397,25 @@ function segVistaAcumulado(){
   return h+'</div>';
 }
 
+async function cargarListaPF(){
+  stPF.cargando=true; stPF.err=""; render();
+  try{
+    var snap=await getDocs(collection(db,"usuarios"));
+    stPF.lista=snap.docs.map(d=>({uid:d.id,...d.data()}))
+      .sort((a,b)=>(a.nombre||"").localeCompare(b.nombre||"","es"));
+  }catch(e){ stPF.err="Error al cargar profes: "+(e.message||""); }
+  stPF.cargando=false; render();
+}
+
 function vistaAltaPF(){
+  var lista=stPF.lista;
   return '<div class="contenido">'+
     '<div style="padding:14px 16px 0;display:flex;align-items:center;gap:8px">'+
       '<button class="btn-sec" data-act="ir-rutinas">←</button>'+
-      '<span style="font-size:18px;font-weight:600;font-family:\'Barlow Condensed\',sans-serif">Alta de PF</span>'+
+      '<span style="font-size:18px;font-weight:600;font-family:\'Barlow Condensed\',sans-serif">Profes</span>'+
     '</div>'+
-    '<div style="padding:12px 16px">'+
+    '<div style="padding:12px 16px 0">'+
+      '<div style="font-size:13px;font-weight:600;color:#555;margin-bottom:8px">Alta de PF</div>'+
       '<div class="form-row"><label>Nombre</label><input id="pf-nombre" autocomplete="off"></div>'+
       '<div class="form-row"><label>Mail</label><input id="pf-mail" type="email" autocomplete="off"></div>'+
       '<div class="form-row"><label>Categorías</label>'+
@@ -1384,6 +1428,26 @@ function vistaAltaPF(){
       '<div style="font-size:12px;color:#555;margin-bottom:12px">El PF va a recibir un mail para elegir su contraseña.</div>'+
       '<button class="btn-prim" id="btn-alta-pf" style="min-height:48px;width:100%;font-size:16px">Dar de alta</button>'+
       '<div id="alta-ok" style="color:#1A6B00;font-size:14px;margin-top:8px"></div>'+
+    '</div>'+
+    // ── Lista de PF ──────────────────────────────────────────
+    '<div style="padding:0 16px 8px">'+
+      '<div style="font-size:13px;font-weight:600;color:#555;margin:16px 0 8px">Lista de profes</div>'+
+      (stPF.cargando?'<div style="color:#555;font-size:14px;padding:8px 0">Cargando…</div>':
+       stPF.err?'<div style="color:#A32D2D;font-size:13px">'+esc(stPF.err)+'</div>':
+       !lista.length?'<div style="color:#555;font-size:14px;padding:8px 0">Sin profes aún.</div>':
+       lista.map(function(u){
+         var activo=u.activo!==false;
+         var cats=(u.categorias||[]).map(c=>'<span style="font-size:11px;font-weight:600;padding:2px 7px;border-radius:9px;background:#F0F0F0;color:#444">'+esc(c)+'</span>').join(" ");
+         return '<div class="pf-row" data-pf-uid="'+esc(u.uid)+'">'+
+           '<div style="flex:1;min-width:0">'+
+             '<div style="font-weight:600;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">'+esc(u.nombre||u.email||u.uid)+'</div>'+
+             '<div style="font-size:12px;color:#777;margin-bottom:4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">'+esc(u.email||"")+'</div>'+
+             '<div style="display:flex;gap:4px;flex-wrap:wrap">'+cats+'</div>'+
+           '</div>'+
+           '<div style="flex:none;font-size:12px;font-weight:600;color:'+(activo?"#1A6B00":"#999")+'">'+
+             (activo?"Activo":"Desactivado")+'</div>'+
+         '</div>';
+       }).join(""))+
     '</div>'+
   '</div>'+tabBar();
 }
@@ -1415,7 +1479,7 @@ function bindEvents(){
   if(lBtn) lBtn.addEventListener("click", async ()=>{
     var mail=document.getElementById("l-mail").value.trim();
     var pass=document.getElementById("l-pass").value;
-    document.getElementById("l-err").textContent="";
+    st.errLogin=""; document.getElementById("l-err").textContent="";
     try{ await signInWithEmailAndPassword(auth,mail,pass); }
     catch(e){ document.getElementById("l-err").textContent=tradErr(e.code); }
   });
@@ -1504,6 +1568,49 @@ function bindEvents(){
   var btnAlta = document.getElementById("btn-alta-pf");
   if(btnAlta) btnAlta.addEventListener("click", altaPF);
 
+  var btnPfCats = document.getElementById("btn-pf-cats");
+  if(btnPfCats) btnPfCats.addEventListener("click", async function(){
+    var uid=this.dataset.uid;
+    var cats=[...document.querySelectorAll(".pf-edit-cat:checked")].map(c=>c.value);
+    var errEl=document.getElementById("pf-edit-err");
+    errEl.textContent="";
+    try{
+      await updateDoc(doc(db,"usuarios",uid),{categorias:cats});
+      var u=stPF.lista.find(x=>x.uid===uid); if(u) u.categorias=cats;
+      errEl.style.color="#1A6B00"; errEl.textContent="Guardado.";
+    }catch(e){ errEl.style.color="#A32D2D"; errEl.textContent="Error: "+(e.message||""); }
+  });
+
+  var btnPfPass = document.getElementById("btn-pf-pass");
+  if(btnPfPass) btnPfPass.addEventListener("click", async function(){
+    var email=this.dataset.email;
+    var errEl=document.getElementById("pf-edit-err");
+    errEl.textContent="";
+    if(!email){ errEl.style.color="#A32D2D"; errEl.textContent="Sin mail registrado."; return; }
+    try{
+      await sendPasswordResetEmail(auth,email);
+      errEl.style.color="#1A6B00"; errEl.textContent="Mail enviado. Puede caer en spam.";
+    }catch(e){ errEl.style.color="#A32D2D"; errEl.textContent="Error: "+(e.message||e.code||""); }
+  });
+
+  var btnPfToggle = document.getElementById("btn-pf-toggle");
+  if(btnPfToggle) btnPfToggle.addEventListener("click", async function(){
+    var uid=this.dataset.uid;
+    var activoActual=this.dataset.activo==="true";
+    var accion=activoActual?"desactivar":"reactivar";
+    var u=stPF.lista.find(x=>x.uid===uid);
+    var nombre=u?u.nombre||u.email||uid:uid;
+    if(!confirm((activoActual?"¿Desactivar a ":"¿Reactivar a ")+nombre+"?"+(activoActual?" No va a poder ingresar.":""))) return;
+    var errEl=document.getElementById("pf-edit-err");
+    errEl.textContent="";
+    try{
+      var nuevoActivo=!activoActual;
+      await updateDoc(doc(db,"usuarios",uid),{activo:nuevoActivo});
+      if(u) u.activo=nuevoActivo;
+      st.panel={tipo:"det-pf",uid:uid}; render();
+    }catch(e){ errEl.style.color="#A32D2D"; errEl.textContent="Error: "+(e.message||""); }
+  });
+
   // Config
   var btnCfg = document.getElementById("btn-guardar-cfg");
   if(btnCfg) btnCfg.addEventListener("click", guardarConfig);
@@ -1518,7 +1625,7 @@ function bindEvents(){
 }
 
 function onClickApp(ev){
-  var t = ev.target.closest("[data-act],[data-tab],[data-w],[data-cat],[data-alt-cat],[data-abrir],[data-cerrar],[data-panel-ses],[data-panel-ej],[data-panel-pegar],[data-add-ej],[data-add-bloque],[data-ej-nota],[data-ej-video],[data-ej-subir],[data-ej-bajar],[data-ej-del],[data-act-ses-dup],[data-act-ses-historial],[data-act-ord],[data-act-ses-otra-cat],[data-act-ses-conv-libre],[data-act-ses-desp],[data-act-ses-del],[data-restaurar],[data-restaurar-ver],[data-seg-vista],[data-seg-sem],[data-seg-filtro],[data-seg-det],[data-tbl-del],[data-tbl-addfila],[data-tbl-delfila],[data-tbl-addcol]");
+  var t = ev.target.closest("[data-act],[data-tab],[data-w],[data-cat],[data-alt-cat],[data-abrir],[data-cerrar],[data-panel-ses],[data-panel-ej],[data-panel-pegar],[data-add-ej],[data-add-bloque],[data-ej-nota],[data-ej-video],[data-ej-subir],[data-ej-bajar],[data-ej-del],[data-act-ses-dup],[data-act-ses-historial],[data-act-ord],[data-act-ses-otra-cat],[data-act-ses-conv-libre],[data-act-ses-desp],[data-act-ses-del],[data-restaurar],[data-restaurar-ver],[data-seg-vista],[data-seg-sem],[data-seg-filtro],[data-seg-det],[data-tbl-del],[data-tbl-addfila],[data-tbl-delfila],[data-tbl-addcol],[data-pf-uid]");
   if(!t||t.disabled) return;
   var d = t.dataset;
 
@@ -1538,7 +1645,7 @@ function onClickApp(ev){
   // Navegación
   if(d.act==="ir-rutinas"){ st.vista="rutinas"; st.panel=null; render(); return; }
   if(d.act==="ir-papelera"){ st.vista="papelera"; st.panel=null; cargarPapelera().then(render); return; }
-  if(d.act==="ir-alta"){ st.vista="alta-pf"; st.panel=null; render(); return; }
+  if(d.act==="ir-alta"){ st.vista="alta-pf"; st.panel=null; stPF.lista=[]; cargarListaPF(); return; }
   if(d.act==="ir-config"){ st.vista="config"; st.panel=null; render(); return; }
   if(d.act==="ir-tablas"){ st.vista="tablas"; st.panel=null; stTablas.tablas=[]; cargarTablas(); return; }
 
@@ -1598,6 +1705,9 @@ function onClickApp(ev){
   if(d.segFiltro){ stSeg.filtro=d.segFiltro; render(); return; }
   if(d.segDet){ st.panel={tipo:"det-chico",email:d.segDet}; render(); return; }
   if(d.act==="seg-exportar"){ exportarCSV(); return; }
+
+  // Lista PF — abrir panel
+  if(d.pfUid){ st.panel={tipo:"det-pf",uid:d.pfUid}; render(); return; }
 
   // Tablas
   if(d.act==="tbl-guardar"){ guardarTablas(); return; }
@@ -1661,6 +1771,7 @@ async function altaPF(){
     document.getElementById("alta-ok").textContent="PF dado de alta. Se envió un mail para elegir contraseña.";
     document.getElementById("pf-nombre").value=""; document.getElementById("pf-mail").value="";
     document.querySelectorAll(".pf-cat").forEach(c=>c.checked=false);
+    cargarListaPF(); // refrescar lista
   }catch(e){ errEl.textContent="Error: "+(e.code==="auth/email-already-in-use"?"Ese mail ya tiene cuenta.":e.message); }
 }
 
