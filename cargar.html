@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>CASI Juveniles · PF</title>
+<title>CASI · PF</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/app.css">
@@ -269,7 +269,7 @@ function vistaContenido(){
 function vistaLogin(){
   return '<div class="login-wrap">'+
     '<img src="assets/logo-casi.png" alt="" style="width:80px;height:80px;display:block;margin:0 auto 16px;border-radius:50%">'+
-    '<h1 class="cond">CASI Juveniles · PF</h1>'+
+    '<h1 class="cond">CASI · PF</h1>'+
     '<div class="campo"><label>Mail</label><input id="l-mail" type="email" autocomplete="email" placeholder="tu@mail.com"></div>'+
     '<div class="campo"><label>Contraseña</label><input id="l-pass" type="password" autocomplete="current-password"></div>'+
     '<div class="er-login" id="l-err">'+esc(st.err)+'</div>'+
@@ -1180,7 +1180,7 @@ function vistaConfig(){
       '<div class="form-row"><label>Fin</label><input id="cfg-fin" type="date" value="'+esc(cfg.fin||"")+'"></div>'+
       '<div class="er" id="cfg-err"></div>'+
       '<button class="btn-prim" id="btn-guardar-cfg" style="min-height:48px;width:100%;font-size:16px;margin-bottom:12px">Guardar</button>'+
-      '<a href="https://github.com/pf-casi/juveniles/actions/workflows/sync.yml" target="_blank" rel="noopener" class="btn-prim" style="display:block;text-align:center;text-decoration:none;padding:14px;border-radius:10px">Publicar ya (abre GitHub Actions)</a>'+
+      '<a href="https://github.com/pf-casi/postemporada/actions/workflows/sync.yml" target="_blank" rel="noopener" class="btn-prim" style="display:block;text-align:center;text-decoration:none;padding:14px;border-radius:10px">Publicar ya (abre GitHub Actions)</a>'+
     '</div>'+
   '</div>'+tabBar();
 }

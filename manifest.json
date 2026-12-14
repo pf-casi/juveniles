@@ -1,7 +1,7 @@
 {
-  "name": "CASI Juveniles",
-  "short_name": "CASI Juveniles",
-  "description": "Entrenamientos de postemporada · CASI Juveniles 2027",
+  "name": "CASI Postemporada",
+  "short_name": "Postemporada",
+  "description": "Entrenamientos de postemporada · CASI 2026-2027",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
