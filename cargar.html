@@ -1461,6 +1461,7 @@ function vistaAltaPF(){
 
 function vistaConfig(){
   var cfg = st.tempConfig||{nombre:"Postemporada 2027",inicio:"2026-12-14",fin:"2027-02-14"};
+  var hgs = cfg.horariosGym||{};
   return '<div class="contenido">'+
     '<div style="padding:14px 16px 0;display:flex;align-items:center;gap:8px">'+
       '<button class="btn-sec" data-act="ir-rutinas">←</button>'+
@@ -1470,6 +1471,12 @@ function vistaConfig(){
       '<div class="form-row"><label>Nombre</label><input id="cfg-nombre" value="'+esc(cfg.nombre||"")+'"></div>'+
       '<div class="form-row"><label>Inicio (lunes)</label><input id="cfg-inicio" type="date" value="'+esc(cfg.inicio||"")+'"></div>'+
       '<div class="form-row"><label>Fin</label><input id="cfg-fin" type="date" value="'+esc(cfg.fin||"")+'"></div>'+
+      '<div style="font-size:13px;font-weight:600;color:#555;margin:16px 0 6px">Horarios de gimnasio</div>'+
+      '<div style="font-size:12px;color:#888;margin-bottom:10px">Si la categoría no tiene rutinas de gym, se muestra este texto en la pestaña Gimnasio. Dejalo vacío si no aplica.</div>'+
+      CATS_TODAS.map(c=>
+        '<div class="form-row"><label style="min-width:46px">'+c+'</label>'+
+        '<input id="hg-'+c+'" value="'+esc(hgs[c]||"")+'" placeholder="Ej: Lunes y miércoles de 17.30 a 18.30hs"></div>'
+      ).join("")+
       '<div class="er" id="cfg-err"></div>'+
       '<button class="btn-prim" id="btn-guardar-cfg" style="min-height:48px;width:100%;font-size:16px;margin-bottom:12px">Guardar</button>'+
       '<a href="https://github.com/pf-casi/postemporada/actions/workflows/sync.yml" target="_blank" rel="noopener" class="btn-prim" style="display:block;text-align:center;text-decoration:none;padding:14px;border-radius:10px">Publicar ya (abre GitHub Actions)</a>'+
@@ -1800,10 +1807,15 @@ async function guardarConfig(){
   var inicio=document.getElementById("cfg-inicio").value;
   var fin=document.getElementById("cfg-fin").value;
   if(!nombre||!inicio||!fin){ document.getElementById("cfg-err").textContent="Completá todos los campos."; return; }
+  var horariosGym={};
+  CATS_TODAS.forEach(c=>{
+    var v=(document.getElementById("hg-"+c)||{value:""}).value.trim();
+    if(v) horariosGym[c]=v;
+  });
   try{
-    await setDoc(doc(db,"config/temporada"),{nombre,inicio,fin,categorias:CATS_TODAS},{merge:true});
+    await setDoc(doc(db,"config/temporada"),{nombre,inicio,fin,categorias:CATS_TODAS,horariosGym},{merge:true});
     await marcarCambio();
-    st.tempConfig={nombre,inicio,fin,categorias:CATS_TODAS};
+    st.tempConfig={nombre,inicio,fin,categorias:CATS_TODAS,horariosGym};
     alert("Configuración guardada.");
     render();
   }catch(e){ document.getElementById("cfg-err").textContent="Error: "+e.message; }

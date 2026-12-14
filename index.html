@@ -223,8 +223,32 @@ function vistaPrincipal(){
 
   // Sin contenido
   if(!S.length){
-    h+='<div class="vacio">Tu PF todavía no cargó esta semana.</div>';
+    var horGym = st.tipo==="gym" && d.horarioGym;
+    if(horGym){
+      h+='<div class="card" style="background:#F2F2F2;cursor:default">'+
+        '<div class="top" style="cursor:default;padding:16px 16px">'+
+          '<div>'+
+            '<div class="nm cond" style="font-size:17px;margin-bottom:6px">Horarios de Gimnasio</div>'+
+            '<div style="font-size:14px;color:#444;white-space:pre-line">'+esc(d.horarioGym)+'</div>'+
+          '</div>'+
+        '</div>'+
+      '</div>';
+    } else {
+      h+='<div class="vacio">Tu PF todavía no cargó esta semana.</div>';
+    }
     return h+navHtml();
+  }
+
+  // Tarjeta de horario de gym encima de las sesiones (cuando existe)
+  if(st.tipo==="gym" && d.horarioGym){
+    h+='<div class="card" style="background:#F2F2F2;cursor:default">'+
+      '<div class="top" style="cursor:default;padding:16px">'+
+        '<div>'+
+          '<div class="nm cond" style="font-size:17px;margin-bottom:6px">Horarios de Gimnasio</div>'+
+          '<div style="font-size:14px;color:#444;white-space:pre-line">'+esc(d.horarioGym)+'</div>'+
+        '</div>'+
+      '</div>'+
+    '</div>';
   }
 
   // Tablas de referencia (solo cuando hay sesiones publicadas del tipo)

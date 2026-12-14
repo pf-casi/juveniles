@@ -146,9 +146,11 @@ async function run() {
       return entry;
     });
 
+    const horarioGym = (temp.horariosGym || {})[cat] || null;
     const output = {
       categoria: cat,
       actualizado: ultimoCambioRemoto,
+      ...(horarioGym ? { horarioGym } : {}),
       tablas: tablasMap[cat] || [],
       semanas: semanasData
     };
