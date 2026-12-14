@@ -213,9 +213,6 @@ function vistaPrincipal(){
   if(!libreEsteTab && tot) h+='<div class="bar"><div style="width:'+Math.round(nd/tot*100)+'%"></div></div>';
   if(notaTipo) h+='<span class="nota-sem">'+esc(notaTipo)+'</span>';
 
-  // Tablas de referencia (solo en la pestaña que corresponde)
-  h+=tablasHtml(d);
-
   // Semana libre
   if(libreEsteTab){
     var label=st.tipo==="campo"?"campo":"gimnasio";
@@ -228,6 +225,9 @@ function vistaPrincipal(){
     h+='<div class="vacio">Tu PF todavía no cargó esta semana.</div>';
     return h+navHtml();
   }
+
+  // Tablas de referencia (solo cuando hay sesiones publicadas del tipo)
+  h+=tablasHtml(d);
 
   // Tarjetas
   S.forEach(function(x,i){

@@ -1181,11 +1181,18 @@ function exportarCSV(){
     return ta-tb;
   });
   var SEP=";";
-  var lines=[["Apellido y Nombre","Mail","Tipo","Semana","Sesión","Fecha/hora"].join(SEP)];
+  var lines=[["Apellido","Nombre","Mail","Tipo","Semana","Sesión","Fecha/hora"].join(SEP)];
   rows.forEach(function(r){
     var label=etqByIdTipo(r.sesionId,r.tipo);
     var fecha=r.ts&&r.ts.toDate?r.ts.toDate().toLocaleString("es-AR",{day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit"}):"";
-    lines.push([csvEsc(r.nombre||""),csvEsc(r.email||""),csvEsc(r.tipo||""),r.semana||"",csvEsc(label),csvEsc(fecha)].join(SEP));
+    var fullName=(r.nombre||"").trim();
+    var apellido="", nombre=fullName;
+    if(fullName.includes(",")){
+      var parts=fullName.split(","); apellido=parts[0].trim(); nombre=parts.slice(1).join(",").trim();
+    } else if(fullName.includes(" ")){
+      var idx=fullName.indexOf(" "); apellido=fullName.slice(0,idx); nombre=fullName.slice(idx+1);
+    }
+    lines.push([csvEsc(apellido),csvEsc(nombre),csvEsc(r.email||""),csvEsc(r.tipo||""),r.semana||"",csvEsc(label),csvEsc(fecha)].join(SEP));
   });
   var blob=new Blob(["﻿"+lines.join("\n")],{type:"text/csv;charset=utf-8"});
   var a=document.createElement("a"); a.href=URL.createObjectURL(blob);
