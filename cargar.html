@@ -609,8 +609,8 @@ function vistaPanel(){
         // Agrupar por semana
         var semSet=[]; regsChico.forEach(function(r){ if(!semSet.includes(+r.semana)) semSet.push(+r.semana); });
         semSet.sort(function(a,b){return a-b;});
-        var ICON_CAMPO_S='<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#BBBBBB" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="13,2 3,14 12,14 11,22 21,10 12,10 13,2"/></svg>';
-        var ICON_GYM_S='<svg width="11" height="11" viewBox="0 0 36 20" fill="none" stroke="#BBBBBB" stroke-width="2.2" stroke-linecap="round"><line x1="2" y1="10" x2="6" y2="10"/><line x1="30" y1="10" x2="34" y2="10"/><rect x="6" y="6" width="6" height="8" rx="3"/><rect x="24" y="6" width="6" height="8" rx="3"/><line x1="12" y1="10" x2="24" y2="10"/></svg>';
+        var ICON_CAMPO_S='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#AAAAAA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="13,2 3,14 12,14 11,22 21,10 12,10 13,2"/></svg>';
+        var ICON_GYM_S='<svg width="19" height="11" viewBox="0 0 36 20" fill="none" stroke="#AAAAAA" stroke-width="2.2" stroke-linecap="round"><line x1="2" y1="10" x2="6" y2="10"/><line x1="30" y1="10" x2="34" y2="10"/><rect x="6" y="6" width="6" height="8" rx="3"/><rect x="24" y="6" width="6" height="8" rx="3"/><line x1="12" y1="10" x2="24" y2="10"/></svg>';
         return semSet.map(function(w){
           var campo=regsChico.filter(function(r){ return +r.semana===w&&r.tipo==="campo"; });
           var gym=regsChico.filter(function(r){ return +r.semana===w&&r.tipo==="gym"; });
@@ -1299,12 +1299,12 @@ function segVistaSemana(semanas){
       '</div>'+
       '<div class="seg-boxes">'+
         (sesCampo.length?
-          '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#BBBBBB" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-right:2px"><polyline points="13,2 3,14 12,14 11,22 21,10 12,10 13,2"/></svg>'+
+          '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#AAAAAA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-right:3px"><polyline points="13,2 3,14 12,14 11,22 21,10 12,10 13,2"/></svg>'+
           sesCampo.map(function(ses){ return '<div class="seg-box '+(j.done.has(ses.id)?"hecha":"no")+'">'+esc(etqSesBox(ses))+'</div>'; }).join("")
           :"")+
         (sesCampo.length&&sesGym.length?'<div style="width:1px;background:#DDDDDD;align-self:stretch;margin:0 5px;flex:none"></div>':"")+
         (sesGym.length?
-          '<svg width="12" height="12" viewBox="0 0 36 20" fill="none" stroke="#BBBBBB" stroke-width="2.2" stroke-linecap="round" style="flex:none;margin-right:2px"><line x1="2" y1="10" x2="6" y2="10"/><line x1="30" y1="10" x2="34" y2="10"/><rect x="6" y="6" width="6" height="8" rx="3"/><rect x="24" y="6" width="6" height="8" rx="3"/><line x1="12" y1="10" x2="24" y2="10"/></svg>'+
+          '<svg width="20" height="12" viewBox="0 0 36 20" fill="none" stroke="#AAAAAA" stroke-width="2.2" stroke-linecap="round" style="flex:none;margin-right:3px"><line x1="2" y1="10" x2="6" y2="10"/><line x1="30" y1="10" x2="34" y2="10"/><rect x="6" y="6" width="6" height="8" rx="3"/><rect x="24" y="6" width="6" height="8" rx="3"/><line x1="12" y1="10" x2="24" y2="10"/></svg>'+
           sesGym.map(function(ses){ return '<div class="seg-box '+(j.done.has(ses.id)?"hecha":"no")+'">'+esc(etqSesBox(ses))+'</div>'; }).join("")
           :"")+
       '</div>'+
