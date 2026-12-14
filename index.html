@@ -86,7 +86,8 @@ function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){retur
 var MESES=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
 function rangoTxt(s){ var a=s.desde.split("-"), b=s.hasta.split("-"), dm=+a[2], mm=+a[1]-1, dh=+b[2], mh=+b[1]-1;
   return mm===mh ? dm+" al "+dh+" de "+MESES[mh] : dm+" de "+MESES[mm]+" al "+dh+" de "+MESES[mh]; }
-function semanaActual(sem){ var hoy=new Date(), s=hoy.getFullYear()+"-"+String(hoy.getMonth()+1).padStart(2,"0")+"-"+String(hoy.getDate()).padStart(2,"0");
+function semanaActual(sem){ var s=new Intl.DateTimeFormat("sv-SE",{timeZone:"America/Argentina/Buenos_Aires"}).format(new Date());
+  for(var i=0;i<sem.length;i++) if(s>=sem[i].desde&&s<=sem[i].hasta) return i;
   for(var i=0;i<sem.length;i++) if(s<=sem[i].hasta) return i; return sem.length-1; }
 function sinParen(d){ return String(d||"").replace(/\s*\([^)]*\)/g,"").trim(); }
 function cap(t){ t=String(t||"").toLowerCase(); return t.charAt(0).toUpperCase()+t.slice(1); }

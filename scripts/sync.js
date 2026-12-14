@@ -74,7 +74,8 @@ async function run() {
     return sems;
   }
   function fmt(d) {
-    return d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0");
+    // Usar hora Argentina para que los rangos no se corran cuando GitHub corre en UTC
+    return new Intl.DateTimeFormat("sv-SE",{timeZone:"America/Argentina/Buenos_Aires"}).format(d);
   }
 
   // 5. Para cada categoría, leer sesiones publicadas y construir el JSON
