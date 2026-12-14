@@ -73,6 +73,34 @@ select.chip-cat{appearance:none;-webkit-appearance:none;background:#5BB8F5 url("
 .add-ses-card{display:flex;align-items:center;justify-content:center;min-height:60px;border:2px dashed #BDBDBD;border-radius:14px;background:none;width:100%;font-size:16px;font-weight:600;color:#555;cursor:pointer;margin:0 0 10px}
 .btn-tres-ptos{min-height:44px;min-width:44px;background:none;border:1px solid #E6E6E6;border-radius:8px;color:#555;font-size:18px;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center;flex:none}
 
+/* ── Header name ──────────────────────────────────────────── */
+.hdr-name{flex:1;min-width:0}
+.hdr-name-t{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:14px;color:#F2F2F2;line-height:1.2;word-break:break-word}
+.hdr-name-s{font-size:11px;color:#BDBDBD;margin-top:2px}
+.hdr-mid{flex:none!important}
+
+/* ── Seguimiento ───────────────────────────────────────────── */
+.seg-vista-bar{display:flex;gap:6px;padding:12px 16px 8px}
+.seg-vista-bar button{flex:1;min-height:36px;border-radius:18px;border:1.5px solid #CCCCCC;background:#FFF;font-size:14px;font-weight:600;font-family:'Barlow Condensed',sans-serif;color:#555;cursor:pointer}
+.seg-vista-bar button.on{background:#5BB8F5;border-color:#5BB8F5;color:#0A0A0A}
+.seg-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:0 16px 12px}
+.seg-stat{background:#F2F2F2;border-radius:12px;padding:10px 6px;text-align:center}
+.seg-stat-n{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:19px;line-height:1}
+.seg-stat-l{font-size:10px;color:#555;margin-top:3px;line-height:1.2}
+.seg-filtro-bar{display:flex;gap:6px;padding:0 16px 10px;overflow-x:auto;scrollbar-width:none}
+.seg-filtro-bar::-webkit-scrollbar{display:none}
+.seg-filtro-bar button{flex:none;min-height:32px;padding:0 12px;border-radius:16px;border:1.5px solid #CCCCCC;background:#FFF;font-size:13px;font-weight:600;color:#555;cursor:pointer;white-space:nowrap}
+.seg-filtro-bar button.on{background:#0A0A0A;border-color:#0A0A0A;color:#FFF}
+.seg-player-row{display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:1px solid #F0F0F0;cursor:pointer;min-height:44px}
+.seg-player-row.cero{border-left:3px solid #A32D2D;padding-left:13px}
+.seg-player-name{font-size:14px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.seg-player-sub{font-size:12px;color:#555;margin-top:1px}
+.seg-boxes{display:flex;gap:3px;flex-wrap:wrap;flex:none}
+.seg-box{width:28px;height:28px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;font-family:'Barlow Condensed',sans-serif;flex:none}
+.seg-box.hecha{background:#5BB8F5;color:#0A0A0A}
+.seg-box.no{background:#E6E6E6;color:#888}
+.seg-btn-csv{display:block;width:calc(100% - 32px);margin:16px 16px 0;min-height:44px;border-radius:12px;border:1.5px solid #0A0A0A;background:#FFF;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:16px;cursor:pointer}
+
 /* ── Botón publicar (sticky bottom encima del tab bar) ──── */
 .btn-publicar-wrap{position:fixed;bottom:calc(52px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:calc(100% - 32px);max-width:448px;z-index:19;padding:8px 0}
 .btn-publicar{width:100%;min-height:52px;background:#5BB8F5;color:#0A0A0A;border:0;border-radius:14px;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:18px;cursor:pointer;box-shadow:0 2px 12px rgba(91,184,245,.4)}
@@ -247,6 +275,10 @@ function vistaHdr(){
   }
   return '<div class="hdr">'+
     '<img src="assets/logo-casi-header.png" alt="">'+
+    '<div class="hdr-name">'+
+      '<div class="hdr-name-t">Club Atlético de San Isidro</div>'+
+      '<div class="hdr-name-s">Postemporada 2026-2027</div>'+
+    '</div>'+
     '<div class="hdr-mid">'+chipCat+'<span class="guardado-ok" id="gok">Guardado ✓</span></div>'+
     '<button class="btn-menu" data-act="abrir-menu">☰</button>'+
   '</div>';
@@ -554,6 +586,32 @@ function vistaPanel(){
         '<input id="inp-motivo" class="edit-block" placeholder="Ej: Gimnasio cerrado, Feriado…" value="'+esc(p.motivo||"")+'" style="min-height:48px;font-size:16px">'+
         '<div style="height:12px"></div>'+
         '<button class="btn-prim" id="btn-motivo-ok" data-ses="'+(p.sesId||"")+'" style="width:100%;min-height:48px;font-size:16px">'+(p.sesId?"Convertir en día libre":"Agregar día libre")+'</button>'+
+      '</div>'+
+    '</div>';
+
+  } else if(p.tipo==="det-chico"){
+    var emailDet=p.email;
+    var regsChico=stSeg.registros.filter(function(r){ return (r.email||r.nombre||r.id)===emailDet; });
+    regsChico.sort(function(a,b){
+      if(a.semana!==b.semana) return (a.semana||0)-(b.semana||0);
+      var ta=a.ts&&a.ts.toMillis?a.ts.toMillis():0;
+      var tb=b.ts&&b.ts.toMillis?b.ts.toMillis():0;
+      return ta-tb;
+    });
+    var nombreDet=regsChico.length>0?(regsChico[0].nombre||emailDet):emailDet;
+    h+='<div class="panel">'+
+      '<div class="panel-head"><h3>'+esc(nombreDet)+'</h3><button data-act="cerrar-panel">✕</button></div>'+
+      '<div style="padding:2px 20px 8px"><div style="font-size:13px;color:#555">'+esc(emailDet)+'</div></div>'+
+      '<div style="max-height:60vh;overflow-y:auto;padding:0 20px 24px">'+
+      (regsChico.length===0?'<div style="color:#555;padding:12px 0">Sin registros.</div>':
+        regsChico.map(function(r){
+          var label=etqByIdTipo(r.sesionId,r.tipo);
+          var fecha=r.ts&&r.ts.toDate?r.ts.toDate().toLocaleString("es-AR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}):"—";
+          return '<div style="padding:8px 0;border-bottom:1px solid #F0F0F0">'+
+            '<div style="font-weight:600;font-size:14px">Sem. '+esc(String(r.semana||""))+ ' · '+esc(label)+'</div>'+
+            '<div style="font-size:12px;color:#555;margin-top:2px">'+esc(fecha)+'</div>'+
+          '</div>';
+        }).join(""))+
       '</div>'+
     '</div>';
 
@@ -1075,84 +1133,189 @@ function tablasEditorRow(t, ti){
   return h;
 }
 
-var stSeg = { registros:[], cargando:false, filtCat:"", filtSem:"", err:"" };
-async function cargarRegistros(){
+// ── SEGUIMIENTO ────────────────────────────────────────────
+var stSeg = { registros:[], sesiones:[], cargando:false, err:"", vista:"semana", semSeg:1, filtro:"todos", detChico:null };
+
+async function cargarDatosSeg(){
   if(!st.usuario) return;
   stSeg.cargando=true; stSeg.err=""; render();
   try{
-    var cats=st.usuario.rol==="admin"?CATS_TODAS:(st.usuario.categorias||[]);
-    var filtCat=stSeg.filtCat||cats[0]||"";
-    // Sin orderBy en la query para evitar requerir índice compuesto; ordenamos en cliente
-    var q=filtCat
-      ? query(collection(db,"registros"),where("categoria","==",filtCat),limit(500))
-      : query(collection(db,"registros"),limit(500));
-    var snap=await getDocs(q);
-    var docs=snap.docs.map(d=>({id:d.id,...d.data()}));
-    // Ordenar por ts descendente en cliente
-    docs.sort(function(a,b){
-      var ta=a.ts&&a.ts.toMillis?a.ts.toMillis():0;
-      var tb=b.ts&&b.ts.toMillis?b.ts.toMillis():0;
-      return tb-ta;
-    });
-    stSeg.registros=docs;
-    if(!stSeg.filtCat&&cats.length) stSeg.filtCat=cats[0];
+    var cat=st.cat;
+    var [snapReg, snapSes]=await Promise.all([
+      getDocs(query(collection(db,"registros"),where("categoria","==",cat),limit(1000))),
+      getDocs(query(collection(db,"sesiones"),where("categoria","==",cat),where("publicado","==",true),where("eliminado","==",false),limit(500)))
+    ]);
+    stSeg.registros=snapReg.docs.map(d=>({id:d.id,...d.data()}));
+    stSeg.sesiones=snapSes.docs.map(d=>({id:d.id,...d.data()}));
+    stSeg.semSeg=st.w||1;
   }catch(e){
     console.error(e);
-    stSeg.err="Error al cargar registros: "+e.message+(e.message&&e.message.includes("index")?" — necesita índice compuesto en Firestore":"");
+    stSeg.err="Error al cargar: "+e.message;
   }
   stSeg.cargando=false; render();
 }
+
+function etqSesBox(ses){
+  return (ses.tipo==="gym"?"G":"C")+(ses.orden||1);
+}
+function etqSesLabel(ses){
+  return ses.tipo==="gym"?"Día "+(ses.orden||1):"Sesión "+(ses.orden||1);
+}
+function etqByIdTipo(sesionId, tipo){
+  var ses=stSeg.sesiones.find(s=>s.id===sesionId);
+  if(!ses) return tipo==="gym"?"Día ?":"Sesión ?";
+  return etqSesLabel(ses);
+}
+
+function csvEsc(s){ s=String(s||""); if(s.includes(";")||s.includes('"')||s.includes("\n")) s='"'+s.replace(/"/g,'""')+'"'; return s; }
+
 function exportarCSV(){
-  var rows=filtrarRegistros();
-  var header=["Nombre","Email","Categoría","Semana","Tipo","Sesión","Fecha"];
-  var lines=[header.join(",")];
+  var rows=stSeg.registros.slice().sort(function(a,b){
+    if(a.semana!==b.semana) return (a.semana||0)-(b.semana||0);
+    var ta=a.ts&&a.ts.toMillis?a.ts.toMillis():0;
+    var tb=b.ts&&b.ts.toMillis?b.ts.toMillis():0;
+    return ta-tb;
+  });
+  var SEP=";";
+  var lines=[["Apellido y Nombre","Mail","Tipo","Semana","Sesión","Fecha/hora"].join(SEP)];
   rows.forEach(function(r){
-    var fecha=r.ts&&r.ts.toDate?r.ts.toDate().toLocaleDateString("es-AR"):"";
-    lines.push([csvEsc(r.nombre||""),csvEsc(r.email||""),csvEsc(r.categoria||""),r.semana||"",csvEsc(r.tipo||""),csvEsc(r.sesionNombre||""),fecha].join(","));
+    var label=etqByIdTipo(r.sesionId,r.tipo);
+    var fecha=r.ts&&r.ts.toDate?r.ts.toDate().toLocaleString("es-AR",{day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit"}):"";
+    lines.push([csvEsc(r.nombre||""),csvEsc(r.email||""),csvEsc(r.tipo||""),r.semana||"",csvEsc(label),csvEsc(fecha)].join(SEP));
   });
   var blob=new Blob(["﻿"+lines.join("\n")],{type:"text/csv;charset=utf-8"});
   var a=document.createElement("a"); a.href=URL.createObjectURL(blob);
-  a.download="seguimiento-"+(stSeg.filtCat||"todos")+".csv"; a.click();
+  a.download="seguimiento-"+(st.cat||"cat")+".csv"; a.click();
 }
-function csvEsc(s){ s=String(s||""); if(s.includes(",")||s.includes('"')||s.includes("\n")) s='"'+s.replace(/"/g,'""')+'"'; return s; }
-function filtrarRegistros(){ var rs=stSeg.registros; if(stSeg.filtSem) rs=rs.filter(r=>String(r.semana)===stSeg.filtSem); return rs; }
+
 function vistaSeguimiento(){
-  var cats=st.usuario.rol==="admin"?CATS_TODAS:(st.usuario.categorias||[]);
-  var rows=filtrarRegistros();
-  var semsDisp=[...new Set(stSeg.registros.map(r=>r.semana))].filter(Boolean).sort((a,b)=>a-b);
+  var semanas=generarSemanas(st.tempConfig,st.cat);
   var h='<div class="contenido">'+tabBar();
-  h+='<div style="display:flex;gap:8px;padding:12px 16px;align-items:center;flex-wrap:wrap">'+
-    '<div style="display:flex;gap:6px;flex:1;flex-wrap:wrap">'+
-    cats.map(c=>'<button class="chip-seg'+(stSeg.filtCat===c?" on":"")+'" data-seg-cat="'+c+'">'+c+'</button>').join("")+
-    '</div>'+
-    '<select id="sel-sem-seg" style="min-height:34px;border-radius:6px;border:1px solid #DDD;padding:0 8px;font-size:13px">'+
-      '<option value="">Todas las semanas</option>'+
-      semsDisp.map(n=>'<option value="'+n+'"'+(stSeg.filtSem===String(n)?" selected":"")+'>Sem. '+n+'</option>').join("")+
-    '</select>'+
-    '<button class="btn-prim" data-act="seg-exportar">CSV</button>'+
+  h+='<div class="seg-vista-bar">'+
+    '<button class="'+(stSeg.vista==="semana"?"on":"")+'" data-seg-vista="semana">Esta semana</button>'+
+    '<button class="'+(stSeg.vista==="acumulado"?"on":"")+'" data-seg-vista="acumulado">Acumulado</button>'+
   '</div>';
-  if(stSeg.cargando){ h+='<div class="vacio">Cargando…</div>'; }
-  else if(stSeg.err){ h+='<div class="vacio" style="color:#A32D2D;white-space:pre-wrap">'+esc(stSeg.err)+'</div>'; }
-  else if(!stSeg.registros.length){ h+='<div class="vacio">Sin registros aún.</div>'; }
-  else {
-    var total=rows.length, unicos=new Set(rows.map(r=>r.email||r.nombre)).size;
-    h+='<div style="display:flex;gap:10px;padding:0 16px 10px;flex-wrap:wrap">'+
-      '<div class="stat-box"><div class="stat-n">'+total+'</div><div class="stat-l">registros</div></div>'+
-      '<div class="stat-box"><div class="stat-n">'+unicos+'</div><div class="stat-l">jugadores únicos</div></div>'+
+  if(stSeg.cargando){ return h+'<div class="vacio">Cargando…</div></div>'; }
+  if(stSeg.err){ return h+'<div class="vacio" style="color:#A32D2D">'+esc(stSeg.err)+'</div></div>'; }
+  h += stSeg.vista==="semana" ? segVistaSemana(semanas) : segVistaAcumulado();
+  h += '<button class="seg-btn-csv" data-act="seg-exportar">↓ Exportar CSV</button><div style="height:24px"></div>';
+  return h+'</div>';
+}
+
+function segVistaSemana(semanas){
+  var sem=stSeg.semSeg;
+  var h='<div class="sem-row"><div class="sem-scroll">'+
+    semanas.map(s=>'<button class="'+(sem===s.n?"on cond":"cond")+'" data-seg-sem="'+s.n+'">Sem. '+s.n+'</button>').join("")+
+  '</div></div>';
+
+  // Sesiones publicadas de esta semana (sin días libres), campo primero, gym después, por orden
+  var sesCampo=stSeg.sesiones.filter(s=>s.semana===sem&&s.tipo==="campo"&&!s.libre).sort((a,b)=>(a.orden||1)-(b.orden||1));
+  var sesGym=stSeg.sesiones.filter(s=>s.semana===sem&&s.tipo==="gym"&&!s.libre).sort((a,b)=>(a.orden||1)-(b.orden||1));
+  var todasSes=[...sesCampo,...sesGym];
+  var N=todasSes.length;
+
+  // Registros de esta semana → mapa por email
+  var regsSem=stSeg.registros.filter(r=>r.semana===sem);
+  var jugMap={};
+  regsSem.forEach(function(r){
+    var k=r.email||r.nombre||r.id;
+    if(!jugMap[k]) jugMap[k]={nombre:r.nombre||k,email:r.email||"",done:new Set()};
+    if(r.sesionId) jugMap[k].done.add(r.sesionId);
+  });
+  // Incluir jugadores con 0 sesiones esta semana (que sí aparecen en otras)
+  var todosEmails=new Set(stSeg.registros.map(r=>r.email||r.nombre||r.id));
+  todosEmails.forEach(function(k){
+    if(!jugMap[k]){
+      var r0=stSeg.registros.find(r=>(r.email||r.nombre||r.id)===k);
+      jugMap[k]={nombre:r0?r0.nombre||k:k,email:r0?r0.email||"":"",done:new Set()};
+    }
+  });
+  var jugList=Object.values(jugMap).sort((a,b)=>a.done.size-b.done.size);
+  var totalReg=jugList.length;
+  var activos=jugList.filter(j=>j.done.size>0).length;
+  var hechas=jugList.reduce((s,j)=>s+j.done.size,0);
+  var pct=N*totalReg>0?Math.round(100*hechas/(N*totalReg)):0;
+
+  h+='<div class="seg-stats">'+
+    '<div class="seg-stat"><div class="seg-stat-n">'+activos+'/'+totalReg+'</div><div class="seg-stat-l">Chicos activos</div></div>'+
+    '<div class="seg-stat"><div class="seg-stat-n">'+hechas+'/'+(N*totalReg)+'</div><div class="seg-stat-l">Sesiones hechas</div></div>'+
+    '<div class="seg-stat"><div class="seg-stat-n">'+pct+'%</div><div class="seg-stat-l">Cumplimiento</div></div>'+
+  '</div>';
+  h+='<div class="seg-filtro-bar">'+
+    '<button class="'+(stSeg.filtro==="todos"?"on":"")+'" data-seg-filtro="todos">Todos</button>'+
+    '<button class="'+(stSeg.filtro==="sin-actividad"?"on":"")+'" data-seg-filtro="sin-actividad">Sin actividad</button>'+
+    '<button class="'+(stSeg.filtro==="completos"?"on":"")+'" data-seg-filtro="completos">Completos</button>'+
+  '</div>';
+
+  var filtrados=jugList;
+  if(stSeg.filtro==="sin-actividad") filtrados=jugList.filter(j=>j.done.size===0);
+  if(stSeg.filtro==="completos") filtrados=jugList.filter(j=>N>0&&j.done.size===N);
+
+  h+='<div>';
+  if(!filtrados.length) h+='<div class="vacio">Sin jugadores.</div>';
+  filtrados.forEach(function(j){
+    var cero=j.done.size===0;
+    h+='<div class="seg-player-row'+(cero?" cero":"")+'" data-seg-det="'+esc(j.email||j.nombre)+'">'+
+      '<div style="flex:1;min-width:0">'+
+        '<div class="seg-player-name">'+esc(j.nombre)+'</div>'+
+        '<div class="seg-player-sub">'+j.done.size+' de '+N+' esta semana</div>'+
+      '</div>'+
+      '<div class="seg-boxes">'+
+        todasSes.map(function(ses){
+          return '<div class="seg-box '+(j.done.has(ses.id)?"hecha":"no")+'">'+esc(etqSesBox(ses))+'</div>';
+        }).join("")+
+      '</div>'+
     '</div>';
-    h+='<div style="overflow-x:auto;padding:0 16px 80px"><table style="width:100%;border-collapse:collapse;font-size:13px">'+
-      '<thead><tr style="border-bottom:2px solid #E6E6E6"><th style="text-align:left;padding:6px 8px">Jugador</th><th style="text-align:left;padding:6px 8px">Sem.</th><th style="text-align:left;padding:6px 8px">Sesión</th><th style="text-align:left;padding:6px 8px">Fecha</th></tr></thead><tbody>'+
-      rows.map(function(r){
-        var fecha=r.ts&&r.ts.toDate?r.ts.toDate().toLocaleDateString("es-AR"):"—";
-        return '<tr style="border-bottom:1px solid #F0F0F0">'+
-          '<td style="padding:6px 8px"><div style="font-weight:600">'+esc(r.nombre||"—")+'</div><div style="font-size:11px;color:#777">'+esc(r.email||"")+'</div></td>'+
-          '<td style="padding:6px 8px">'+esc(String(r.semana||""))+'</td>'+
-          '<td style="padding:6px 8px">'+esc(r.sesionNombre||"—")+'</td>'+
-          '<td style="padding:6px 8px">'+fecha+'</td>'+
-        '</tr>';
-      }).join("")+
-      '</tbody></table></div>';
+  });
+  return h+'</div>';
+}
+
+function segVistaAcumulado(){
+  // Sesiones publicadas hasta la semana actual (st.w)
+  var sesHastaHoy=stSeg.sesiones.filter(s=>s.semana<=st.w&&!s.libre);
+  var totalPos=sesHastaHoy.length;
+
+  var jugMap={};
+  stSeg.registros.forEach(function(r){
+    var k=r.email||r.nombre||r.id;
+    if(!jugMap[k]) jugMap[k]={nombre:r.nombre||k,email:r.email||"",hecho:new Set(),regsBySem:{}};
+    jugMap[k].hecho.add(r.semana+"_"+r.sesionId);
+    if(!jugMap[k].regsBySem[r.semana]) jugMap[k].regsBySem[r.semana]=[];
+    jugMap[k].regsBySem[r.semana].push(r);
+  });
+  var jugList=Object.values(jugMap).sort(function(a,b){
+    return a.hecho.size-b.hecho.size; // menor cumplimiento primero
+  });
+  var totalReg=jugList.length;
+  var totalHechas=jugList.reduce((s,j)=>s+j.hecho.size,0);
+  var pctTotal=totalPos*totalReg>0?Math.round(100*totalHechas/(totalPos*totalReg)):0;
+
+  // 2 semanas seguidas sin actividad
+  var sinAct2=0;
+  if(st.w>=2){
+    var w1=st.w, w2=st.w-1;
+    jugList.forEach(function(j){
+      var hayW1=stSeg.registros.some(r=>(r.email||r.nombre||r.id)===(j.email||j.nombre)&&r.semana===w1);
+      var hayW2=stSeg.registros.some(r=>(r.email||r.nombre||r.id)===(j.email||j.nombre)&&r.semana===w2);
+      if(!hayW1&&!hayW2) sinAct2++;
+    });
   }
+
+  var h='<div class="seg-stats">'+
+    '<div class="seg-stat"><div class="seg-stat-n">'+totalReg+'</div><div class="seg-stat-l">Registrados</div></div>'+
+    '<div class="seg-stat"><div class="seg-stat-n">'+pctTotal+'%</div><div class="seg-stat-l">Cumplimiento</div></div>'+
+    '<div class="seg-stat"><div class="seg-stat-n">'+sinAct2+'</div><div class="seg-stat-l">2 sem. sin actividad</div></div>'+
+  '</div>';
+  h+='<div>';
+  if(!jugList.length) h+='<div class="vacio">Sin registros aún.</div>';
+  jugList.forEach(function(j){
+    var pct=totalPos>0?Math.round(100*j.hecho.size/totalPos):0;
+    var col=pct<50?"#A32D2D":pct<80?"#555":"#0A0A0A";
+    h+='<div class="seg-player-row" data-seg-det="'+esc(j.email||j.nombre)+'">'+
+      '<div style="flex:1;min-width:0"><div class="seg-player-name">'+esc(j.nombre)+'</div></div>'+
+      '<div style="font-family:\'Barlow Condensed\',sans-serif;font-weight:600;font-size:20px;color:'+col+'">'+pct+'%</div>'+
+    '</div>';
+  });
   return h+'</div>';
 }
 
@@ -1221,10 +1384,6 @@ function bindEvents(){
   // Selector de cat (admin)
   var selCat = document.getElementById("sel-cat");
   if(selCat) selCat.addEventListener("change",function(){ st.cat=this.value; st.w=1; cargarSesiones().then(render); });
-
-  // Seguimiento semana
-  var selSem = document.getElementById("sel-sem-seg");
-  if(selSem) selSem.addEventListener("change",function(){ stSeg.filtSem=this.value; render(); });
 
   // Guardar semana (desde panel)
   var btnGSem = document.getElementById("btn-guardar-sem");
@@ -1313,7 +1472,7 @@ function bindEvents(){
 }
 
 function onClickApp(ev){
-  var t = ev.target.closest("[data-act],[data-tab],[data-w],[data-cat],[data-alt-cat],[data-abrir],[data-cerrar],[data-panel-ses],[data-panel-ej],[data-panel-pegar],[data-add-ej],[data-add-bloque],[data-ej-nota],[data-ej-video],[data-ej-subir],[data-ej-bajar],[data-ej-del],[data-act-ses-dup],[data-act-ses-historial],[data-act-ord],[data-act-ses-otra-cat],[data-act-ses-conv-libre],[data-act-ses-desp],[data-act-ses-del],[data-restaurar],[data-restaurar-ver],[data-seg-cat],[data-tbl-del],[data-tbl-addfila],[data-tbl-delfila],[data-tbl-addcol]");
+  var t = ev.target.closest("[data-act],[data-tab],[data-w],[data-cat],[data-alt-cat],[data-abrir],[data-cerrar],[data-panel-ses],[data-panel-ej],[data-panel-pegar],[data-add-ej],[data-add-bloque],[data-ej-nota],[data-ej-video],[data-ej-subir],[data-ej-bajar],[data-ej-del],[data-act-ses-dup],[data-act-ses-historial],[data-act-ord],[data-act-ses-otra-cat],[data-act-ses-conv-libre],[data-act-ses-desp],[data-act-ses-del],[data-restaurar],[data-restaurar-ver],[data-seg-vista],[data-seg-sem],[data-seg-filtro],[data-seg-det],[data-tbl-del],[data-tbl-addfila],[data-tbl-delfila],[data-tbl-addcol]");
   if(!t||t.disabled) return;
   var d = t.dataset;
 
@@ -1339,7 +1498,7 @@ function onClickApp(ev){
 
   // Tab bar
   if(d.tab){
-    if(d.tab==="seguimiento"){ st.vista="seguimiento"; stSeg.registros=[]; cargarRegistros(); return; }
+    if(d.tab==="seguimiento"){ st.vista="seguimiento"; st.panel=null; stSeg.registros=[]; stSeg.sesiones=[]; cargarDatosSeg(); return; }
     st.vista="rutinas"; st.tipo=d.tab; st.panel=null; cargarSesiones().then(render); return;
   }
 
@@ -1388,7 +1547,10 @@ function onClickApp(ev){
   if(d.act==="copiar-anterior"){ copiarSemAnterior(); return; }
 
   // Seguimiento
-  if(d.segCat){ stSeg.filtCat=d.segCat; stSeg.registros=[]; cargarRegistros(); return; }
+  if(d.segVista){ stSeg.vista=d.segVista; render(); return; }
+  if(d.segSem){ stSeg.semSeg=+d.segSem; render(); return; }
+  if(d.segFiltro){ stSeg.filtro=d.segFiltro; render(); return; }
+  if(d.segDet){ st.panel={tipo:"det-chico",email:d.segDet}; render(); return; }
   if(d.act==="seg-exportar"){ exportarCSV(); return; }
 
   // Tablas
