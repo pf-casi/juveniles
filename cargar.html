@@ -8,30 +8,101 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/app.css">
 <style>
-.hdr-pf{display:flex;align-items:center;gap:10px;padding:10px 16px;background:#0A0A0A;border-bottom:4px solid #5BB8F5;position:sticky;top:0;z-index:10}
-.hdr-pf img{width:36px;height:36px;border-radius:50%;background:#fff;object-fit:contain}
-.hdr-pf .t{font-size:18px;color:#F2F2F2;font-family:'Barlow Condensed',sans-serif;font-weight:600}
-.hdr-pf .s{font-size:12px;color:#BDBDBD}
-.hdr-pf .acciones{margin-left:auto;display:flex;gap:8px;align-items:center}
-.hdr-pf button{min-height:36px;padding:0 12px;border-radius:18px;border:1px solid #555;background:none;color:#F2F2F2;font-size:13px;font-weight:600}
-.contenido{padding:0 0 80px}
-.tipo-bar{display:flex;gap:6px;padding:12px 16px 4px;overflow-x:auto;scrollbar-width:none}
+/* ── Layout base ───────────────────────────────────────── */
+.hdr{display:flex;align-items:center;gap:10px;padding:10px 16px;background:#0A0A0A;border-bottom:4px solid #5BB8F5;position:sticky;top:0;z-index:20}
+.hdr img{width:64px;height:64px;object-fit:contain;flex:none}
+.hdr-mid{flex:1;min-width:0;display:flex;align-items:center;gap:8px;overflow:hidden}
+.chip-cat{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:16px;padding:4px 12px;border-radius:14px;background:#5BB8F5;color:#0A0A0A;border:0;min-height:34px;white-space:nowrap;cursor:pointer}
+.chip-cat.solo{cursor:default;background:none;color:#F2F2F2;padding:4px 0}
+select.chip-cat{appearance:none;-webkit-appearance:none;background:#5BB8F5 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%230A0A0A' stroke-width='1.5' fill='none'/%3E%3C/svg%3E") no-repeat right 8px center;padding-right:24px;color:#0A0A0A}
+.btn-menu{min-height:44px;min-width:44px;background:none;border:0;color:#F2F2F2;font-size:22px;line-height:1;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center}
+.guardado-ok{font-size:12px;color:#5BB8F5;opacity:0;transition:opacity .3s;white-space:nowrap}
+.guardado-ok.vis{opacity:1}
+
+/* ── Tab bar inferior ──────────────────────────────────── */
+.tab-bar{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:480px;background:#FFF;border-top:1px solid #E6E6E6;display:flex;z-index:20;padding-bottom:env(safe-area-inset-bottom)}
+.tab-bar button{flex:1;min-height:52px;background:none;border:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:10px;font-family:Barlow,sans-serif;color:#888;cursor:pointer;padding:6px 0}
+.tab-bar button svg{width:22px;height:22px;stroke:#888;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tab-bar button.on{color:#5BB8F5}
+.tab-bar button.on svg{stroke:#5BB8F5}
+
+/* ── Contenido ─────────────────────────────────────────── */
+.contenido{padding:0 0 120px}
+
+/* ── Pastillas de semana ───────────────────────────────── */
+.sem-row{display:flex;align-items:center;gap:0;padding:10px 0 10px 16px;overflow:hidden}
+.sem-scroll{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1;padding-right:8px}
+.sem-scroll::-webkit-scrollbar{display:none}
+.sem-scroll button{flex:none;min-height:38px;padding:0 14px;border-radius:19px;border:1px solid #CCCCCC;background:#FFFFFF;font-size:14px;font-weight:600;font-family:'Barlow Condensed',sans-serif;color:#0A0A0A;white-space:nowrap}
+.sem-scroll button.on{background:#0A0A0A;color:#FFFFFF;border-color:#0A0A0A}
+.btn-sem-mas{flex:none;min-height:44px;min-width:44px;background:none;border:0;font-size:18px;color:#555;padding:0 12px 0 4px;cursor:pointer;white-space:nowrap;font-size:13px;font-family:Barlow,sans-serif;font-weight:600}
+
+/* ── Chips tipo Campo/Gimnasio ─────────────────────────── */
+.tipo-bar{display:flex;gap:6px;padding:0 16px 8px;overflow-x:auto;scrollbar-width:none}
 .tipo-bar::-webkit-scrollbar{display:none}
 .tipo-bar button{flex:none;min-height:38px;padding:0 16px;border-radius:19px;border:1px solid #CCCCCC;background:#FFFFFF;font-size:14px;font-weight:600}
 .tipo-bar button.on{background:#0A0A0A;color:#FFFFFF;border-color:#0A0A0A}
-.acciones-sem{padding:4px 16px 8px;display:flex;gap:8px;flex-wrap:wrap}
-.acciones-sem button{min-height:36px;padding:0 14px;border-radius:8px;border:1px solid #DDDDDD;background:#FFFFFF;font-size:13px}
-.acciones-sem button.primario{background:#5BB8F5;border-color:#5BB8F5;font-weight:600}
-.aviso-pub{background:#D4F0C8;border:1px solid #1A6B00;color:#1A6B00;border-radius:8px;padding:10px 14px;margin:0 16px 10px;font-size:14px}
-.ses-row{display:flex;align-items:center;gap:8px;padding:10px 16px;border-bottom:1px solid #E6E6E6}
-.ses-row .ses-info{flex:1;min-width:0}
-.ses-row .ses-nom{font-size:16px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ses-row .ses-meta{font-size:12px;color:#555}
-.ses-row .ses-btns{display:flex;gap:5px;flex:none}
-.ses-row .ses-btns button{min-height:34px;min-width:34px;border-radius:7px;border:1px solid #E6E6E6;background:#FFF;font-size:13px;padding:0 8px}
-.badge-pub{font-size:11px;font-weight:600;padding:2px 7px;border-radius:9px;background:#D4F0C8;color:#1A6B00;white-space:nowrap}
-.badge-bor{font-size:11px;font-weight:600;padding:2px 7px;border-radius:9px;background:#E6E6E6;color:#555;white-space:nowrap}
-/* Modal / panel de formulario */
+
+/* ── Chips de estado de sesión ─────────────────────────── */
+.chip-estado{font-size:11px;font-weight:600;padding:3px 8px;border-radius:9px;white-space:nowrap;flex:none}
+.chip-pub{background:#5BB8F5;color:#0A0A0A}
+.chip-bor{background:#E6E6E6;color:#555}
+.chip-cambios{background:#0A0A0A;color:#FFF}
+
+/* ── Tarjeta PF (wrapper con chip de estado) ───────────── */
+.card-pf-wrap{position:relative;margin:0 16px 10px}
+.card-pf-wrap .chip-estado{position:absolute;top:10px;right:10px;z-index:2}
+.card-pf-wrap .card{margin:0}
+
+/* ── Edición inline ────────────────────────────────────── */
+.edit-inline{background:transparent;border:0;border-bottom:2px solid #5BB8F5;border-radius:0;padding:2px 4px;font:inherit;color:inherit;width:100%;outline:none;min-height:36px}
+.edit-inline:focus{background:#F7FBFF}
+.edit-block{display:block;width:100%;background:#F7FBFF;border:1px solid #5BB8F5;border-radius:6px;padding:6px 8px;font:14px Barlow,sans-serif;color:#0A0A0A;outline:none;min-height:38px;box-sizing:border-box}
+.edit-block:focus{outline:2px solid #5BB8F5;border-color:transparent}
+
+/* ── Botones inline de ejercicios ──────────────────────── */
+.ej-pf{display:flex;align-items:flex-start;gap:6px;padding:6px 0;border-bottom:1px solid #F0F0F0}
+.ej-pf-txt{flex:1;min-width:0}
+.ej-pf-txt .en{font-size:14px;font-weight:600;cursor:pointer;min-height:28px;padding:2px 0;display:flex;align-items:center}
+.ej-pf-txt .ed{font-size:13px;color:#555;cursor:pointer;min-height:28px;padding:2px 0;display:flex;align-items:center}
+.ej-pf-txt .eo{font-size:12px;color:#777;font-style:italic;padding:2px 0}
+.btn-mas-ej{min-height:44px;min-width:44px;background:none;border:0;color:#888;font-size:18px;cursor:pointer;padding:0;display:flex;align-items:flex-start;padding-top:4px}
+.btn-bloque-titulo{font-size:13px;font-weight:700;letter-spacing:.5px;color:#555;cursor:pointer;min-height:28px;display:flex;align-items:center;text-transform:uppercase;padding:4px 0;border:0;background:none;text-align:left;width:100%}
+.add-ej-btn{width:100%;min-height:44px;border:1px dashed #BDBDBD;background:none;border-radius:8px;font-size:14px;color:#555;cursor:pointer;margin-top:4px}
+.add-bloque-btn{width:100%;min-height:44px;border:1px dashed #BDBDBD;background:none;border-radius:10px;font-size:14px;color:#555;cursor:pointer;margin:8px 0}
+.add-ses-card{display:flex;align-items:center;justify-content:center;min-height:60px;border:2px dashed #BDBDBD;border-radius:14px;background:none;width:100%;font-size:16px;font-weight:600;color:#555;cursor:pointer;margin:0 0 10px}
+.btn-tres-ptos{min-height:44px;min-width:44px;background:none;border:1px solid #E6E6E6;border-radius:8px;color:#555;font-size:18px;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center;flex:none}
+
+/* ── Botón publicar (sticky bottom encima del tab bar) ──── */
+.btn-publicar-wrap{position:fixed;bottom:calc(52px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:calc(100% - 32px);max-width:448px;z-index:19;padding:8px 0}
+.btn-publicar{width:100%;min-height:52px;background:#5BB8F5;color:#0A0A0A;border:0;border-radius:14px;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:18px;cursor:pointer;box-shadow:0 2px 12px rgba(91,184,245,.4)}
+.btn-publicar:disabled{background:#BDBDBD;color:#FFF;box-shadow:none;cursor:default}
+
+/* ── Aviso publicado ───────────────────────────────────── */
+.aviso-pub{background:#EAF6FF;border:1px solid #5BB8F5;color:#0A0A0A;border-radius:8px;padding:10px 14px;margin:0 16px 10px;font-size:14px;display:flex;justify-content:space-between;align-items:center}
+.aviso-pub button{background:none;border:0;font-size:18px;cursor:pointer;padding:0;min-height:28px;min-width:28px}
+
+/* ── Panel desde abajo ─────────────────────────────────── */
+.panel-bg{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:100;display:flex;align-items:flex-end;justify-content:center}
+.panel{background:#FFF;border-radius:20px 20px 0 0;width:100%;max-width:480px;padding-bottom:env(safe-area-inset-bottom);max-height:85vh;overflow-y:auto}
+.panel-head{display:flex;align-items:center;justify-content:space-between;padding:16px 16px 10px}
+.panel-head h3{margin:0;font-size:18px;font-family:'Barlow Condensed',sans-serif;font-weight:600}
+.panel-head button{min-height:36px;min-width:36px;border-radius:8px;border:1px solid #E6E6E6;background:#FFF;font-size:16px;cursor:pointer}
+.panel-item{display:flex;align-items:center;min-height:52px;padding:0 20px;border-top:1px solid #F0F0F0;font-size:16px;cursor:pointer;background:none;border-left:0;border-right:0;border-bottom:0;width:100%;text-align:left;color:#0A0A0A}
+.panel-item.rojo{color:#A32D2D}
+.panel-item:first-of-type{border-top:0}
+.panel-sep{height:1px;background:#E6E6E6;margin:4px 0}
+
+/* ── Input de "pegar varios" ───────────────────────────── */
+.pegar-wrap{padding:12px 16px 20px}
+.pegar-wrap textarea{width:100%;min-height:120px;border:1px solid #BDBDBD;border-radius:8px;padding:8px 10px;font:14px Barlow,sans-serif;resize:vertical;box-sizing:border-box}
+.pegar-wrap .ayuda{font-size:12px;color:#777;margin:4px 0 10px}
+.pegar-wrap .btn-prim{width:100%}
+
+/* ── Vista de semana libre ─────────────────────────────── */
+.libre-label{padding:16px;font-size:16px;font-weight:600;color:#A32D2D;text-align:center}
+
+/* ── Papelera, tablas, seguimiento, alta, config ─────────── */
 .modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:100;display:flex;align-items:flex-end}
 .modal{background:#FFF;border-radius:20px 20px 0 0;width:100%;max-width:480px;margin:0 auto;max-height:92vh;overflow-y:auto;padding-bottom:env(safe-area-inset-bottom)}
 .modal-head{display:flex;align-items:center;gap:10px;padding:16px 16px 0}
@@ -41,41 +112,22 @@
 .form-row{display:flex;flex-direction:column;gap:4px;margin-bottom:12px;font-size:13px;color:#555}
 .form-row input,.form-row textarea,.form-row select{min-height:44px;padding:8px 10px;border:1px solid #BDBDBD;border-radius:8px;font:15px Barlow,sans-serif;color:#0A0A0A;background:#FFF;resize:vertical}
 .form-row input:focus,.form-row textarea:focus{outline:2px solid #5BB8F5;border-color:transparent}
-.form-row .ayuda{font-size:12px;color:#777;margin-top:2px}
-.bloque-wrap{border:1px solid #E6E6E6;border-radius:12px;margin-bottom:10px;overflow:hidden}
-.bloque-head-edit{display:flex;align-items:center;gap:6px;padding:8px 10px;background:#F2F2F2}
-.bloque-head-edit input{flex:1;min-height:36px;padding:4px 8px;border:1px solid #DDD;border-radius:6px;font:14px Barlow,sans-serif}
-.bloque-head-edit button{min-height:30px;min-width:30px;border-radius:6px;border:1px solid #DDD;background:#FFF;font-size:13px}
-.bloque-nota-edit{padding:4px 10px 6px;display:flex;gap:6px}
-.bloque-nota-edit input{flex:1;min-height:36px;padding:4px 8px;border:1px solid #DDD;border-radius:6px;font:13px Barlow,sans-serif;color:#555}
-.ej-wrap{padding:0 10px 8px}
-.ej-row{display:flex;gap:6px;align-items:flex-start;margin-bottom:6px;border:1px solid #E6E6E6;border-radius:8px;padding:8px}
-.ej-row .ej-campos{flex:1;display:flex;flex-direction:column;gap:4px}
-.ej-row input{min-height:38px;padding:4px 8px;border:1px solid #DDD;border-radius:6px;font:14px Barlow,sans-serif}
-.ej-row button{min-height:30px;min-width:30px;border-radius:6px;border:1px solid #DDD;background:#FFF;font-size:13px;flex:none}
-.sug-wrap{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:4px}
-.sug{min-height:28px;padding:0 10px;border-radius:14px;border:1px solid #CCCCCC;background:#FFFFFF;font-size:12px}
-.preview-box{margin:0 16px 10px;border:2px solid #5BB8F5;border-radius:14px;overflow:hidden}
-.preview-box .preview-label{background:#5BB8F5;color:#0A0A0A;font-size:12px;font-weight:600;padding:4px 12px;letter-spacing:.5px}
 .papelera-row{display:flex;align-items:center;gap:8px;padding:10px 16px;border-bottom:1px solid #E6E6E6}
 .papelera-row .p-info{flex:1;min-width:0}
-.historial-item{padding:8px 0;border-bottom:1px solid #E6E6E6;font-size:13px}
-.semana-opt{padding:8px 16px;border-bottom:1px solid #E6E6E6}
-.semana-opt label{display:flex;align-items:center;gap:8px;font-size:14px;cursor:pointer}
-.chip-seg{padding:4px 12px;border-radius:14px;border:1px solid #DDD;background:#FFF;font-size:13px;font-weight:600;cursor:pointer}
+.chip-seg{padding:4px 12px;border-radius:14px;border:1px solid #DDD;background:#FFF;font-size:13px;font-weight:600;cursor:pointer;min-height:34px}
 .chip-seg.on{background:#0A0A0A;color:#FFF;border-color:#0A0A0A}
 .stat-box{background:#F2F2F2;border-radius:10px;padding:10px 16px;min-width:90px;text-align:center}
 .stat-n{font-size:24px;font-weight:700;line-height:1}
 .stat-l{font-size:12px;color:#555;margin-top:2px}
-.semana-opt input[type=checkbox]{width:18px;height:18px;cursor:pointer}
+.tbl-editor-row{border:1px solid #E6E6E6;border-radius:12px;margin-bottom:12px;overflow:hidden}
 </style>
 </head>
 <body>
 <div id="app"><div class="cargando">Cargando…</div></div>
 
 <script type="module">
-import { app as fbApp, auth, db } from "./assets/firebase.js";
-import { renderTarjeta, resumen, esc, ICON } from "./assets/render.js";
+import { app as fbApp, auth, db, firebaseConfig } from "./assets/firebase.js";
+import { renderTarjeta, renderDetalle, resumen, esc, ICON } from "./assets/render.js";
 import {
   signInWithEmailAndPassword, signOut, sendPasswordResetEmail,
   onAuthStateChanged, browserLocalPersistence, setPersistence
@@ -84,16 +136,11 @@ import {
   collection, doc, getDoc, getDocs, setDoc, addDoc, updateDoc, deleteDoc,
   query, where, orderBy, limit, serverTimestamp, Timestamp
 } from "https://www.gstatic.com/firebasejs/11.1.0/firebase-firestore.js";
-import { firebaseConfig } from "./assets/firebase.js";
 
-// Segunda instancia para crear PF sin cerrar sesión del admin
-let appAlta = null;
-function getAuthAlta(){
-  if(!appAlta) appAlta = initApp(firebaseConfig, "alta");
-  const { getAuth } = window.__fbAuth || {};
-  // importamos dinámicamente
-  return null; // se reemplaza abajo con import dinámico
-}
+// ── Íconos de tab bar (mismos que index.html) ──────────────
+var ICON_RUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>';
+var ICON_GYM = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6.5h1M4 9v6M7 6v12M17 6v12M20 9v6M7 12h10"/></svg>';
+var ICON_SEG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M5 20l4-6 3 3 2-4 4 7"/><path d="M9 14l-1-5 4-2 3 2"/></svg>';
 
 // ── Estado global ─────────────────────────────────────────
 var st = {
@@ -102,26 +149,21 @@ var st = {
   cat: null,
   tipo: "campo",
   w: 1,
-  modalSes: null,    // sesión en edición (null=cerrado)
-  modalTipo: null,   // "nueva" | "editar" | "duplicar" | "historial" | "libre"
-  sesId: null,
-  sesiones: [],      // sesiones de cat+tipo+semana actuales
-  semanas: [],       // config de semanas
-  tempConfig: null,  // config/temporada
+  sesiones: [],
+  tempConfig: null,
   papelera: [],
+  panel: null,       // panel abierto: {tipo, ...datos}
+  sesAbierta: null,  // id de sesión expandida
   avisoPublicado: false,
   err: "",
-  papeConf: false
 };
 
 var CATS_TODAS = ["M12","M13","M14","M15","M16","M17","M19"];
-var SUGERENCIAS_CAMPO = ["ENTRADA EN CALOR","PARTE PRINCIPAL","VUELTA A LA CALMA"];
-var SUGERENCIAS_GYM   = ["ENTRADA EN CALOR","BLOQUE A","BLOQUE B","BLOQUE C","BLOQUE D","VUELTA A LA CALMA"];
+var SUGS_CAMPO = ["ENTRADA EN CALOR","PARTE PRINCIPAL","VUELTA A LA CALMA"];
+var SUGS_GYM   = ["ENTRADA EN CALOR","BLOQUE A","BLOQUE B","BLOQUE C","BLOQUE D","VUELTA A LA CALMA"];
 
 // ── Auth ──────────────────────────────────────────────────
-// Mostrar login de inmediato sin esperar a Firebase
 render();
-
 setPersistence(auth, browserLocalPersistence).catch(()=>{});
 onAuthStateChanged(auth, async user => {
   if(!user){ st.usuario=null; st.vista="login"; render(); return; }
@@ -156,7 +198,7 @@ async function cargarSesiones(){
     );
     const snap = await getDocs(q);
     st.sesiones = snap.docs.map(d=>({id:d.id,...d.data()}));
-    st.sesiones.sort((a,b)=>a.orden-b.orden);
+    st.sesiones.sort((a,b)=>(a.orden||0)-(b.orden||0));
   }catch(e){ console.error(e); }
 }
 
@@ -184,23 +226,33 @@ function render(){
 
 function vista(){
   if(st.vista==="login") return vistaLogin();
-  return vistaHdr() + vistaContenido();
+  return vistaHdr() + vistaContenido() + (st.panel ? vistaPanel() : "");
 }
 
+// ── HEADER ────────────────────────────────────────────────
 function vistaHdr(){
-  var nombre = st.usuario ? st.usuario.nombre : "";
   var esAdmin = st.usuario && st.usuario.rol==="admin";
-  return '<div class="hdr-pf">'+
-    '<img src="assets/logo-casi.png" alt="">'+
-    '<div><div class="t">PF – CASI</div><div class="s">'+esc(nombre)+'</div></div>'+
-    '<div class="acciones">'+
-      '<button data-act="ver-chico" title="Ver como chico">👁 Ver</button>'+
-      (esAdmin ? '<button data-act="ir-alta">+ PF</button>' : "")+
-      (esAdmin ? '<button data-act="ir-config">⚙</button>' : "")+
-      '<button data-act="logout">Salir</button>'+
-    '</div></div>';
+  var cats = esAdmin ? CATS_TODAS : (st.usuario ? st.usuario.categorias : []);
+  var chipCat = "";
+  if(cats.length <= 1){
+    chipCat = '<span class="chip-cat solo">'+esc(st.cat||"")+'</span>';
+  } else if(esAdmin){
+    chipCat = '<select class="chip-cat" id="sel-cat">'+
+      cats.map(c=>'<option value="'+c+'"'+(st.cat===c?" selected":"")+'>'+c+'</option>').join("")+
+    '</select>';
+  } else {
+    // PF con 2 cats: chip que alterna
+    var otra = cats.find(c=>c!==st.cat)||cats[0];
+    chipCat = '<button class="chip-cat" data-alt-cat="'+esc(otra)+'">'+esc(st.cat||"")+' ▾</button>';
+  }
+  return '<div class="hdr">'+
+    '<img src="assets/logo-casi-header.png" alt="">'+
+    '<div class="hdr-mid">'+chipCat+'<span class="guardado-ok" id="gok">Guardado ✓</span></div>'+
+    '<button class="btn-menu" data-act="abrir-menu">☰</button>'+
+  '</div>';
 }
 
+// ── CONTENIDO ─────────────────────────────────────────────
 function vistaContenido(){
   switch(st.vista){
     case "rutinas":     return vistaRutinas();
@@ -230,205 +282,680 @@ function vistaLogin(){
     '</div></div>';
 }
 
+// ── TAB BAR ───────────────────────────────────────────────
+function tabBar(){
+  var r=st.vista==="rutinas",s=st.vista==="seguimiento",t=st.vista==="tablas";
+  var tipoCampo = st.tipo==="campo";
+  return '<div class="tab-bar">'+
+    '<button class="'+(r&&tipoCampo?"on":"")+'" data-tab="campo">'+ICON_RUN+'<span>Campo</span></button>'+
+    '<button class="'+(r&&!tipoCampo?"on":"")+'" data-tab="gym">'+ICON_GYM+'<span>Gimnasio</span></button>'+
+    '<button class="'+(s?"on":"")+'" data-tab="seguimiento">'+ICON_SEG+'<span>Seguimiento</span></button>'+
+  '</div>';
+}
+
 // ── RUTINAS ───────────────────────────────────────────────
 function vistaRutinas(){
-  var cats = st.usuario.rol==="admin" ? CATS_TODAS : (st.usuario.categorias||[]);
   var semanas = generarSemanas(st.tempConfig, st.cat);
   var sem = semanas[st.w-1] || semanas[0];
   var libreEsteTab = st.tipo==="campo" ? !!sem.libreCampo : !!sem.libreGym;
 
-  var h = '<div class="contenido">';
-  // Tab bar rutinas / seguimiento / papelera
-  h += tabBar();
-  // Selector de categoría
-  if(cats.length>1){
-    h += '<div class="tipo-bar">' +
-      cats.map(c=>'<button class="'+(st.cat===c?"on":"")+" cond"+'" data-cat="'+c+'">'+c+'</button>').join("")+
-    '</div>';
-  } else {
-    h += '<div style="padding:10px 16px 0;font-size:16px;font-weight:700">'+esc(st.cat||"")+'</div>';
-  }
-  // Selector Campo / Gimnasio
-  h += '<div class="tipo-bar" style="padding-top:4px">'+
-    '<button class="'+(st.tipo==="campo"?"on":"")+'" data-tipo="campo">Campo</button>'+
-    '<button class="'+(st.tipo==="gym"?"on":"")+'" data-tipo="gym">Gimnasio</button>'+
-  '</div>';
-  // Selector de semanas
-  h += '<div class="wk" id="wk">'+
-    semanas.map((s,i)=>'<button class="'+(st.w===s.n?"on":"")+" cond"+'" data-w="'+s.n+'">Semana '+s.n+'</button>').join("")+
-  '</div>';
-  // Opciones de semana
-  h += '<div class="semana-opt">'+
-    '<label><input type="checkbox" id="chk-libre" '+(libreEsteTab?"checked":"")+'>'+
-      (st.tipo==="campo" ? "Semana libre de campo" : "Semana libre de gimnasio")+
-    '</label>';
-  var notaActual = st.tipo==="campo" ? (sem.notaCampo||"") : (sem.notaGym||"");
-  h += '<div style="margin-top:6px;display:flex;gap:6px;align-items:center">'+
-    '<input id="nota-sem" placeholder="Nota de semana (ej: Descarga)" style="flex:1;min-height:36px;padding:4px 8px;border:1px solid #DDD;border-radius:6px;font:13px Barlow,sans-serif" value="'+esc(notaActual)+'">'+
-    '<button class="btn-prim" id="btn-guardar-sem" style="min-width:80px;min-height:36px;font-size:13px">Guardar</button>'+
-  '</div></div>';
+  // Sesiones con borrador pendiente
+  var pendientes = st.sesiones.filter(s=>!s.libre && tieneBorador(s));
 
-  // Acciones
-  if(st.avisoPublicado){
-    h += '<div class="aviso-pub">Los chicos lo van a ver en hasta 15 minutos.</div>';
-  }
-  h += '<div class="acciones-sem">'+
-    '<button class="primario" data-act="nueva-ses">+ Sesión</button>'+
-    '<button data-act="dia-libre">+ Día libre</button>'+
-    '<button data-act="copiar-anterior">Copiar sem. anterior</button>'+
-    (cats.length>1 ? '<button data-act="copiar-otra-cat">Copiar a otra cat.</button>' : "")+
-    '<button data-act="ir-papelera">🗑 Papelera</button>'+
+  var h = '<div class="contenido">';
+  // Pastillas de semana + botón ⋯ Semana
+  h += '<div class="sem-row">'+
+    '<div class="sem-scroll">'+
+      semanas.map(s=>'<button class="'+(st.w===s.n?"on cond":"cond")+'" data-w="'+s.n+'">Sem. '+s.n+'</button>').join("")+
+    '</div>'+
+    '<button class="btn-sem-mas" data-act="abrir-sem-panel">⋯ Semana</button>'+
   '</div>';
+
+  // Aviso publicado
+  if(st.avisoPublicado){
+    h += '<div class="aviso-pub">Los chicos lo van a ver en hasta 15 minutos. <button data-act="cerrar-aviso">✕</button></div>';
+  }
+
+  // Semana libre
+  if(libreEsteTab){
+    h += '<div class="libre-label">Semana libre de '+(st.tipo==="campo"?"campo":"gimnasio")+'</div>';
+  }
 
   // Lista de sesiones
+  h += '<div style="padding:0 0 8px">';
   if(st.sesiones.length===0){
-    h += '<div class="vacio">No hay sesiones cargadas en esta semana.<br>Usá "+ Sesión" para agregar.</div>';
+    h += '<div class="vacio">No hay sesiones en esta semana. Usá "+ Sesión" para agregar.</div>';
   } else {
     st.sesiones.forEach((ses,i)=>{
-      var etq = (st.tipo==="gym"?"DÍA ":"SESIÓN ")+(ses.orden||i+1);
-      h += '<div class="ses-row">'+
-        '<div class="ses-info">'+
-          '<div class="ses-nom">'+(ses.libre?'<em style="color:#555">'+esc(etq+' · '+( ses.motivo||"Libre"))+'</em>':esc(ses.nombre||etq))+'</div>'+
-          '<div class="ses-meta">'+
-            (ses.libre?"":'<span class="'+(ses.publicado?"badge-pub":"badge-bor")+'">'+( ses.publicado?"Publicada":"Borrador")+'</span> ')+'Sem. '+ses.semana+
-          '</div>'+
-        '</div>'+
-        '<div class="ses-btns">'+
-          (ses.libre?"":'<button data-ses-edit="'+ses.id+'" title="Editar">✏</button>')+
-          (ses.libre?"":'<button data-ses-dup="'+ses.id+'" title="Duplicar">⧉</button>')+
-          '<button data-ord-up="'+i+'" title="Subir" '+(i===0?"disabled":"")+'>↑</button>'+
-          '<button data-ord-dn="'+i+'" title="Bajar" '+(i===st.sesiones.length-1?"disabled":"")+'>↓</button>'+
-          (ses.publicado&&!ses.libre ? '<button data-ses-desp="'+ses.id+'" title="Despublicar">↩</button>' : "")+
-          (!ses.publicado&&!ses.libre ? '<button data-ses-pub="'+ses.id+'" title="Publicar" style="background:#D4F0C8;border-color:#1A6B00;color:#1A6B00;font-weight:600">↑ Pub</button>' : "")+
-          '<button data-ses-del="'+ses.id+'" title="Eliminar" style="color:#A32D2D">🗑</button>'+
-        '</div>'+
-      '</div>';
+      var abierta = st.sesAbierta===ses.id;
+      var chip = "";
+      if(!ses.libre){
+        if(tieneBorador(ses)){
+          chip = '<span class="chip-estado chip-cambios">Cambios sin publicar</span>';
+        } else if(ses.publicado){
+          chip = '<span class="chip-estado chip-pub">Publicada</span>';
+        } else {
+          chip = '<span class="chip-estado chip-bor">Borrador</span>';
+        }
+      }
+      // Renderizar tarjeta base con renderTarjeta de render.js
+      var sesDatos = datosPF(ses); // usa borrador si existe, sino campos normales
+      var cardHtml = renderTarjeta(sesDatos, i, st.tipo, abierta, {mostrarBoton:false, hecha:false});
+      if(ses.libre){
+        h += '<div class="card-pf-wrap">'+chip+cardHtml+'</div>';
+      } else if(abierta){
+        h += '<div class="card-pf-wrap" data-ses-id="'+ses.id+'">'+
+          chip+
+          detalleEditable(ses, i, sesDatos)+
+        '</div>';
+      } else {
+        var etqCerr = (st.tipo==="gym"?"DÍA ":"SESIÓN ")+(ses.orden||i+1);
+        var nomCerr = (sesDatos.nombre||"").trim();
+        h += '<div class="card-pf-wrap" data-ses-id="'+ses.id+'">'+
+          chip+
+          '<button class="card top" style="width:100%;text-align:left;border:0;border-radius:14px;overflow:hidden" data-abrir="'+ses.id+'">'+
+            '<span class="l">'+
+              (nomCerr ? '<span class="n">'+esc(etqCerr)+'</span><div class="nm cond">'+esc(nomCerr)+'</div>' : '<div class="nm cond">'+esc(etqCerr)+'</div>')+
+              '<div class="sum">'+esc(resumen(sesDatos))+'</div>'+
+            '</span>'+
+            '<span class="rt">'+ICON.dn+'</span>'+
+          '</button>'+
+        '</div>';
+      }
     });
   }
+  h += '</div>';
+
+  // Tarjetas "+ Sesión" y "+ Día libre"
+  h += '<div style="padding:0 16px 8px">'+
+    '<button class="add-ses-card" data-act="nueva-ses">+ '+(st.tipo==="gym"?"Día":"Sesión")+'</button>'+
+    '<button class="add-ses-card" style="font-size:14px;color:#777;border-color:#DDD" data-act="dia-libre">+ Día libre</button>'+
+  '</div>';
 
   h += '</div>'; // contenido
 
-  // Modal de formulario de sesión
-  if(st.modalSes!==null){
-    h += modalSesion();
+  // Botón Publicar sticky
+  if(pendientes.length){
+    var txt = pendientes.some(s=>s.publicado) ? "Publicar cambios ("+pendientes.length+")" : "Publicar ("+pendientes.length+")";
+    h += '<div class="btn-publicar-wrap"><button class="btn-publicar" data-act="publicar-pendientes">'+txt+'</button></div>';
   }
 
+  h += tabBar();
   return h;
 }
 
-function tabBar(){
-  return '<div class="tab-bar">'+
-    '<button class="'+(st.vista==="rutinas"?"on":"")+'" data-vista="rutinas">Rutinas</button>'+
-    '<button class="'+(st.vista==="tablas"?"on":"")+'" data-vista="tablas">Tablas</button>'+
-    '<button class="'+(st.vista==="seguimiento"?"on":"")+'" data-vista="seguimiento">Seguimiento</button>'+
-  '</div>';
+function tieneBorador(ses){
+  return !!ses.borrador;
 }
 
-function generarSemanas(cfg, cat){
-  var inicio = cfg ? cfg.inicio : "2026-12-14";
-  var fin = (cfg && cfg.finPorCategoria && cat && cfg.finPorCategoria[cat])
-            ? cfg.finPorCategoria[cat]
-            : (cfg ? cfg.fin : "2027-01-31");
-  var sems=[], d=new Date(inicio+"T12:00:00"), f=new Date(fin+"T12:00:00"), n=1;
-  while(d<=f){
-    var lun=new Date(d); var dom=new Date(d); dom.setDate(dom.getDate()+6);
-    if(dom>f) dom=new Date(f);
-    sems.push({ n, desde:fmt(lun), hasta:fmt(dom) });
-    d.setDate(d.getDate()+7); n++;
+function datosPF(ses){
+  // Si tiene borrador pendiente, muestra el borrador. Sino, los datos normales.
+  if(ses.borrador){
+    return {...ses, nombre:ses.borrador.nombre||ses.nombre||"", bloques:ses.borrador.bloques||ses.bloques||[], libre:ses.borrador.libre!==undefined?ses.borrador.libre:ses.libre, motivo:ses.borrador.motivo||ses.motivo||""};
   }
-  return sems;
+  return ses;
 }
-function fmt(d){ return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
 
-// ── Modal de sesión ───────────────────────────────────────
-function modalSesion(){
-  var ses = st.modalSes;
-  var esNueva = !ses.id;
-  var titulo = st.modalTipo==="libre" ? "Día libre" : (esNueva?"Nueva sesión":"Editar sesión");
-  var sugs = st.tipo==="gym" ? SUGERENCIAS_GYM : SUGERENCIAS_CAMPO;
+// ── Detalle editable inline ───────────────────────────────
+function detalleEditable(ses, indice, datos){
+  var etq = (st.tipo==="gym"?"DÍA ":"SESIÓN ")+(ses.orden||indice+1);
+  var sugs = st.tipo==="gym" ? SUGS_GYM : SUGS_CAMPO;
 
-  var h = '<div class="modal-bg" id="modal-bg">'+
-    '<div class="modal">'+
-    '<div class="modal-head"><h3>'+titulo+'</h3><button data-act="cerrar-modal">✕</button></div>'+
-    '<div class="modal-body">';
+  var h = '<div class="card op" style="border-radius:14px;overflow:hidden">';
+  // Cabecera con nombre editable y ⋯ de sesión
+  h += '<div class="top" style="cursor:default">'+
+    '<span class="l" style="flex:1;min-width:0">'+
+      '<span class="n">'+esc(etq)+'</span>'+
+      '<input class="edit-inline nm cond" data-field="ses-nombre" data-ses="'+ses.id+'" placeholder="Nombre de sesión (opcional)" value="'+esc(datos.nombre||"")+'">'+
+    '</span>'+
+    '<button class="btn-tres-ptos" data-panel-ses="'+ses.id+'" style="margin-left:8px">⋯</button>'+
+    '<button class="btn-tres-ptos" style="margin-left:4px;border:0;background:none" data-cerrar="'+ses.id+'">'+ICON.up+'</button>'+
+  '</div>';
 
-  if(st.modalTipo==="libre"){
-    h += '<div class="form-row"><label>Motivo</label>'+
-      '<input id="ses-motivo" value="'+esc(ses.motivo||"")+'"></div>';
-  } else {
-    // Nombre de sesión
-    h += '<div class="form-row"><label>Nombre de la sesión (opcional)</label>'+
-      '<input id="ses-nombre" maxlength="40" value="'+esc(ses.nombre||"")+'">'+
-      '<span class="ayuda">Objetivo o método principal. Por ejemplo: Pasadas, Intermitente. Si lo dejás vacío, la tarjeta se titula Sesión N / Día N.</span></div>';
-
-    // Bloques
-    var bloques = ses.bloques||[];
-    if(bloques.length===0) bloques=[{titulo:"",nota:"",ejercicios:[{nombre:"",dosis:"",nota:"",video:""}]}];
-
-    h += '<div id="bloques-wrap">';
-    bloques.forEach((b,bi)=>{
-      h += bloqueFrm(b, bi, sugs);
+  // Detalle con bloques editables
+  h += '<div class="det" style="padding:8px 14px 12px">';
+  var bloques = datos.bloques||[];
+  bloques.forEach((b,bi)=>{
+    h += '<div class="bt-wrap" data-bi="'+bi+'">';
+    // Título de bloque editable
+    h += '<button class="btn-bloque-titulo" data-field="bloque-titulo" data-ses="'+ses.id+'" data-bi="'+bi+'" title="Tocar para editar">'+esc(b.titulo||("BLOQUE "+(bi+1)))+'</button>';
+    if(b.nota) h += '<div class="bn">'+esc(b.nota)+'</div>';
+    // Ejercicios editables
+    (b.ejercicios||[]).forEach((e,ei)=>{
+      var tieneNombre = e.nombre&&e.nombre.trim()!=="";
+      h += '<div class="ej-pf" data-bi="'+bi+'" data-ei="'+ei+'">';
+      h += '<div class="ej-pf-txt">';
+      if(tieneNombre){
+        h += '<div class="en" data-edit="ej-nombre" data-ses="'+ses.id+'" data-bi="'+bi+'" data-ei="'+ei+'">'+esc(e.nombre)+'</div>';
+        h += '<div class="ed" data-edit="ej-dosis" data-ses="'+ses.id+'" data-bi="'+bi+'" data-ei="'+ei+'">'+esc(e.dosis||"(sin dosis)")+'</div>';
+      } else {
+        h += '<div class="ed" data-edit="ej-dosis" data-ses="'+ses.id+'" data-bi="'+bi+'" data-ei="'+ei+'">'+(e.dosis?esc(e.dosis):'<span style="color:#BBB">Dosis…</span>')+'</div>';
+        h += '<div class="en" data-edit="ej-nombre" data-ses="'+ses.id+'" data-bi="'+bi+'" data-ei="'+ei+'" style="color:#BBB;font-weight:400;font-size:12px">+ Nombre (opcional)</div>';
+      }
+      if(e.nota) h += '<div class="eo">'+esc(e.nota)+'</div>';
+      if(e.video) h += '<a class="vid" href="'+esc(e.video)+'" target="_blank" rel="noopener noreferrer">'+ICON.play+'Video</a>';
+      h += '</div>';
+      h += '<button class="btn-mas-ej" data-panel-ej="'+ses.id+'" data-bi="'+bi+'" data-ei="'+ei+'">⋯</button>';
+      h += '</div>';
     });
-    h += '</div>';
-    h += '<button data-act="add-bloque" style="min-height:40px;width:100%;border:1px dashed #AAA;background:none;border-radius:8px;font-size:14px;margin-bottom:12px">+ Bloque</button>';
+    h += '<button class="add-ej-btn" data-add-ej="'+ses.id+'" data-bi="'+bi+'">+ Ejercicio</button>';
+    h += '<button class="add-ej-btn" style="border-style:dashed;font-size:13px;color:#777;margin-top:2px" data-panel-pegar="'+ses.id+'" data-bi="'+bi+'">+ Pegar varios</button>';
+    h += '</div>'; // bt-wrap
+  });
+  h += '<button class="add-bloque-btn" data-add-bloque="'+ses.id+'">+ Bloque</button>';
+  h += '</div>'; // det
+  h += '</div>'; // card
+  return h;
+}
 
-    // Vista previa
-    h += '<div class="preview-box"><div class="preview-label">VISTA PREVIA</div>';
-    h += renderTarjeta(ses, 0, st.tipo, true, {mostrarBoton:false, hecha:false});
-    h += '</div>';
+// ── PANEL desde abajo ─────────────────────────────────────
+function vistaPanel(){
+  var p = st.panel;
+  if(!p) return "";
+  var h = '<div class="panel-bg" id="panel-bg">';
+
+  if(p.tipo==="menu"){
+    var esAdmin = st.usuario && st.usuario.rol==="admin";
+    h += '<div class="panel">'+
+      '<div class="panel-head"><h3>Menú</h3><button data-act="cerrar-panel">✕</button></div>'+
+      '<button class="panel-item" data-act="ver-chico">Ver como chico</button>'+
+      '<button class="panel-item" data-act="ir-papelera">Papelera</button>'+
+      (esAdmin ? '<div class="panel-sep"></div>' : '')+
+      (esAdmin ? '<button class="panel-item" data-act="ir-alta">Alta de PF</button>' : '')+
+      (esAdmin ? '<button class="panel-item" data-act="ir-config">Temporada</button>' : '')+
+      '<div class="panel-sep"></div>'+
+      '<button class="panel-item rojo" data-act="logout">Salir</button>'+
+      '<div style="height:16px"></div>'+
+    '</div>';
+
+  } else if(p.tipo==="sem"){
+    var sem = (generarSemanas(st.tempConfig,st.cat)[st.w-1]||{});
+    var libreC = !!sem.libreCampo, libreG = !!sem.libreGym;
+    var notaC = sem.notaCampo||"", notaG = sem.notaGym||"";
+    h += '<div class="panel">'+
+      '<div class="panel-head"><h3>Opciones Semana '+st.w+'</h3><button data-act="cerrar-panel">✕</button></div>'+
+      '<div style="padding:8px 20px 20px;display:flex;flex-direction:column;gap:14px">'+
+        '<label style="display:flex;align-items:center;gap:10px;font-size:16px;cursor:pointer;min-height:44px">'+
+          '<input type="checkbox" id="chk-libre-c" '+(libreC?"checked":"")+' style="width:20px;height:20px">'+
+          'Semana libre de campo'+
+        '</label>'+
+        '<label style="display:flex;align-items:center;gap:10px;font-size:16px;cursor:pointer;min-height:44px">'+
+          '<input type="checkbox" id="chk-libre-g" '+(libreG?"checked":"")+' style="width:20px;height:20px">'+
+          'Semana libre de gimnasio'+
+        '</label>'+
+        '<div style="display:flex;flex-direction:column;gap:4px">'+
+          '<label style="font-size:13px;color:#555">Nota de campo</label>'+
+          '<input id="nota-c" class="edit-block" value="'+esc(notaC)+'" placeholder="Nota (ej: Descarga)" style="min-height:40px">'+
+        '</div>'+
+        '<div style="display:flex;flex-direction:column;gap:4px">'+
+          '<label style="font-size:13px;color:#555">Nota de gimnasio</label>'+
+          '<input id="nota-g" class="edit-block" value="'+esc(notaG)+'" placeholder="Nota (ej: Descarga)">'+
+        '</div>'+
+        '<button class="btn-prim" id="btn-guardar-sem" style="min-height:48px;font-size:16px">Guardar</button>'+
+        '<div class="panel-sep"></div>'+
+        '<button class="panel-item" style="padding:0;min-height:48px;font-size:16px" data-act="copiar-anterior">Copiar semana anterior</button>'+
+        '<button class="panel-item" style="padding:0;min-height:48px;font-size:16px" data-act="ir-tablas">Tablas de referencia</button>'+
+      '</div>'+
+    '</div>';
+
+  } else if(p.tipo==="ses-opts"){
+    var ses = st.sesiones.find(s=>s.id===p.sesId)||{};
+    var cats = st.usuario.rol==="admin" ? CATS_TODAS : (st.usuario.categorias||[]);
+    var otraCat = cats.find(c=>c!==st.cat);
+    h += '<div class="panel">'+
+      '<div class="panel-head"><h3>Sesión</h3><button data-act="cerrar-panel">✕</button></div>'+
+      '<button class="panel-item" data-act-ses-dup="'+p.sesId+'">Duplicar</button>'+
+      '<button class="panel-item" data-act-ses-historial="'+p.sesId+'">Historial</button>'+
+      '<button class="panel-item" data-act-ord="'+p.sesId+'" data-dir="-1">Subir</button>'+
+      '<button class="panel-item" data-act-ord="'+p.sesId+'" data-dir="1">Bajar</button>'+
+      (otraCat ? '<button class="panel-item" data-act-ses-otra-cat="'+p.sesId+'">Copiar a '+esc(otraCat)+'</button>' : '')+
+      (ses.publicado ? '<button class="panel-item" data-act-ses-desp="'+p.sesId+'">Despublicar</button>' : '')+
+      '<div class="panel-sep"></div>'+
+      '<button class="panel-item rojo" data-act-ses-del="'+p.sesId+'">Eliminar</button>'+
+      '<div style="height:16px"></div>'+
+    '</div>';
+
+  } else if(p.tipo==="ej-opts"){
+    h += '<div class="panel">'+
+      '<div class="panel-head"><h3>Ejercicio</h3><button data-act="cerrar-panel">✕</button></div>'+
+      '<button class="panel-item" data-ej-nota="'+p.sesId+'" data-bi="'+p.bi+'" data-ei="'+p.ei+'">Nota</button>'+
+      '<button class="panel-item" data-ej-video="'+p.sesId+'" data-bi="'+p.bi+'" data-ei="'+p.ei+'">Video (link)</button>'+
+      '<button class="panel-item" data-ej-subir="'+p.sesId+'" data-bi="'+p.bi+'" data-ei="'+p.ei+'">Subir</button>'+
+      '<button class="panel-item" data-ej-bajar="'+p.sesId+'" data-bi="'+p.bi+'" data-ei="'+p.ei+'">Bajar</button>'+
+      '<div class="panel-sep"></div>'+
+      '<button class="panel-item rojo" data-ej-del="'+p.sesId+'" data-bi="'+p.bi+'" data-ei="'+p.ei+'">Eliminar</button>'+
+      '<div style="height:16px"></div>'+
+    '</div>';
+
+  } else if(p.tipo==="pegar"){
+    var sugs2 = st.tipo==="gym" ? SUGS_GYM : SUGS_CAMPO;
+    h += '<div class="panel">'+
+      '<div class="panel-head"><h3>Pegar varios ejercicios</h3><button data-act="cerrar-panel">✕</button></div>'+
+      '<div class="pegar-wrap">'+
+        '<div class="ayuda">Cada línea = un ejercicio. Si hay tab: antes del tab = nombre, después = dosis.</div>'+
+        '<textarea id="txt-pegar" placeholder="Pegá los ejercicios acá…"></textarea>'+
+        '<button class="btn-prim" id="btn-pegar" data-ses="'+p.sesId+'" data-bi="'+p.bi+'">Agregar</button>'+
+      '</div>'+
+    '</div>';
+
+  } else if(p.tipo==="historial"){
+    h += '<div class="panel" id="panel-historial">'+
+      '<div class="panel-head"><h3>Historial</h3><button data-act="cerrar-panel">✕</button></div>'+
+      '<div id="hist-body"><div class="vacio">Cargando…</div></div>'+
+    '</div>';
+
+  } else if(p.tipo==="editar-campo"){
+    h += '<div class="panel">'+
+      '<div class="panel-head"><h3>'+esc(p.label||"Editar")+'</h3><button data-act="cerrar-panel">✕</button></div>'+
+      '<div style="padding:8px 20px 24px">'+
+        '<input id="campo-inline" class="edit-block" value="'+esc(p.valor||"")+'" style="min-height:48px;font-size:16px" data-ses="'+p.sesId+'" data-field="'+p.field+'" data-bi="'+p.bi+'" data-ei="'+p.ei+'">'+
+        '<div style="height:12px"></div>'+
+        '<button class="btn-prim" id="btn-campo-ok" style="width:100%;min-height:48px;font-size:16px">Listo</button>'+
+      '</div>'+
+    '</div>';
   }
 
-  h += '<div class="er" id="frm-err">'+esc(st.err||"")+'</div>';
-  h += '<div style="display:flex;gap:8px;margin-top:8px">'+
-    '<button class="btn-sec" data-act="cerrar-modal" style="flex:1">Cancelar</button>'+
-    '<button class="btn-prim" id="btn-guardar-ses" data-borrador="1" style="flex:1">Guardar borrador</button>'+
-    (st.modalTipo!=="libre" ? '<button class="btn-prim" id="btn-publicar-ses" style="flex:1">Publicar</button>' : "")+
-  '</div>';
-
-  h += '</div></div></div>';
+  h += '</div>';
   return h;
 }
 
-function bloqueFrm(b, bi, sugs){
-  var h = '<div class="bloque-wrap" id="bloque-'+bi+'">'+
-    '<div class="bloque-head-edit">'+
-      '<div style="font-size:12px;color:#555;margin-right:4px">Bloque '+(bi+1)+'</div>'+
-      '<input class="bloque-titulo" data-bi="'+bi+'" placeholder="Título (ej: PARTE PRINCIPAL)" value="'+esc(b.titulo||"")+'">'+
-      '<button data-del-bloque="'+bi+'" style="color:#A32D2D" title="Eliminar bloque">✕</button>'+
-    '</div>'+
-    '<div class="sug-wrap" style="padding:4px 10px 0">'+
-      sugs.map(s=>'<button class="sug" data-sug-bloque="'+bi+'" data-sug="'+esc(s)+'">'+esc(s)+'</button>').join("")+
-    '</div>'+
-    '<div class="bloque-nota-edit">'+
-      '<input class="bloque-nota" data-bi="'+bi+'" placeholder="Nota del bloque (opcional)" value="'+esc(b.nota||"")+'">'+
-    '</div>'+
-    '<div class="ej-wrap" id="ejs-'+bi+'">';
+// ── GUARDAR BORRADOR ──────────────────────────────────────
+// Autoguarda en Firestore: si publicado → campo "borrador"; si no → campos normales
+async function guardarBorrador(sesId){
+  var ses = st.sesiones.find(s=>s.id===sesId);
+  if(!ses) return;
+  var borrador = {
+    nombre: ses._edit_nombre !== undefined ? ses._edit_nombre : (ses.borrador?.nombre||ses.nombre||""),
+    bloques: ses._edit_bloques || ses.borrador?.bloques || ses.bloques || [],
+    libre: ses.libre||false,
+    motivo: ses.motivo||""
+  };
+  try{
+    if(ses.publicado){
+      await updateDoc(doc(db,"sesiones",sesId),{ borrador });
+    } else {
+      await updateDoc(doc(db,"sesiones",sesId),{
+        nombre: borrador.nombre,
+        bloques: borrador.bloques,
+        actualizado: serverTimestamp(),
+        actualizadoPor: st.usuario.uid
+      });
+    }
+    // Actualizar en memoria
+    var idx2 = st.sesiones.findIndex(s=>s.id===sesId);
+    if(idx2>=0){
+      if(ses.publicado) st.sesiones[idx2].borrador = borrador;
+      else { st.sesiones[idx2].nombre=borrador.nombre; st.sesiones[idx2].bloques=borrador.bloques; }
+    }
+    mostrarGuardado();
+  }catch(e){ console.error("guardarBorrador",e); }
+}
 
-  (b.ejercicios||[]).forEach((e,ei)=>{
-    h += ejercicioFrm(e, bi, ei);
+function mostrarGuardado(){
+  var el = document.getElementById("gok");
+  if(!el) return;
+  el.classList.add("vis");
+  clearTimeout(el._t);
+  el._t = setTimeout(()=>el.classList.remove("vis"), 2000);
+}
+
+// ── PUBLICAR PENDIENTES ───────────────────────────────────
+async function publicarPendientes(){
+  var pendientes = st.sesiones.filter(s=>!s.libre && tieneBorador(s));
+  if(!pendientes.length) return;
+  var uid = st.usuario.uid;
+  for(var ses of pendientes){
+    var datos = ses.borrador ? {
+      nombre: ses.borrador.nombre||"",
+      bloques: ses.borrador.bloques||[],
+    } : {};
+    // Guardar versión anterior antes de publicar
+    var prev = await getDoc(doc(db,"sesiones",ses.id));
+    if(prev.exists()){
+      var colVer = collection(doc(db,"sesiones",ses.id),"versiones");
+      var vers = await getDocs(colVer);
+      if(vers.size>=10){
+        var viejas = [...vers.docs].sort((a,b)=>(a.data().guardadoEn?.toMillis()||0)-(b.data().guardadoEn?.toMillis()||0));
+        await deleteDoc(viejas[0].ref);
+      }
+      await addDoc(colVer,{...prev.data(), guardadoEn:serverTimestamp(), guardadoPor:uid});
+    }
+    await updateDoc(doc(db,"sesiones",ses.id),{
+      ...datos,
+      publicado: true,
+      borrador: null,
+      actualizado: serverTimestamp(),
+      actualizadoPor: uid
+    });
+  }
+  await marcarCambio();
+  st.avisoPublicado = true;
+  await cargarSesiones();
+  render();
+}
+
+// ── NUEVA SESIÓN ──────────────────────────────────────────
+async function nuevaSesion(libre, motivo){
+  var ord = st.sesiones.length ? Math.max(...st.sesiones.map(s=>s.orden||0))+1 : 1;
+  var propBloque = st.tipo==="gym" ? "BLOQUE A" : "";
+  var datos = {
+    categoria:st.cat, tipo:st.tipo, semana:st.w, orden:ord,
+    nombre:"", libre:!!libre, motivo:motivo||"",
+    bloques: libre ? [] : [{titulo:propBloque,nota:"",ejercicios:[{nombre:"",dosis:"",nota:"",video:""}]}],
+    publicado:false, eliminado:false, actualizado:serverTimestamp(), actualizadoPor:st.usuario.uid
+  };
+  try{
+    var ref = await addDoc(collection(db,"sesiones"),datos);
+    await cargarSesiones();
+    if(!libre) st.sesAbierta = ref.id;
+    render();
+  }catch(e){ alert("Error: "+e.message); }
+}
+
+// ── OPERACIONES SOBRE SESIONES (desde panel) ──────────────
+async function duplicarSesion(id){
+  var ses = st.sesiones.find(s=>s.id===id);
+  if(!ses) return;
+  var ord = Math.max(...st.sesiones.map(s=>s.orden||0))+1;
+  var datos = datosPF(ses);
+  await addDoc(collection(db,"sesiones"),{
+    categoria:st.cat, tipo:st.tipo, semana:st.w, orden:ord,
+    nombre:datos.nombre||"", libre:false, motivo:"",
+    bloques:JSON.parse(JSON.stringify(datos.bloques||[])),
+    publicado:false, eliminado:false, borrador:null,
+    actualizado:serverTimestamp(), actualizadoPor:st.usuario.uid
   });
-
-  h += '</div>'+
-    '<button data-add-ej="'+bi+'" style="margin:0 10px 10px;min-height:34px;border:1px dashed #AAA;background:none;border-radius:6px;font-size:13px;width:calc(100% - 20px)">+ Ejercicio</button>'+
-  '</div>';
-  return h;
+  await cargarSesiones(); render();
 }
 
-function ejercicioFrm(e, bi, ei){
-  return '<div class="ej-row" id="ej-'+bi+'-'+ei+'">'+
-    '<div class="ej-campos">'+
-      '<input class="ej-nombre" data-bi="'+bi+'" data-ei="'+ei+'" placeholder="Nombre (opcional)" value="'+esc(e.nombre||"")+'">'+
-      '<input class="ej-dosis"  data-bi="'+bi+'" data-ei="'+ei+'" placeholder="Dosis (ej: 3×10, 15′…)" value="'+esc(e.dosis||"")+'">'+
-      '<input class="ej-nota"   data-bi="'+bi+'" data-ei="'+ei+'" placeholder="Nota (opcional)" value="'+esc(e.nota||"")+'">'+
-      '<input class="ej-video"  data-bi="'+bi+'" data-ei="'+ei+'" placeholder="URL video (opcional)" value="'+esc(e.video||"")+'">'+
-    '</div>'+
-    '<button data-del-ej="'+bi+'-'+ei+'" title="Eliminar ejercicio" style="color:#A32D2D;align-self:flex-start;margin-top:2px">✕</button>'+
-  '</div>';
+async function eliminarSesion(id){
+  var uid = st.usuario.uid;
+  // Guardar versión antes de eliminar
+  var prev = await getDoc(doc(db,"sesiones",id));
+  if(prev.exists()){
+    var colVer = collection(doc(db,"sesiones",id),"versiones");
+    await addDoc(colVer,{...prev.data(), guardadoEn:serverTimestamp(), guardadoPor:uid});
+  }
+  await updateDoc(doc(db,"sesiones",id),{eliminado:true,eliminadoPor:uid,eliminadoEn:serverTimestamp()});
+  await marcarCambio();
+  if(st.sesAbierta===id) st.sesAbierta=null;
+  st.panel=null;
+  await cargarSesiones(); render();
 }
 
-// ── Papelera ──────────────────────────────────────────────
+async function despublicarSesion(id){
+  await updateDoc(doc(db,"sesiones",id),{publicado:false,actualizado:serverTimestamp(),actualizadoPor:st.usuario.uid});
+  await marcarCambio();
+  st.panel=null;
+  await cargarSesiones(); render();
+}
+
+async function reordenarSesion(id, dir){
+  var idx = st.sesiones.findIndex(s=>s.id===id);
+  var idx2 = idx+dir;
+  if(idx<0||idx2<0||idx2>=st.sesiones.length) return;
+  var a=st.sesiones[idx], b=st.sesiones[idx2];
+  var oa=a.orden||idx+1, ob=b.orden||idx2+1;
+  await updateDoc(doc(db,"sesiones",a.id),{orden:ob});
+  await updateDoc(doc(db,"sesiones",b.id),{orden:oa});
+  st.panel=null;
+  await cargarSesiones(); render();
+}
+
+async function copiarSemAnterior(){
+  if(st.w<=1){ st.panel=null; render(); return; }
+  var q=query(collection(db,"sesiones"),
+    where("categoria","==",st.cat),where("tipo","==",st.tipo),
+    where("semana","==",st.w-1),where("eliminado","==",false));
+  var snap=await getDocs(q);
+  if(snap.empty){ alert("La semana anterior no tiene sesiones."); return; }
+  var uid=st.usuario.uid;
+  for(var d of snap.docs){
+    var orig=d.data();
+    await addDoc(collection(db,"sesiones"),{...orig,semana:st.w,publicado:false,eliminado:false,borrador:null,actualizado:serverTimestamp(),actualizadoPor:uid});
+  }
+  st.panel=null;
+  await cargarSesiones(); render();
+}
+
+async function copiarOtraCat(id){
+  var cats = st.usuario.rol==="admin" ? CATS_TODAS : (st.usuario.categorias||[]);
+  var otras = cats.filter(c=>c!==st.cat);
+  if(!otras.length) return;
+  var dest = otras[0];
+  var ses = st.sesiones.find(s=>s.id===id);
+  if(!ses) return;
+  var datos = datosPF(ses);
+  await addDoc(collection(db,"sesiones"),{
+    ...datos, id:undefined, categoria:dest, semana:st.w, publicado:false, eliminado:false, borrador:null,
+    actualizado:serverTimestamp(), actualizadoPor:st.usuario.uid
+  });
+  st.panel=null;
+  render();
+}
+
+async function mostrarHistorial(id){
+  var colVer = collection(doc(db,"sesiones",id),"versiones");
+  var snap = await getDocs(query(colVer,orderBy("guardadoEn","desc"),limit(10)));
+  var el = document.getElementById("hist-body");
+  if(!el) return;
+  if(snap.empty){ el.innerHTML='<div class="vacio">Sin versiones guardadas.</div>'; return; }
+  var html = '<div style="padding:0 16px 20px">';
+  snap.docs.forEach((d,i)=>{
+    var v=d.data();
+    var fecha=v.guardadoEn?.toDate ? v.guardadoEn.toDate().toLocaleString("es-AR") : "—";
+    html += '<div style="padding:10px 0;border-bottom:1px solid #F0F0F0">'+
+      '<div style="font-size:14px;font-weight:600">Versión '+(snap.docs.length-i)+'</div>'+
+      '<div style="font-size:12px;color:#777">'+fecha+'</div>'+
+      '<button class="btn-sec" style="margin-top:6px;min-height:36px" data-restaurar-ver="'+id+'" data-ver-id="'+d.id+'">Restaurar esta versión</button>'+
+    '</div>';
+  });
+  el.innerHTML = html+'</div>';
+}
+
+async function restaurarVersion(sesId, verId){
+  var verSnap = await getDoc(doc(db,"sesiones",sesId,"versiones",verId));
+  if(!verSnap.exists()) return;
+  var v = verSnap.data();
+  await updateDoc(doc(db,"sesiones",sesId),{
+    nombre:v.nombre||"", bloques:v.bloques||[], borrador:null,
+    publicado:false, actualizado:serverTimestamp(), actualizadoPor:st.usuario.uid
+  });
+  st.panel=null;
+  await cargarSesiones(); render();
+}
+
+// ── EDICIÓN INLINE ────────────────────────────────────────
+// Convierte un div de texto en input al tocarlo
+function activarEdicionInline(el){
+  var field = el.dataset.edit;
+  var sesId = el.dataset.ses;
+  var bi = +el.dataset.bi;
+  var ei = +el.dataset.ei;
+  var ses = st.sesiones.find(s=>s.id===sesId);
+  if(!ses) return;
+  var datos = datosPF(ses);
+  var val = "";
+  if(field==="ej-nombre") val = (datos.bloques[bi]?.ejercicios[ei]?.nombre)||"";
+  if(field==="ej-dosis")  val = (datos.bloques[bi]?.ejercicios[ei]?.dosis)||"";
+
+  var label = field==="ej-nombre" ? "Nombre del ejercicio" : "Dosis";
+  st.panel = {tipo:"editar-campo", sesId, field, bi, ei, valor:val, label};
+  render();
+}
+
+async function aplicarCampoInline(){
+  var inp = document.getElementById("campo-inline");
+  if(!inp) return;
+  var p = st.panel;
+  if(!p) return;
+  var val = inp.value.replace(/^\s+|\s+$/g,""); // solo trim de extremos
+  var ses = st.sesiones.find(s=>s.id===p.sesId);
+  if(!ses) return;
+  var datos = JSON.parse(JSON.stringify(datosPF(ses)));
+
+  if(p.field==="ses-nombre"){
+    datos.nombre = val;
+  } else if(p.field==="ej-nombre"){
+    if(datos.bloques[p.bi]&&datos.bloques[p.bi].ejercicios[p.ei]) datos.bloques[p.bi].ejercicios[p.ei].nombre=val;
+  } else if(p.field==="ej-dosis"){
+    if(datos.bloques[p.bi]&&datos.bloques[p.bi].ejercicios[p.ei]) datos.bloques[p.bi].ejercicios[p.ei].dosis=val;
+  } else if(p.field==="ej-nota"){
+    if(datos.bloques[p.bi]&&datos.bloques[p.bi].ejercicios[p.ei]) datos.bloques[p.bi].ejercicios[p.ei].nota=val;
+  } else if(p.field==="ej-video"){
+    if(datos.bloques[p.bi]&&datos.bloques[p.bi].ejercicios[p.ei]) datos.bloques[p.bi].ejercicios[p.ei].video=val;
+  } else if(p.field==="bloque-titulo"){
+    if(datos.bloques[p.bi]) datos.bloques[p.bi].titulo=val;
+  }
+
+  // Escribir de vuelta en la sesión en memoria
+  var idx2 = st.sesiones.findIndex(s=>s.id===p.sesId);
+  if(idx2>=0){
+    if(ses.publicado){
+      st.sesiones[idx2].borrador = { nombre:datos.nombre, bloques:datos.bloques, libre:datos.libre, motivo:datos.motivo };
+    } else {
+      st.sesiones[idx2].nombre = datos.nombre;
+      st.sesiones[idx2].bloques = datos.bloques;
+    }
+  }
+  st.panel = null;
+  render();
+  await guardarBorrador(p.sesId);
+}
+
+// Nombre de sesión: edición directa en el input inline (blur)
+async function guardarNombreSes(input){
+  var sesId = input.dataset.ses;
+  var val = input.value.replace(/^\s+|\s+$/g,"");
+  var ses = st.sesiones.find(s=>s.id===sesId);
+  if(!ses) return;
+  var datos = JSON.parse(JSON.stringify(datosPF(ses)));
+  datos.nombre = val;
+  var idx2 = st.sesiones.findIndex(s=>s.id===sesId);
+  if(idx2>=0){
+    if(ses.publicado){
+      st.sesiones[idx2].borrador = { nombre:val, bloques:datos.bloques, libre:datos.libre, motivo:datos.motivo };
+    } else {
+      st.sesiones[idx2].nombre = val;
+    }
+  }
+  await guardarBorrador(sesId);
+}
+
+// Título de bloque: edición directa (blur)
+async function guardarTituloBloque(sesId, bi, val){
+  val = val.replace(/^\s+|\s+$/g,"");
+  var ses = st.sesiones.find(s=>s.id===sesId);
+  if(!ses) return;
+  var datos = JSON.parse(JSON.stringify(datosPF(ses)));
+  if(datos.bloques[bi]) datos.bloques[bi].titulo = val;
+  var idx2 = st.sesiones.findIndex(s=>s.id===sesId);
+  if(idx2>=0){
+    if(ses.publicado) st.sesiones[idx2].borrador = { nombre:datos.nombre, bloques:datos.bloques, libre:datos.libre, motivo:datos.motivo };
+    else st.sesiones[idx2].bloques = datos.bloques;
+  }
+  await guardarBorrador(sesId);
+}
+
+// ── AGREGAR EJERCICIO / BLOQUE ────────────────────────────
+async function agregarEjercicio(sesId, bi){
+  var ses = st.sesiones.find(s=>s.id===sesId);
+  if(!ses) return;
+  var datos = JSON.parse(JSON.stringify(datosPF(ses)));
+  if(!datos.bloques[bi]) return;
+  datos.bloques[bi].ejercicios.push({nombre:"",dosis:"",nota:"",video:""});
+  var idx2 = st.sesiones.findIndex(s=>s.id===sesId);
+  if(idx2>=0){
+    if(ses.publicado) st.sesiones[idx2].borrador = {nombre:datos.nombre,bloques:datos.bloques,libre:datos.libre,motivo:datos.motivo};
+    else {st.sesiones[idx2].bloques=datos.bloques;}
+  }
+  render();
+  await guardarBorrador(sesId);
+}
+
+async function agregarBloque(sesId){
+  var ses = st.sesiones.find(s=>s.id===sesId);
+  if(!ses) return;
+  var datos = JSON.parse(JSON.stringify(datosPF(ses)));
+  var n = datos.bloques.length;
+  var sugs = st.tipo==="gym" ? SUGS_GYM : SUGS_CAMPO;
+  var propTit = st.tipo==="gym" ? "BLOQUE "+String.fromCharCode(65+n) : (n<sugs.length?sugs[n]:"");
+  datos.bloques.push({titulo:propTit,nota:"",ejercicios:[{nombre:"",dosis:"",nota:"",video:""}]});
+  var idx2 = st.sesiones.findIndex(s=>s.id===sesId);
+  if(idx2>=0){
+    if(ses.publicado) st.sesiones[idx2].borrador = {nombre:datos.nombre,bloques:datos.bloques,libre:datos.libre,motivo:datos.motivo};
+    else st.sesiones[idx2].bloques=datos.bloques;
+  }
+  render();
+  await guardarBorrador(sesId);
+}
+
+async function moverEjercicio(sesId, bi, ei, dir){
+  var ses = st.sesiones.find(s=>s.id===sesId);
+  if(!ses) return;
+  var datos = JSON.parse(JSON.stringify(datosPF(ses)));
+  var exs = datos.bloques[bi]?.ejercicios;
+  if(!exs) return;
+  var ei2 = ei+dir;
+  if(ei2<0||ei2>=exs.length) return;
+  [exs[ei],exs[ei2]]=[exs[ei2],exs[ei]];
+  var idx2 = st.sesiones.findIndex(s=>s.id===sesId);
+  if(idx2>=0){
+    if(ses.publicado) st.sesiones[idx2].borrador={nombre:datos.nombre,bloques:datos.bloques,libre:datos.libre,motivo:datos.motivo};
+    else st.sesiones[idx2].bloques=datos.bloques;
+  }
+  st.panel=null; render();
+  await guardarBorrador(sesId);
+}
+
+async function eliminarEjercicio(sesId, bi, ei){
+  var ses = st.sesiones.find(s=>s.id===sesId);
+  if(!ses) return;
+  var datos = JSON.parse(JSON.stringify(datosPF(ses)));
+  var exs = datos.bloques[bi]?.ejercicios;
+  if(!exs||exs.length<=1) return;
+  exs.splice(ei,1);
+  var idx2 = st.sesiones.findIndex(s=>s.id===sesId);
+  if(idx2>=0){
+    if(ses.publicado) st.sesiones[idx2].borrador={nombre:datos.nombre,bloques:datos.bloques,libre:datos.libre,motivo:datos.motivo};
+    else st.sesiones[idx2].bloques=datos.bloques;
+  }
+  st.panel=null; render();
+  await guardarBorrador(sesId);
+}
+
+async function pegarVarios(sesId, bi, texto){
+  var ses = st.sesiones.find(s=>s.id===sesId);
+  if(!ses) return;
+  var datos = JSON.parse(JSON.stringify(datosPF(ses)));
+  var lineas = texto.split("\n").filter(l=>l.trim());
+  lineas.forEach(l=>{
+    // Solo trim de extremos; no cambiar contenido
+    var partes = l.split("\t");
+    var ej;
+    if(partes.length>=2){
+      ej = {nombre:partes[0].replace(/^\s+|\s+$/g,""), dosis:partes.slice(1).join("\t").replace(/^\s+|\s+$/g,""), nota:"", video:""};
+    } else {
+      ej = {nombre:"", dosis:l.replace(/^\s+|\s+$/g,""), nota:"", video:""};
+    }
+    if(datos.bloques[bi]) datos.bloques[bi].ejercicios.push(ej);
+  });
+  var idx2 = st.sesiones.findIndex(s=>s.id===sesId);
+  if(idx2>=0){
+    if(ses.publicado) st.sesiones[idx2].borrador={nombre:datos.nombre,bloques:datos.bloques,libre:datos.libre,motivo:datos.motivo};
+    else st.sesiones[idx2].bloques=datos.bloques;
+  }
+  st.panel=null; render();
+  await guardarBorrador(sesId);
+}
+
+// ── VISTAS SECUNDARIAS ─────────────────────────────────────
 function vistaPapelera(){
-  var h = '<div class="contenido">'+tabBar()+'<div style="padding:12px 16px 4px"><button data-act="ir-rutinas">← Rutinas</button></div>';
+  var h = '<div class="contenido">'+
+    '<div style="padding:12px 16px 4px;display:flex;align-items:center;gap:8px">'+
+      '<button class="btn-sec" data-act="ir-rutinas">←</button>'+
+      '<span style="font-size:16px;font-weight:600">Papelera</span>'+
+    '</div>';
   if(st.papelera.length===0){
     h += '<div class="vacio">La papelera está vacía.</div>';
   } else {
@@ -439,16 +966,16 @@ function vistaPapelera(){
           '<div style="font-size:15px;font-weight:600">'+esc(ses.nombre||etq)+'</div>'+
           '<div style="font-size:12px;color:#555">'+esc(etq)+'</div>'+
         '</div>'+
-        '<button data-restaurar="'+ses.id+'" style="min-height:34px;padding:0 12px;border-radius:7px;border:1px solid #1A6B00;color:#1A6B00;background:#D4F0C8;font-size:13px">Restaurar</button>'+
+        '<button data-restaurar="'+ses.id+'" style="min-height:44px;padding:0 14px;border-radius:8px;border:1px solid #BDBDBD;font-size:14px;background:#FFF">Restaurar</button>'+
       '</div>';
     });
   }
-  return h+'</div>';
+  return h+'</div>'+tabBar();
 }
 
-// ── TABLAS DE REFERENCIA ──────────────────────────────────
-var stTablas = { tablas: [], cargando: false, err: "" };
+// Tablas y seguimiento: conservo la lógica existente
 
+var stTablas = { tablas: [], cargando: false, err: "" };
 async function cargarTablas(){
   if(!st.cat) return;
   stTablas.cargando = true; render();
@@ -458,19 +985,16 @@ async function cargarTablas(){
   }catch(e){ stTablas.err = "Error al cargar tablas."; }
   stTablas.cargando = false; render();
 }
-
 async function guardarTablas(){
   if(!st.cat) return;
   const tablas = leerTablasDom();
   try{
     await setDoc(doc(db,"tablas",st.cat), { tablas });
     stTablas.tablas = tablas;
-    // Disparar sync
     await updateDoc(doc(db,"config/estado"),{ ultimoCambio: serverTimestamp() });
-    alert("Tablas guardadas. Se actualizarán para los chicos en ~15 min.");
-  }catch(e){ alert("Error al guardar: "+e.message); }
+    alert("Tablas guardadas.");
+  }catch(e){ alert("Error: "+e.message); }
 }
-
 function leerTablasDom(){
   var rows = document.querySelectorAll(".tbl-editor-row");
   var tablas = [];
@@ -489,128 +1013,91 @@ function leerTablasDom(){
   });
   return tablas;
 }
-
 function vistaTablas(){
   if(stTablas.cargando) return '<div class="contenido">'+tabBar()+'<div class="vacio">Cargando tablas…</div></div>';
-  var cats = st.usuario.rol==="admin" ? ["M12","M13","M14","M15","M16","M17","M19"] : (st.usuario.categorias||[]);
+  var cats = st.usuario.rol==="admin" ? CATS_TODAS : (st.usuario.categorias||[]);
   var h = '<div class="contenido">'+tabBar();
   if(cats.length>1){
-    h += '<div class="tipo-bar">'+
-      cats.map(c=>'<button class="'+(st.cat===c?"on":"")+" cond"+'" data-cat="'+c+'">'+c+'</button>').join("")+
-    '</div>';
+    h += '<div class="tipo-bar">'+cats.map(c=>'<button class="'+(st.cat===c?"on cond":"cond")+'" data-cat="'+c+'">'+c+'</button>').join("")+'</div>';
   }
   h += '<div style="padding:12px 16px 0;display:flex;align-items:center;justify-content:space-between">'+
-    '<span style="font-size:13px;color:#555">Tablas de '+esc(st.cat||"")+'</span>'+
+    '<span style="font-size:14px;color:#555">Tablas de '+esc(st.cat||"")+'</span>'+
     '<div style="display:flex;gap:8px">'+
       '<button class="btn-prim" data-act="tbl-guardar">Guardar</button>'+
       '<button data-act="tbl-nueva">+ Tabla</button>'+
-    '</div>'+
-  '</div>';
+    '</div></div>';
   if(stTablas.err) h += '<div class="er-login">'+esc(stTablas.err)+'</div>';
   h += '<div id="tbl-lista" style="padding:0 16px 80px">';
-  stTablas.tablas.forEach(function(t,ti){
-    h += tablasEditorRow(t, ti);
-  });
+  stTablas.tablas.forEach(function(t,ti){ h += tablasEditorRow(t, ti); });
   h += '</div></div>';
   return h;
 }
-
 function tablasEditorRow(t, ti){
-  var ncols = t.columnas ? t.columnas.length : 2;
-  var h = '<div class="tbl-editor-row" style="border:1px solid #E6E6E6;border-radius:12px;margin-bottom:12px;overflow:hidden">'+
+  var h = '<div class="tbl-editor-row">'+
     '<div style="display:flex;align-items:center;gap:8px;padding:10px 12px;background:#F7F7F7;border-bottom:1px solid #E6E6E6">'+
       '<select class="tbl-tipo" style="min-height:34px;border-radius:6px;border:1px solid #DDD;padding:0 8px;font-size:13px">'+
         '<option value="campo"'+(t.tipo==="campo"?" selected":"")+'>Campo</option>'+
         '<option value="gym"'+(t.tipo==="gym"?" selected":"")+'>Gimnasio</option>'+
       '</select>'+
-      '<input class="tbl-titulo" placeholder="Título de la tabla" value="'+esc(t.titulo||"")+'" style="flex:1;min-height:34px;border-radius:6px;border:1px solid #DDD;padding:0 8px;font:14px Barlow,sans-serif">'+
+      '<input class="tbl-titulo" placeholder="Título" value="'+esc(t.titulo||"")+'" style="flex:1;min-height:34px;border-radius:6px;border:1px solid #DDD;padding:0 8px;font:14px Barlow,sans-serif">'+
       '<button data-tbl-del="'+ti+'" style="color:#A32D2D;min-height:30px;padding:0 10px;border-radius:6px;border:1px solid #DDD;background:#FFF;font-size:13px">✕</button>'+
     '</div>'+
     '<div style="padding:10px 12px">'+
-    // Encabezados de columnas
-    '<div style="display:flex;gap:6px;margin-bottom:6px;align-items:center">'+
-      '<span style="font-size:12px;color:#777;min-width:60px">Columnas:</span>'+
-      (t.columnas||["",""]).map(function(c,ci){
-        return '<input class="tbl-col" placeholder="Col '+(ci+1)+'" value="'+esc(c)+'" style="flex:1;min-height:30px;border-radius:6px;border:1px solid #DDD;padding:0 6px;font:13px Barlow,sans-serif">';
+      '<div style="display:flex;gap:6px;margin-bottom:6px;align-items:center">'+
+        '<span style="font-size:12px;color:#777;min-width:60px">Columnas:</span>'+
+        (t.columnas||["",""]).map(function(c,ci){ return '<input class="tbl-col" value="'+esc(c)+'" style="flex:1;min-height:30px;border-radius:6px;border:1px solid #DDD;padding:0 6px;font:13px Barlow,sans-serif">'; }).join("")+
+        '<button data-tbl-addcol="'+ti+'" style="min-height:30px;padding:0 8px;border-radius:6px;border:1px solid #DDD;background:#FFF;font-size:12px">+ Col</button>'+
+      '</div>'+
+      '<div class="tbl-filas">'+
+      (t.filas||[]).map(function(f,fi){
+        return '<div class="tbl-fila" style="display:flex;gap:4px;margin-bottom:4px">'+
+          f.map(function(c){ return '<input class="tbl-celda" value="'+esc(c)+'" style="flex:1;min-height:30px;border-radius:6px;border:1px solid #DDD;padding:0 6px;font:13px Barlow,sans-serif">'; }).join("")+
+          '<button data-tbl-delfila="'+fi+'" style="min-height:30px;padding:0 8px;border-radius:6px;border:1px solid #DDD;background:#FFF;font-size:12px;color:#A32D2D">✕</button>'+
+        '</div>';
       }).join("")+
-      '<button data-tbl-addcol="'+ti+'" style="min-height:30px;padding:0 8px;border-radius:6px;border:1px solid #DDD;background:#FFF;font-size:12px;white-space:nowrap">+ Col</button>'+
-    '</div>'+
-    // Filas
-    '<div class="tbl-filas">'+
-    (t.filas||[]).map(function(f,fi){
-      return '<div class="tbl-fila" style="display:flex;gap:4px;margin-bottom:4px">'+
-        f.map(function(c,ci){
-          return '<input class="tbl-celda" value="'+esc(c)+'" style="flex:1;min-height:30px;border-radius:6px;border:1px solid #DDD;padding:0 6px;font:13px Barlow,sans-serif">';
-        }).join("")+
-        '<button data-tbl-delfila="'+fi+'" style="min-height:30px;padding:0 8px;border-radius:6px;border:1px solid #DDD;background:#FFF;font-size:12px;color:#A32D2D">✕</button>'+
-      '</div>';
-    }).join("")+
-    '</div>'+
-    '<button data-tbl-addfila="'+ti+'" style="margin-top:4px;min-height:30px;padding:0 10px;border-radius:6px;border:1px solid #DDD;background:#FFF;font-size:12px">+ Fila</button>'+
-    '<div style="margin-top:8px">'+
-      '<input class="tbl-nota" placeholder="Nota de la tabla (opcional)" value="'+esc(t.nota||"")+'" style="width:100%;min-height:30px;border-radius:6px;border:1px solid #DDD;padding:0 8px;font:13px Barlow,sans-serif;box-sizing:border-box">'+
-    '</div>'+
-    '</div>'+
-  '</div>';
+      '</div>'+
+      '<button data-tbl-addfila="'+ti+'" style="margin-top:4px;min-height:30px;padding:0 10px;border-radius:6px;border:1px solid #DDD;background:#FFF;font-size:12px">+ Fila</button>'+
+      '<input class="tbl-nota" placeholder="Nota de la tabla (opcional)" value="'+esc(t.nota||"")+'" style="margin-top:8px;width:100%;min-height:30px;border-radius:6px;border:1px solid #DDD;padding:0 8px;font:13px Barlow,sans-serif;box-sizing:border-box">'+
+    '</div></div>';
   return h;
 }
 
-// ── SEGUIMIENTO ───────────────────────────────────────────
-var stSeg = { registros: [], cargando: false, filtCat: "", filtSem: "" };
-
+var stSeg = { registros:[], cargando:false, filtCat:"", filtSem:"" };
 async function cargarRegistros(){
   if(!st.usuario) return;
-  stSeg.cargando = true; render();
+  stSeg.cargando=true; render();
   try{
-    var cats = st.usuario.rol==="admin" ? ["M12","M13","M14","M15","M16","M17","M19"] : (st.usuario.categorias||[]);
-    var filtCat = stSeg.filtCat || cats[0] || "";
-    var q;
-    if(filtCat){
-      q = query(collection(db,"registros"), where("categoria","==",filtCat), orderBy("ts","desc"), limit(500));
-    } else {
-      q = query(collection(db,"registros"), orderBy("ts","desc"), limit(500));
-    }
-    var snap = await getDocs(q);
-    stSeg.registros = snap.docs.map(d=>({id:d.id,...d.data()}));
-    if(!stSeg.filtCat && cats.length) stSeg.filtCat = cats[0];
+    var cats=st.usuario.rol==="admin"?CATS_TODAS:(st.usuario.categorias||[]);
+    var filtCat=stSeg.filtCat||cats[0]||"";
+    var q=filtCat
+      ? query(collection(db,"registros"),where("categoria","==",filtCat),orderBy("ts","desc"),limit(500))
+      : query(collection(db,"registros"),orderBy("ts","desc"),limit(500));
+    var snap=await getDocs(q);
+    stSeg.registros=snap.docs.map(d=>({id:d.id,...d.data()}));
+    if(!stSeg.filtCat&&cats.length) stSeg.filtCat=cats[0];
   }catch(e){ console.error(e); }
-  stSeg.cargando = false; render();
+  stSeg.cargando=false; render();
 }
-
 function exportarCSV(){
-  var rows = filtrarRegistros();
-  var header = ["Nombre","Email","Categoría","Semana","Tipo","Sesión","Fecha"];
-  var lines = [header.join(",")];
+  var rows=filtrarRegistros();
+  var header=["Nombre","Email","Categoría","Semana","Tipo","Sesión","Fecha"];
+  var lines=[header.join(",")];
   rows.forEach(function(r){
-    var fecha = r.ts && r.ts.toDate ? r.ts.toDate().toLocaleDateString("es-AR") : "";
-    lines.push([
-      csvEsc(r.nombre||""), csvEsc(r.email||""), csvEsc(r.categoria||""),
-      r.semana||"", csvEsc(r.tipo||""), csvEsc(r.sesionNombre||""), fecha
-    ].join(","));
+    var fecha=r.ts&&r.ts.toDate?r.ts.toDate().toLocaleDateString("es-AR"):"";
+    lines.push([csvEsc(r.nombre||""),csvEsc(r.email||""),csvEsc(r.categoria||""),r.semana||"",csvEsc(r.tipo||""),csvEsc(r.sesionNombre||""),fecha].join(","));
   });
-  var blob = new Blob(["﻿"+lines.join("\n")], {type:"text/csv;charset=utf-8"});
-  var a = document.createElement("a");
-  a.href = URL.createObjectURL(blob);
-  a.download = "seguimiento-"+(stSeg.filtCat||"todos")+".csv";
-  a.click();
+  var blob=new Blob(["﻿"+lines.join("\n")],{type:"text/csv;charset=utf-8"});
+  var a=document.createElement("a"); a.href=URL.createObjectURL(blob);
+  a.download="seguimiento-"+(stSeg.filtCat||"todos")+".csv"; a.click();
 }
 function csvEsc(s){ s=String(s||""); if(s.includes(",")||s.includes('"')||s.includes("\n")) s='"'+s.replace(/"/g,'""')+'"'; return s; }
-
-function filtrarRegistros(){
-  var rs = stSeg.registros;
-  if(stSeg.filtSem) rs = rs.filter(r=>String(r.semana)===stSeg.filtSem);
-  return rs;
-}
-
+function filtrarRegistros(){ var rs=stSeg.registros; if(stSeg.filtSem) rs=rs.filter(r=>String(r.semana)===stSeg.filtSem); return rs; }
 function vistaSeguimiento(){
-  var cats = st.usuario.rol==="admin" ? ["M12","M13","M14","M15","M16","M17","M19"] : (st.usuario.categorias||[]);
-  var rows = filtrarRegistros();
-  // Semanas únicas en los registros
-  var semsDisp = [...new Set(stSeg.registros.map(r=>r.semana))].filter(Boolean).sort((a,b)=>a-b);
-
-  var h = '<div class="contenido">'+tabBar();
-  // Filtros
-  h += '<div style="display:flex;gap:8px;padding:12px 16px;align-items:center;flex-wrap:wrap">'+
+  var cats=st.usuario.rol==="admin"?CATS_TODAS:(st.usuario.categorias||[]);
+  var rows=filtrarRegistros();
+  var semsDisp=[...new Set(stSeg.registros.map(r=>r.semana))].filter(Boolean).sort((a,b)=>a-b);
+  var h='<div class="contenido">'+tabBar();
+  h+='<div style="display:flex;gap:8px;padding:12px 16px;align-items:center;flex-wrap:wrap">'+
     '<div style="display:flex;gap:6px;flex:1;flex-wrap:wrap">'+
     cats.map(c=>'<button class="chip-seg'+(stSeg.filtCat===c?" on":"")+'" data-seg-cat="'+c+'">'+c+'</button>').join("")+
     '</div>'+
@@ -618,37 +1105,23 @@ function vistaSeguimiento(){
       '<option value="">Todas las semanas</option>'+
       semsDisp.map(n=>'<option value="'+n+'"'+(stSeg.filtSem===String(n)?" selected":"")+'>Sem. '+n+'</option>').join("")+
     '</select>'+
-    '<button class="btn-prim" data-act="seg-exportar">↓ CSV</button>'+
+    '<button class="btn-prim" data-act="seg-exportar">CSV</button>'+
   '</div>';
-
-  if(stSeg.cargando){
-    h += '<div class="vacio">Cargando…</div>';
-  } else if(!stSeg.registros.length){
-    h += '<div class="vacio">Sin registros aún para '+esc(stSeg.filtCat||"esta categoría")+'.</div>';
-  } else {
-    // Resumen
-    var total = rows.length;
-    var unicos = new Set(rows.map(r=>r.email||r.nombre)).size;
-    h += '<div style="display:flex;gap:10px;padding:0 16px 10px;flex-wrap:wrap">'+
+  if(stSeg.cargando){ h+='<div class="vacio">Cargando…</div>'; }
+  else if(!stSeg.registros.length){ h+='<div class="vacio">Sin registros aún.</div>'; }
+  else {
+    var total=rows.length, unicos=new Set(rows.map(r=>r.email||r.nombre)).size;
+    h+='<div style="display:flex;gap:10px;padding:0 16px 10px;flex-wrap:wrap">'+
       '<div class="stat-box"><div class="stat-n">'+total+'</div><div class="stat-l">registros</div></div>'+
       '<div class="stat-box"><div class="stat-n">'+unicos+'</div><div class="stat-l">jugadores únicos</div></div>'+
     '</div>';
-    // Tabla
-    h += '<div style="overflow-x:auto;padding:0 16px 80px">'+
-      '<table style="width:100%;border-collapse:collapse;font-size:13px">'+
-      '<thead><tr style="border-bottom:2px solid #E6E6E6">'+
-        '<th style="text-align:left;padding:6px 8px">Jugador</th>'+
-        '<th style="text-align:left;padding:6px 8px">Semana</th>'+
-        '<th style="text-align:left;padding:6px 8px">Tipo</th>'+
-        '<th style="text-align:left;padding:6px 8px">Sesión</th>'+
-        '<th style="text-align:left;padding:6px 8px">Fecha</th>'+
-      '</tr></thead><tbody>'+
+    h+='<div style="overflow-x:auto;padding:0 16px 80px"><table style="width:100%;border-collapse:collapse;font-size:13px">'+
+      '<thead><tr style="border-bottom:2px solid #E6E6E6"><th style="text-align:left;padding:6px 8px">Jugador</th><th style="text-align:left;padding:6px 8px">Sem.</th><th style="text-align:left;padding:6px 8px">Sesión</th><th style="text-align:left;padding:6px 8px">Fecha</th></tr></thead><tbody>'+
       rows.map(function(r){
-        var fecha = r.ts && r.ts.toDate ? r.ts.toDate().toLocaleDateString("es-AR") : "—";
+        var fecha=r.ts&&r.ts.toDate?r.ts.toDate().toLocaleDateString("es-AR"):"—";
         return '<tr style="border-bottom:1px solid #F0F0F0">'+
           '<td style="padding:6px 8px"><div style="font-weight:600">'+esc(r.nombre||"—")+'</div><div style="font-size:11px;color:#777">'+esc(r.email||"")+'</div></td>'+
-          '<td style="padding:6px 8px">Sem. '+esc(String(r.semana||""))+'</td>'+
-          '<td style="padding:6px 8px">'+esc(r.tipo==="gym"?"Gimnasio":"Campo")+'</td>'+
+          '<td style="padding:6px 8px">'+esc(String(r.semana||""))+'</td>'+
           '<td style="padding:6px 8px">'+esc(r.sesionNombre||"—")+'</td>'+
           '<td style="padding:6px 8px">'+fecha+'</td>'+
         '</tr>';
@@ -658,411 +1131,264 @@ function vistaSeguimiento(){
   return h+'</div>';
 }
 
-// ── Alta de PF (admin) ────────────────────────────────────
 function vistaAltaPF(){
   return '<div class="contenido">'+
     '<div style="padding:14px 16px 0;display:flex;align-items:center;gap:8px">'+
-      '<button data-act="ir-rutinas">←</button><h2 style="margin:0;font-size:20px">Alta de PF</h2>'+
+      '<button class="btn-sec" data-act="ir-rutinas">←</button>'+
+      '<span style="font-size:18px;font-weight:600;font-family:\'Barlow Condensed\',sans-serif">Alta de PF</span>'+
     '</div>'+
     '<div style="padding:12px 16px">'+
       '<div class="form-row"><label>Nombre</label><input id="pf-nombre" autocomplete="off"></div>'+
       '<div class="form-row"><label>Mail</label><input id="pf-mail" type="email" autocomplete="off"></div>'+
       '<div class="form-row"><label>Categorías</label>'+
         '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:4px">'+
-          CATS_TODAS.map(c=>'<label style="display:flex;align-items:center;gap:5px;font-size:15px;cursor:pointer">'+
+          CATS_TODAS.map(c=>'<label style="display:flex;align-items:center;gap:5px;font-size:15px;cursor:pointer;min-height:44px">'+
             '<input type="checkbox" class="pf-cat" value="'+c+'" style="width:18px;height:18px">'+c+'</label>').join("")+
         '</div>'+
       '</div>'+
       '<div class="er" id="alta-err"></div>'+
-      '<div style="font-size:12px;color:#555;margin-bottom:10px">El PF va a recibir un mail para elegir su contraseña. Avisale que revise la carpeta spam.</div>'+
-      '<button class="btn-prim" id="btn-alta-pf">Dar de alta</button>'+
+      '<div style="font-size:12px;color:#555;margin-bottom:12px">El PF va a recibir un mail para elegir su contraseña.</div>'+
+      '<button class="btn-prim" id="btn-alta-pf" style="min-height:48px;width:100%;font-size:16px">Dar de alta</button>'+
       '<div id="alta-ok" style="color:#1A6B00;font-size:14px;margin-top:8px"></div>'+
     '</div>'+
-  '</div>';
+  '</div>'+tabBar();
 }
 
-// ── Config de temporada (admin) ───────────────────────────
 function vistaConfig(){
   var cfg = st.tempConfig||{nombre:"Postemporada 2027",inicio:"2026-12-14",fin:"2027-02-14"};
   return '<div class="contenido">'+
     '<div style="padding:14px 16px 0;display:flex;align-items:center;gap:8px">'+
-      '<button data-act="ir-rutinas">←</button><h2 style="margin:0;font-size:20px">Temporada</h2>'+
+      '<button class="btn-sec" data-act="ir-rutinas">←</button>'+
+      '<span style="font-size:18px;font-weight:600;font-family:\'Barlow Condensed\',sans-serif">Temporada</span>'+
     '</div>'+
     '<div style="padding:12px 16px">'+
       '<div class="form-row"><label>Nombre</label><input id="cfg-nombre" value="'+esc(cfg.nombre||"")+'"></div>'+
       '<div class="form-row"><label>Inicio (lunes)</label><input id="cfg-inicio" type="date" value="'+esc(cfg.inicio||"")+'"></div>'+
       '<div class="form-row"><label>Fin</label><input id="cfg-fin" type="date" value="'+esc(cfg.fin||"")+'"></div>'+
-      '<a href="https://github.com/pf-casi/juveniles/actions/workflows/sync.yml" target="_blank" rel="noopener" class="btn-prim" style="display:block;text-align:center;text-decoration:none;padding:12px;border-radius:10px;margin:12px 0">⚡ Publicar ya (abre GitHub Actions)</a>'+
       '<div class="er" id="cfg-err"></div>'+
-      '<button class="btn-prim" id="btn-guardar-cfg">Guardar</button>'+
+      '<button class="btn-prim" id="btn-guardar-cfg" style="min-height:48px;width:100%;font-size:16px;margin-bottom:12px">Guardar</button>'+
+      '<a href="https://github.com/pf-casi/juveniles/actions/workflows/sync.yml" target="_blank" rel="noopener" class="btn-prim" style="display:block;text-align:center;text-decoration:none;padding:14px;border-radius:10px">Publicar ya (abre GitHub Actions)</a>'+
     '</div>'+
-  '</div>';
+  '</div>'+tabBar();
 }
 
-// ── Bind de eventos ───────────────────────────────────────
+// ── BIND DE EVENTOS ────────────────────────────────────────
 function bindEvents(){
   var ap = document.getElementById("app");
 
   // Login
   var lBtn = document.getElementById("l-btn");
   if(lBtn) lBtn.addEventListener("click", async ()=>{
-    var mail = document.getElementById("l-mail").value.trim();
-    var pass = document.getElementById("l-pass").value;
+    var mail=document.getElementById("l-mail").value.trim();
+    var pass=document.getElementById("l-pass").value;
     document.getElementById("l-err").textContent="";
-    try{ await signInWithEmailAndPassword(auth, mail, pass); }
+    try{ await signInWithEmailAndPassword(auth,mail,pass); }
     catch(e){ document.getElementById("l-err").textContent=tradErr(e.code); }
   });
   var lReset = document.getElementById("l-reset");
   if(lReset) lReset.addEventListener("click", async ()=>{
-    var mail = document.getElementById("l-mail").value.trim();
+    var mail=document.getElementById("l-mail").value.trim();
     if(!mail){document.getElementById("l-err").textContent="Ingresá tu mail primero."; return;}
-    try{ await sendPasswordResetEmail(auth,mail); document.getElementById("l-err").textContent=""; alert("Mail de recuperación enviado. Revisá tu carpeta spam."); }
+    try{ await sendPasswordResetEmail(auth,mail); document.getElementById("l-err").textContent=""; alert("Mail de recuperación enviado. Revisá spam."); }
     catch(e){ document.getElementById("l-err").textContent=tradErr(e.code); }
   });
 
-  // Seguimiento: filtro de semana
-  var selSem = document.getElementById("sel-sem-seg");
-  if(selSem) selSem.addEventListener("change", function(){ stSeg.filtSem=this.value; render(); });
+  // Selector de cat (admin)
+  var selCat = document.getElementById("sel-cat");
+  if(selCat) selCat.addEventListener("change",function(){ st.cat=this.value; st.w=1; cargarSesiones().then(render); });
 
-  // Guardar semana (libre + nota)
+  // Seguimiento semana
+  var selSem = document.getElementById("sel-sem-seg");
+  if(selSem) selSem.addEventListener("change",function(){ stSeg.filtSem=this.value; render(); });
+
+  // Guardar semana (desde panel)
   var btnGSem = document.getElementById("btn-guardar-sem");
   if(btnGSem) btnGSem.addEventListener("click", async ()=>{
-    var libre = document.getElementById("chk-libre").checked;
-    var nota  = document.getElementById("nota-sem").value.trim();
-    var semId = st.cat+"_"+st.w;
-    var datos = { categoria:st.cat, n:st.w };
-    if(st.tipo==="campo"){ datos.libreCampo=libre; datos.notaCampo=nota; }
-    else                  { datos.libreGym=libre;  datos.notaGym=nota; }
+    var libreC=document.getElementById("chk-libre-c")?.checked||false;
+    var libreG=document.getElementById("chk-libre-g")?.checked||false;
+    var notaC=(document.getElementById("nota-c")?.value||"").trim();
+    var notaG=(document.getElementById("nota-g")?.value||"").trim();
+    var semId=st.cat+"_"+st.w;
     try{
-      await setDoc(doc(db,"semanas",semId), datos, {merge:true});
+      await setDoc(doc(db,"semanas",semId),{categoria:st.cat,n:st.w,libreCampo:libreC,libreGym:libreG,notaCampo:notaC,notaGym:notaG},{merge:true});
       await marcarCambio();
-      alert("Guardado.");
+      st.panel=null;
+      await cargarSesiones(); render();
     }catch(e){ alert("Error: "+e.message); }
   });
 
-  // Formulario de sesión – cambios en inputs para actualizar vista previa
-  if(st.modalSes!==null){
-    ap.addEventListener("input", onInputModal);
-    bindModalBtns();
-  }
+  // Pegar varios
+  var btnPegar = document.getElementById("btn-pegar");
+  if(btnPegar) btnPegar.addEventListener("click",()=>{
+    var txt=document.getElementById("txt-pegar")?.value||"";
+    if(txt.trim()) pegarVarios(st.panel.sesId, +st.panel.bi, txt);
+  });
 
-  // Guardar sesión (borrador)
-  var btnGSes = document.getElementById("btn-guardar-ses");
-  if(btnGSes) btnGSes.addEventListener("click", ()=> guardarSesion(false));
-  var btnPSes = document.getElementById("btn-publicar-ses");
-  if(btnPSes) btnPSes.addEventListener("click", ()=> guardarSesion(true));
+  // Campo inline OK
+  var btnCampoOK = document.getElementById("btn-campo-ok");
+  if(btnCampoOK) btnCampoOK.addEventListener("click", aplicarCampoInline);
+  var campInline = document.getElementById("campo-inline");
+  if(campInline) campInline.addEventListener("keydown",e=>{ if(e.key==="Enter"){e.preventDefault();aplicarCampoInline();} });
+
+  // Nombre de sesión (input inline blur)
+  document.querySelectorAll('[data-field="ses-nombre"]').forEach(inp=>{
+    inp.addEventListener("blur",()=>guardarNombreSes(inp));
+    inp.addEventListener("keydown",e=>{ if(e.key==="Enter"){e.preventDefault();inp.blur();} });
+  });
+
+  // Título de bloque (en detalle editable) → blur abre panel editar-campo
+  document.querySelectorAll('[data-field="bloque-titulo"]').forEach(btn=>{
+    btn.addEventListener("click",()=>{
+      var sesId=btn.dataset.ses, bi=+btn.dataset.bi;
+      var ses=st.sesiones.find(s=>s.id===sesId);
+      if(!ses) return;
+      var val=datosPF(ses).bloques[bi]?.titulo||"";
+      st.panel={tipo:"editar-campo",sesId,field:"bloque-titulo",bi,ei:0,valor:val,label:"Título del bloque"};
+      render();
+    });
+  });
+
+  // Tocar nombre/dosis de ejercicio
+  document.querySelectorAll('[data-edit]').forEach(el=>{
+    el.addEventListener("click",()=>activarEdicionInline(el));
+  });
 
   // Alta PF
   var btnAlta = document.getElementById("btn-alta-pf");
   if(btnAlta) btnAlta.addEventListener("click", altaPF);
 
-  // Config temporada
+  // Config
   var btnCfg = document.getElementById("btn-guardar-cfg");
   if(btnCfg) btnCfg.addEventListener("click", guardarConfig);
+
+  // Historial: cargar al abrir panel
+  if(st.panel?.tipo==="historial"){
+    mostrarHistorial(st.panel.sesId);
+  }
 
   // Clicks delegados
   ap.addEventListener("click", onClickApp);
 }
 
 function onClickApp(ev){
-  var t = ev.target.closest("[data-act],[data-cat],[data-tipo],[data-w],[data-vista],[data-ses-edit],[data-ses-dup],[data-ses-pub],[data-ses-desp],[data-ses-del],[data-restaurar],[data-add-ej],[data-del-ej],[data-add-bloque],[data-del-bloque],[data-sug-bloque],[data-ord-up],[data-ord-dn],[data-seg-cat],[data-tbl-del],[data-tbl-addfila],[data-tbl-delfila],[data-tbl-addcol]");
+  var t = ev.target.closest("[data-act],[data-tab],[data-w],[data-cat],[data-alt-cat],[data-abrir],[data-cerrar],[data-panel-ses],[data-panel-ej],[data-panel-pegar],[data-add-ej],[data-add-bloque],[data-ej-nota],[data-ej-video],[data-ej-subir],[data-ej-bajar],[data-ej-del],[data-act-ses-dup],[data-act-ses-historial],[data-act-ord],[data-act-ses-otra-cat],[data-act-ses-desp],[data-act-ses-del],[data-restaurar],[data-restaurar-ver],[data-seg-cat],[data-tbl-del],[data-tbl-addfila],[data-tbl-delfila],[data-tbl-addcol]");
   if(!t||t.disabled) return;
   var d = t.dataset;
 
+  // Auth
   if(d.act==="logout"){ signOut(auth); return; }
   if(d.act==="ver-chico"){ window.location.href="index.html"; return; }
-  if(d.act==="ir-rutinas"){ st.vista="rutinas"; st.modalSes=null; render(); return; }
-  if(d.act==="ir-papelera"){ st.vista="papelera"; cargarPapelera().then(render); return; }
-  if(d.act==="ir-alta"){ st.vista="alta-pf"; render(); return; }
-  if(d.act==="ir-config"){ st.vista="config"; render(); return; }
-  if(d.vista){
-    st.vista=d.vista;
-    if(d.vista==="papelera") cargarPapelera().then(render);
-    else if(d.vista==="seguimiento"){ stSeg.registros=[]; cargarRegistros(); }
-    else if(d.vista==="tablas"){ stTablas.tablas=[]; stTablas.err=""; cargarTablas(); }
-    else render();
-    return;
+
+  // Paneles
+  if(d.act==="abrir-menu"){ st.panel={tipo:"menu"}; render(); return; }
+  if(d.act==="abrir-sem-panel"){ st.panel={tipo:"sem"}; render(); return; }
+  if(d.act==="cerrar-panel"||d.act==="cerrar-aviso"){ st.panel=null; st.avisoPublicado=false; render(); return; }
+  if(d.act==="cerrar-aviso"){ st.avisoPublicado=false; render(); return; }
+
+  // Clic en overlay del panel
+  if(t.id==="panel-bg"){ st.panel=null; render(); return; }
+
+  // Navegación
+  if(d.act==="ir-rutinas"){ st.vista="rutinas"; st.panel=null; render(); return; }
+  if(d.act==="ir-papelera"){ st.vista="papelera"; st.panel=null; cargarPapelera().then(render); return; }
+  if(d.act==="ir-alta"){ st.vista="alta-pf"; st.panel=null; render(); return; }
+  if(d.act==="ir-config"){ st.vista="config"; st.panel=null; render(); return; }
+  if(d.act==="ir-tablas"){ st.vista="tablas"; st.panel=null; stTablas.tablas=[]; cargarTablas(); return; }
+
+  // Tab bar
+  if(d.tab){
+    if(d.tab==="seguimiento"){ st.vista="seguimiento"; stSeg.registros=[]; cargarRegistros(); return; }
+    st.vista="rutinas"; st.tipo=d.tab; st.panel=null; cargarSesiones().then(render); return;
   }
+
+  // Semana
+  if(d.w){ st.w=+d.w; st.sesAbierta=null; cargarSesiones().then(render); return; }
+
+  // Categoría
+  if(d.cat){ st.cat=d.cat; st.w=1; st.sesAbierta=null;
+    if(st.vista==="tablas"){ stTablas.tablas=[]; cargarTablas(); }
+    else cargarSesiones().then(render); return; }
+  if(d.altCat){ st.cat=d.altCat; st.w=1; st.sesAbierta=null; cargarSesiones().then(render); return; }
+
+  // Sesiones
+  if(d.act==="nueva-ses"){ nuevaSesion(false); return; }
+  if(d.act==="dia-libre"){ nuevaSesion(true,"Libre"); return; }
+  if(d.abrir){ st.sesAbierta=d.abrir; render(); return; }
+  if(d.cerrar){ st.sesAbierta=null; render(); return; }
+
+  if(d.panelSes){ st.panel={tipo:"ses-opts",sesId:d.panelSes}; render(); return; }
+  if(d.panelEj){ st.panel={tipo:"ej-opts",sesId:d.panelEj,bi:+d.bi,ei:+d.ei}; render(); return; }
+  if(d.panelPegar){ st.panel={tipo:"pegar",sesId:d.panelPegar,bi:+d.bi}; render(); return; }
+
+  if(d.addEj){ agregarEjercicio(d.addEj,+d.bi); return; }
+  if(d.addBloque){ agregarBloque(d.addBloque); return; }
+
+  // Opciones de ejercicio
+  if(d.ejNota){ st.panel={tipo:"editar-campo",sesId:d.ejNota,field:"ej-nota",bi:+d.bi,ei:+d.ei,valor:(datosPF(st.sesiones.find(s=>s.id===d.ejNota)||{}).bloques?.[+d.bi]?.ejercicios?.[+d.ei]?.nota||""),label:"Nota del ejercicio"}; render(); return; }
+  if(d.ejVideo){ st.panel={tipo:"editar-campo",sesId:d.ejVideo,field:"ej-video",bi:+d.bi,ei:+d.ei,valor:(datosPF(st.sesiones.find(s=>s.id===d.ejVideo)||{}).bloques?.[+d.bi]?.ejercicios?.[+d.ei]?.video||""),label:"URL de video"}; render(); return; }
+  if(d.ejSubir){ moverEjercicio(d.ejSubir,+d.bi,+d.ei,-1); return; }
+  if(d.ejBajar){ moverEjercicio(d.ejBajar,+d.bi,+d.ei,+1); return; }
+  if(d.ejDel){ eliminarEjercicio(d.ejDel,+d.bi,+d.ei); return; }
+
+  // Opciones de sesión (desde panel)
+  if(d.actSesDup){ duplicarSesion(d.actSesDup); return; }
+  if(d.actSesHistorial){ st.panel={tipo:"historial",sesId:d.actSesHistorial}; render(); mostrarHistorial(d.actSesHistorial); return; }
+  if(d.actOrd){ reordenarSesion(d.actOrd, +d.dir); return; }
+  if(d.actSesOtraCat){ copiarOtraCat(d.actSesOtraCat); return; }
+  if(d.actSesDesp){ despublicarSesion(d.actSesDesp); return; }
+  if(d.actSesDel){ eliminarSesion(d.actSesDel); return; }
+
+  if(d.restaurar){ restaurarSesion(d.restaurar); return; }
+  if(d.restaurarVer){ restaurarVersion(d.restaurarVer, d.verId); return; }
+
+  if(d.act==="publicar-pendientes"){ publicarPendientes(); return; }
+  if(d.act==="copiar-anterior"){ copiarSemAnterior(); return; }
+
+  // Seguimiento
   if(d.segCat){ stSeg.filtCat=d.segCat; stSeg.registros=[]; cargarRegistros(); return; }
   if(d.act==="seg-exportar"){ exportarCSV(); return; }
+
+  // Tablas
   if(d.act==="tbl-guardar"){ guardarTablas(); return; }
-  if(d.act==="tbl-nueva"){
-    stTablas.tablas.push({tipo:"campo",titulo:"",columnas:["",""],filas:[["",""]],nota:""});
-    render(); return;
-  }
-  if(d.tblDel!==undefined){
-    stTablas.tablas = leerTablasDom();
-    stTablas.tablas.splice(+d.tblDel,1);
-    render(); return;
-  }
-  if(d.tblAddfila!==undefined){
-    stTablas.tablas = leerTablasDom();
-    var ti=+d.tblAddfila;
-    var ncols = stTablas.tablas[ti].columnas.length;
-    stTablas.tablas[ti].filas.push(Array(ncols).fill(""));
-    render(); return;
-  }
-  if(d.tblDelfila!==undefined){
-    // Elimina fila del DOM dinámicamente sin re-render
-    var filaEl = ev.target.closest(".tbl-fila");
-    if(filaEl) filaEl.remove();
-    return;
-  }
-  if(d.tblAddcol!==undefined){
-    stTablas.tablas = leerTablasDom();
-    var ti=+d.tblAddcol;
-    stTablas.tablas[ti].columnas.push("");
-    stTablas.tablas[ti].filas = stTablas.tablas[ti].filas.map(f=>[...f,""]);
-    render(); return;
-  }
-  if(d.cat){
-    st.cat=d.cat; st.w=1;
-    if(st.vista==="tablas"){ stTablas.tablas=[]; stTablas.err=""; cargarTablas(); }
-    else cargarSesiones().then(render);
-    return;
-  }
-  if(d.tipo){ st.tipo=d.tipo; cargarSesiones().then(render); return; }
-  if(d.w){ st.w=+d.w; cargarSesiones().then(render); return; }
-
-  if(d.act==="nueva-ses"){
-    var ord = (st.sesiones.length ? Math.max(...st.sesiones.map(s=>s.orden||0))+1 : 1);
-    var propBloque = st.tipo==="gym" ? "BLOQUE A" : "";
-    st.modalSes={nombre:"",bloques:[{titulo:propBloque,nota:"",ejercicios:[{nombre:"",dosis:"",nota:"",video:""}]}],orden:ord};
-    st.modalTipo="nueva"; st.err=""; render(); return;
-  }
-  if(d.act==="dia-libre"){
-    var ord2 = (st.sesiones.length ? Math.max(...st.sesiones.map(s=>s.orden||0))+1 : 1);
-    st.modalSes={libre:true,motivo:"",orden:ord2}; st.modalTipo="libre"; st.err=""; render(); return;
-  }
-  if(d.act==="cerrar-modal"){ st.modalSes=null; render(); return; }
-  if(d.act==="add-bloque"){
-    var bl = st.modalSes.bloques||[];
-    var sigLetra = String.fromCharCode(65+bl.filter(b=>/^BLOQUE\b/i.test(b.titulo||"")).length);
-    var propTit = st.tipo==="gym" ? "BLOQUE "+sigLetra : "";
-    bl.push({titulo:propTit,nota:"",ejercicios:[{nombre:"",dosis:"",nota:"",video:""}]});
-    st.modalSes.bloques=bl; actualizarModalDesdeDOM(); render(); return;
-  }
-  if(d.addEj!=null){
-    var bi2=+d.addEj;
-    st.modalSes.bloques[bi2].ejercicios.push({nombre:"",dosis:"",nota:"",video:""});
-    actualizarModalDesdeDOM(); render(); return;
-  }
-  if(d.delEj!=null){
-    var [bii,eii]=d.delEj.split("-").map(Number);
-    var exs=st.modalSes.bloques[bii].ejercicios;
-    if(exs.length>1){ exs.splice(eii,1); actualizarModalDesdeDOM(); render(); }
-    return;
-  }
-  if(d.delBloque!=null){
-    var bix=+d.delBloque;
-    if(st.modalSes.bloques.length>1){ st.modalSes.bloques.splice(bix,1); actualizarModalDesdeDOM(); render(); }
-    return;
-  }
-  if(d.sugBloque!=null){
-    var bsug=+d.sugBloque, sug=d.sug;
-    var inp=document.querySelector('[data-bi="'+bsug+'"].bloque-titulo');
-    if(inp){ inp.value=sug; actualizarModalDesdeDOM(); }
-    return;
-  }
-
-  if(d.sesEdit){
-    var ses=st.sesiones.find(s=>s.id===d.sesEdit);
-    if(ses){ st.modalSes={...ses,bloques:JSON.parse(JSON.stringify(ses.bloques||[]))}; st.modalTipo="editar"; st.sesId=ses.id; st.err=""; render(); }
-    return;
-  }
-  if(d.sesDup){
-    var ses2=st.sesiones.find(s=>s.id===d.sesDup);
-    if(ses2){
-      var ord3=Math.max(...st.sesiones.map(s=>s.orden||0))+1;
-      st.modalSes={...ses2,id:undefined,publicado:false,bloques:JSON.parse(JSON.stringify(ses2.bloques||[])),orden:ord3};
-      st.modalTipo="nueva"; st.sesId=null; st.err=""; render();
-    }
-    return;
-  }
-  if(d.sesPub){ publicarSesion(d.sesPub,true); return; }
-  if(d.sesDesp){ publicarSesion(d.sesDesp,false); return; }
-  if(d.sesDel){ eliminarSesion(d.sesDel); return; }
-  if(d.restaurar){ restaurarSesion(d.restaurar); return; }
-
-  if(d.ordUp!=null){ reordenar(+d.ordUp,-1); return; }
-  if(d.ordDn!=null){ reordenar(+d.ordDn,+1); return; }
-
-  if(d.act==="copiar-anterior"){ copiarSemAnterior(); return; }
-  if(d.act==="copiar-otra-cat"){ copiarOtraCat(); return; }
+  if(d.act==="tbl-nueva"){ stTablas.tablas.push({tipo:"campo",titulo:"",columnas:["",""],filas:[["",""]],nota:""}); render(); return; }
+  if(d.tblDel!==undefined){ stTablas.tablas=leerTablasDom(); stTablas.tablas.splice(+d.tblDel,1); render(); return; }
+  if(d.tblAddfila!==undefined){ stTablas.tablas=leerTablasDom(); var ti=+d.tblAddfila; stTablas.tablas[ti].filas.push(Array(stTablas.tablas[ti].columnas.length).fill("")); render(); return; }
+  if(d.tblDelfila!==undefined){ ev.target.closest(".tbl-fila")?.remove(); return; }
+  if(d.tblAddcol!==undefined){ stTablas.tablas=leerTablasDom(); var ti2=+d.tblAddcol; stTablas.tablas[ti2].columnas.push(""); stTablas.tablas[ti2].filas=stTablas.tablas[ti2].filas.map(f=>[...f,""]); render(); return; }
 }
 
-function onInputModal(ev){
-  if(!ev.target.closest(".modal")) return;
-  actualizarModalDesdeDOM();
-  // Refrescar solo la vista previa
-  var prev=document.querySelector(".preview-box");
-  if(prev){
-    prev.innerHTML='<div class="preview-label">VISTA PREVIA</div>'+renderTarjeta(st.modalSes,0,st.tipo,true,{mostrarBoton:false,hecha:false});
-  }
-}
-
-function bindModalBtns(){
-  // Ya delegados en onClickApp
-}
-
-function actualizarModalDesdeDOM(){
-  if(!st.modalSes) return;
-  var nb=document.getElementById("ses-nombre"); if(nb) st.modalSes.nombre=nb.value;
-  var mot=document.getElementById("ses-motivo"); if(mot) st.modalSes.motivo=mot.value;
-  // Bloques
-  var titInputs=document.querySelectorAll(".bloque-titulo");
-  var notaInputs=document.querySelectorAll(".bloque-nota");
-  titInputs.forEach((inp,bi)=>{ if(st.modalSes.bloques[bi]) st.modalSes.bloques[bi].titulo=inp.value; });
-  notaInputs.forEach((inp,bi)=>{ if(st.modalSes.bloques[bi]) st.modalSes.bloques[bi].nota=inp.value; });
-  // Ejercicios
-  document.querySelectorAll(".ej-nombre").forEach(inp=>{
-    var bi=+inp.dataset.bi,ei=+inp.dataset.ei;
-    if(st.modalSes.bloques[bi]&&st.modalSes.bloques[bi].ejercicios[ei]) st.modalSes.bloques[bi].ejercicios[ei].nombre=inp.value;
-  });
-  document.querySelectorAll(".ej-dosis").forEach(inp=>{
-    var bi=+inp.dataset.bi,ei=+inp.dataset.ei;
-    if(st.modalSes.bloques[bi]&&st.modalSes.bloques[bi].ejercicios[ei]) st.modalSes.bloques[bi].ejercicios[ei].dosis=inp.value;
-  });
-  document.querySelectorAll(".ej-nota").forEach(inp=>{
-    var bi=+inp.dataset.bi,ei=+inp.dataset.ei;
-    if(st.modalSes.bloques[bi]&&st.modalSes.bloques[bi].ejercicios[ei]) st.modalSes.bloques[bi].ejercicios[ei].nota=inp.value;
-  });
-  document.querySelectorAll(".ej-video").forEach(inp=>{
-    var bi=+inp.dataset.bi,ei=+inp.dataset.ei;
-    if(st.modalSes.bloques[bi]&&st.modalSes.bloques[bi].ejercicios[ei]) st.modalSes.bloques[bi].ejercicios[ei].video=inp.value;
-  });
-}
-
-// ── Operaciones Firestore ─────────────────────────────────
-async function guardarSesion(publicar){
-  actualizarModalDesdeDOM();
-  var ses=st.modalSes;
-  // Validar
-  if(!ses.libre){
-    var ok=false;
-    for(var b of (ses.bloques||[])){
-      for(var e of (b.ejercicios||[])){
-        if((e.nombre||"").trim()||(e.dosis||"").trim()){ ok=true; break; }
-      }
-      if(ok) break;
-    }
-    if(!ok){ st.err="Agregá al menos un ejercicio con nombre o dosis."; render(); return; }
-    if((ses.bloques||[]).some(b=>(b.ejercicios||[]).length===0)){
-      st.err="Cada bloque necesita al menos un ejercicio."; render(); return; }
-  }
-  st.err="";
-
-  var ahora=serverTimestamp(), uid=st.usuario.uid;
-  var datos={
-    categoria:st.cat, tipo:st.tipo, semana:st.w, orden:ses.orden||1,
-    nombre:ses.nombre||"", libre:ses.libre||false, motivo:ses.motivo||"",
-    bloques:ses.bloques||[], publicado:publicar,
-    eliminado:false, actualizado:ahora, actualizadoPor:uid
-  };
-
-  try{
-    if(ses.id){
-      // Guardar versión anterior
-      var prev=await getDoc(doc(db,"sesiones",ses.id));
-      if(prev.exists()){
-        var colVer=collection(doc(db,"sesiones",ses.id),"versiones");
-        var vers=await getDocs(colVer);
-        // Mantener max 10 versiones
-        if(vers.size>=10){
-          var viejas=[...vers.docs].sort((a,b)=>a.data().guardadoEn?.toMillis()-b.data().guardadoEn?.toMillis());
-          await deleteDoc(viejas[0].ref);
-        }
-        await addDoc(colVer,{...prev.data(), guardadoEn:ahora, guardadoPor:uid});
-      }
-      await updateDoc(doc(db,"sesiones",ses.id), datos);
-    } else {
-      await addDoc(collection(db,"sesiones"), datos);
-    }
-    await marcarCambio();
-    if(publicar) st.avisoPublicado=true;
-    st.modalSes=null;
-    await cargarSesiones();
-    render();
-  }catch(e){ st.err="Error al guardar: "+e.message; render(); }
-}
-
-async function publicarSesion(id, pub){
-  try{
-    await updateDoc(doc(db,"sesiones",id),{publicado:pub,actualizado:serverTimestamp(),actualizadoPor:st.usuario.uid});
-    await marcarCambio();
-    if(pub) st.avisoPublicado=true;
-    await cargarSesiones(); render();
-  }catch(e){ alert("Error: "+e.message); }
-}
-
-async function eliminarSesion(id){
-  if(!confirm("¿Eliminar esta sesión? La podés restaurar desde la papelera.")) return;
-  try{
-    await updateDoc(doc(db,"sesiones",id),{eliminado:true,eliminadoPor:st.usuario.uid,eliminadoEn:serverTimestamp()});
-    await marcarCambio();
-    await cargarSesiones(); render();
-  }catch(e){ alert("Error: "+e.message); }
-}
-
+// ── HELPERS ────────────────────────────────────────────────
 async function restaurarSesion(id){
-  try{
-    await updateDoc(doc(db,"sesiones",id),{eliminado:false,actualizadoPor:st.usuario.uid,actualizado:serverTimestamp()});
-    await marcarCambio();
-    await cargarPapelera(); render();
-  }catch(e){ alert("Error: "+e.message); }
-}
-
-async function reordenar(idx, dir){
-  var ses=st.sesiones, a=ses[idx], b=ses[idx+dir];
-  if(!a||!b) return;
-  var oa=a.orden||idx+1, ob=b.orden||(idx+dir+1);
-  try{
-    await updateDoc(doc(db,"sesiones",a.id),{orden:ob});
-    await updateDoc(doc(db,"sesiones",b.id),{orden:oa});
-    await cargarSesiones(); render();
-  }catch(e){ alert("Error: "+e.message); }
-}
-
-async function copiarSemAnterior(){
-  if(st.w<=1){ alert("No hay semana anterior."); return; }
-  var q=query(collection(db,"sesiones"),
-    where("categoria","==",st.cat),where("tipo","==",st.tipo),
-    where("semana","==",st.w-1),where("eliminado","==",false));
-  var snap=await getDocs(q);
-  if(snap.empty){ alert("La semana anterior no tiene sesiones."); return; }
-  var uid=st.usuario.uid;
-  for(var d of snap.docs){
-    var orig=d.data();
-    await addDoc(collection(db,"sesiones"),{...orig,semana:st.w,publicado:false,eliminado:false,actualizado:serverTimestamp(),actualizadoPor:uid,id:undefined});
-  }
-  await cargarSesiones(); render();
-}
-
-async function copiarOtraCat(){
-  var cats=st.usuario.categorias.filter(c=>c!==st.cat);
-  if(!cats.length){ alert("No tenés otra categoría asignada."); return; }
-  var dest=cats.length===1?cats[0]:prompt("¿A qué categoría copiar? ("+cats.join(", ")+")");
-  if(!dest||!cats.includes(dest)){ alert("Categoría no válida."); return; }
-  var q=query(collection(db,"sesiones"),
-    where("categoria","==",st.cat),where("tipo","==",st.tipo),
-    where("semana","==",st.w),where("eliminado","==",false));
-  var snap=await getDocs(q);
-  if(snap.empty){ alert("No hay sesiones para copiar."); return; }
-  var uid=st.usuario.uid;
-  for(var d of snap.docs){
-    var orig=d.data();
-    await addDoc(collection(db,"sesiones"),{...orig,categoria:dest,publicado:false,eliminado:false,actualizado:serverTimestamp(),actualizadoPor:uid,id:undefined});
-  }
-  alert("Sesiones copiadas a "+dest+" como borrador.");
+  await updateDoc(doc(db,"sesiones",id),{eliminado:false,actualizadoPor:st.usuario.uid,actualizado:serverTimestamp()});
+  await marcarCambio();
+  await cargarPapelera(); render();
 }
 
 async function marcarCambio(){
-  try{
-    await setDoc(doc(db,"config/estado"),{ultimoCambio:serverTimestamp()},{merge:true});
-  }catch(e){}
+  try{ await setDoc(doc(db,"config/estado"),{ultimoCambio:serverTimestamp()},{merge:true}); }catch(e){}
 }
 
-// ── Alta de PF ────────────────────────────────────────────
+function generarSemanas(cfg, cat){
+  var inicio = cfg ? cfg.inicio : "2026-12-14";
+  var fin = (cfg && cfg.finPorCategoria && cat && cfg.finPorCategoria[cat])
+            ? cfg.finPorCategoria[cat]
+            : (cfg ? cfg.fin : "2027-01-31");
+  var sems=[], d=new Date(inicio+"T12:00:00"), f=new Date(fin+"T12:00:00"), n=1;
+  while(d<=f){
+    var lun=new Date(d); var dom=new Date(d); dom.setDate(dom.getDate()+6);
+    if(dom>f) dom=new Date(f);
+    sems.push({ n, desde:fmt(lun), hasta:fmt(dom) });
+    d.setDate(d.getDate()+7); n++;
+  }
+  return sems;
+}
+function fmt(d){ return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
+
+function tradErr(code){
+  var m={"auth/invalid-email":"Mail no válido.","auth/user-not-found":"No existe una cuenta con ese mail.","auth/wrong-password":"Contraseña incorrecta.","auth/invalid-credential":"Mail o contraseña incorrectos.","auth/too-many-requests":"Demasiados intentos. Esperá unos minutos.","auth/user-disabled":"Esta cuenta está desactivada."};
+  return m[code]||"Error al ingresar. Verificá tus datos.";
+}
+
 async function altaPF(){
   var nombre=document.getElementById("pf-nombre").value.trim();
   var mail=document.getElementById("pf-mail").value.trim().toLowerCase();
@@ -1071,30 +1397,22 @@ async function altaPF(){
   if(!nombre||!mail||!cats.length){ errEl.textContent="Completá todos los campos y elegí al menos una categoría."; return; }
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)){ errEl.textContent="Mail no válido."; return; }
   errEl.textContent="";
-
-  // Segunda instancia para no cerrar sesión del admin
   const { initializeApp } = await import("https://www.gstatic.com/firebasejs/11.1.0/firebase-app.js");
-  const { getAuth: getAuth2, createUserWithEmailAndPassword, sendPasswordResetEmail: spr } =
+  const { getAuth:getAuth2, createUserWithEmailAndPassword, sendPasswordResetEmail:spr } =
     await import("https://www.gstatic.com/firebasejs/11.1.0/firebase-auth.js");
-
   try{
-    var app2 = initializeApp(firebaseConfig, "alta-"+(Date.now()));
-    var auth2 = getAuth2(app2);
-    var pass = Math.random().toString(36).slice(-10)+"A1!";
-    var cred = await createUserWithEmailAndPassword(auth2, mail, pass);
-    var uid2 = cred.user.uid;
-    await spr(auth2, mail);
-    await setDoc(doc(db,"usuarios",uid2),{nombre,email:mail,rol:"profe",categorias:cats,activo:true});
-    document.getElementById("alta-ok").textContent="PF dado de alta. Se envió un mail para elegir contraseña. Si no llega en unos minutos, revisá spam.";
-    document.getElementById("pf-nombre").value="";
-    document.getElementById("pf-mail").value="";
+    var app2=initializeApp(firebaseConfig,"alta-"+(Date.now()));
+    var auth2=getAuth2(app2);
+    var pass=Math.random().toString(36).slice(-10)+"A1!";
+    var cred=await createUserWithEmailAndPassword(auth2,mail,pass);
+    await spr(auth2,mail);
+    await setDoc(doc(db,"usuarios",cred.user.uid),{nombre,email:mail,rol:"profe",categorias:cats,activo:true});
+    document.getElementById("alta-ok").textContent="PF dado de alta. Se envió un mail para elegir contraseña.";
+    document.getElementById("pf-nombre").value=""; document.getElementById("pf-mail").value="";
     document.querySelectorAll(".pf-cat").forEach(c=>c.checked=false);
-  }catch(e){
-    errEl.textContent="Error: "+(e.code==="auth/email-already-in-use"?"Ese mail ya tiene cuenta.":e.message);
-  }
+  }catch(e){ errEl.textContent="Error: "+(e.code==="auth/email-already-in-use"?"Ese mail ya tiene cuenta.":e.message); }
 }
 
-// ── Guardar config de temporada ───────────────────────────
 async function guardarConfig(){
   var nombre=document.getElementById("cfg-nombre").value.trim();
   var inicio=document.getElementById("cfg-inicio").value;
@@ -1107,19 +1425,6 @@ async function guardarConfig(){
     alert("Configuración guardada.");
     render();
   }catch(e){ document.getElementById("cfg-err").textContent="Error: "+e.message; }
-}
-
-// ── Helpers ───────────────────────────────────────────────
-function tradErr(code){
-  var m={
-    "auth/invalid-email":"Mail no válido.",
-    "auth/user-not-found":"No existe una cuenta con ese mail.",
-    "auth/wrong-password":"Contraseña incorrecta.",
-    "auth/invalid-credential":"Mail o contraseña incorrectos.",
-    "auth/too-many-requests":"Demasiados intentos. Esperá unos minutos.",
-    "auth/user-disabled":"Esta cuenta está desactivada."
-  };
-  return m[code]||"Error al ingresar. Verificá tus datos.";
 }
 </script>
 </body>
