@@ -598,9 +598,10 @@ function vistaPanel(){
       var tb=b.ts&&b.ts.toMillis?b.ts.toMillis():0;
       return ta-tb;
     });
-    var nombreDet=regsChico.length>0?(regsChico[0].nombre||emailDet):emailDet;
+    var r0Det=regsChico[0]||{};
+    var nombreDet=r0Det.nombre||emailDet, apellidoDet=r0Det.apellido||"";
     h+='<div class="panel">'+
-      '<div class="panel-head"><h3>'+esc(fmtNombre(nombreDet))+'</h3><button data-act="cerrar-panel">✕</button></div>'+
+      '<div class="panel-head"><h3>'+esc(fmtJugador(apellidoDet,nombreDet))+'</h3><button data-act="cerrar-panel">✕</button></div>'+
       '<div style="padding:2px 20px 8px"><div style="font-size:13px;color:#555">'+esc(emailDet)+'</div></div>'+
       '<div style="max-height:60vh;overflow-y:auto;padding:0 20px 24px">'+
       (regsChico.length===0?'<div style="color:#555;padding:12px 0">Sin registros.</div>':
@@ -1136,14 +1137,16 @@ function tablasEditorRow(t, ti){
 // ── SEGUIMIENTO ────────────────────────────────────────────
 var stSeg = { registros:[], sesiones:[], cargando:false, err:"", vista:"semana", semSeg:1, filtro:"todos", detChico:null };
 
-// "Nombre Apellido" → "Apellido, Nombre"; si tiene coma ya está bien; una sola palabra → tal cual
-function fmtNombre(s){
-  if(!s) return s||"";
-  s=s.trim();
-  if(s.includes(",")) return s;
-  var idx=s.lastIndexOf(" ");
-  if(idx<1) return s;
-  return s.slice(idx+1)+", "+s.slice(0,idx);
+function fmtJugador(apellido, nombre){
+  if(apellido) return apellido+", "+nombre;
+  return nombre||"";
+}
+
+function semanaActualN(cfg, cat){
+  var sems=generarSemanas(cfg, cat), hoy=fmt(new Date());
+  for(var i=0;i<sems.length;i++) if(hoy>=sems[i].desde&&hoy<=sems[i].hasta) return sems[i].n;
+  if(sems.length&&hoy<sems[0].desde) return 1;
+  return sems.length?sems[sems.length-1].n:1;
 }
 
 async function cargarDatosSeg(){
@@ -1195,14 +1198,7 @@ function exportarCSV(){
   rows.forEach(function(r){
     var label=etqByIdTipo(r.sesionId,r.tipo);
     var fecha=r.ts&&r.ts.toDate?r.ts.toDate().toLocaleString("es-AR",{day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit"}):"";
-    var fullName=(r.nombre||"").trim();
-    var apellido="", nombre=fullName;
-    if(fullName.includes(",")){
-      var parts=fullName.split(","); apellido=parts[0].trim(); nombre=parts.slice(1).join(",").trim();
-    } else if(fullName.includes(" ")){
-      var idx=fullName.indexOf(" "); apellido=fullName.slice(0,idx); nombre=fullName.slice(idx+1);
-    }
-    lines.push([csvEsc(apellido),csvEsc(nombre),csvEsc(r.email||""),csvEsc(r.tipo||""),r.semana||"",csvEsc(label),csvEsc(fecha)].join(SEP));
+    lines.push([csvEsc(r.apellido||""),csvEsc(r.nombre||""),csvEsc(r.email||""),csvEsc(r.tipo||""),r.semana||"",csvEsc(label),csvEsc(fecha)].join(SEP));
   });
   var blob=new Blob(["﻿"+lines.join("\n")],{type:"text/csv;charset=utf-8"});
   var a=document.createElement("a"); a.href=URL.createObjectURL(blob);
@@ -1240,7 +1236,7 @@ function segVistaSemana(semanas){
   var jugMap={};
   regsSem.forEach(function(r){
     var k=r.email||r.nombre||r.id;
-    if(!jugMap[k]) jugMap[k]={nombre:r.nombre||k,email:r.email||"",done:new Set()};
+    if(!jugMap[k]) jugMap[k]={nombre:r.nombre||k,apellido:r.apellido||"",email:r.email||"",done:new Set()};
     if(r.sesionId) jugMap[k].done.add(r.sesionId);
   });
   // Incluir jugadores con 0 sesiones esta semana (que sí aparecen en otras)
@@ -1248,7 +1244,7 @@ function segVistaSemana(semanas){
   todosEmails.forEach(function(k){
     if(!jugMap[k]){
       var r0=stSeg.registros.find(r=>(r.email||r.nombre||r.id)===k);
-      jugMap[k]={nombre:r0?r0.nombre||k:k,email:r0?r0.email||"":"",done:new Set()};
+      jugMap[k]={nombre:r0?r0.nombre||k:k,apellido:r0?r0.apellido||"":"",email:r0?r0.email||"":"",done:new Set()};
     }
   });
   var jugList=Object.values(jugMap).sort((a,b)=>a.done.size-b.done.size);
@@ -1278,7 +1274,7 @@ function segVistaSemana(semanas){
     var cero=j.done.size===0;
     h+='<div class="seg-player-row'+(cero?" cero":"")+'" data-seg-det="'+esc(j.email||j.nombre)+'">'+
       '<div style="flex:1;min-width:0">'+
-        '<div class="seg-player-name">'+esc(fmtNombre(j.nombre))+'</div>'+
+        '<div class="seg-player-name">'+esc(fmtJugador(j.apellido,j.nombre))+'</div>'+
         '<div class="seg-player-sub">'+j.done.size+' de '+N+' esta semana</div>'+
       '</div>'+
       '<div class="seg-boxes">'+
@@ -1292,15 +1288,17 @@ function segVistaSemana(semanas){
 }
 
 function segVistaAcumulado(){
-  // Sesiones publicadas hasta la semana actual (st.w)
-  var sesHastaHoy=stSeg.sesiones.filter(s=>+s.semana<=+st.w&&!s.libre);
+  // Semana actual por fecha (no la pastilla elegida)
+  var wHoy=semanaActualN(st.tempConfig, st.cat);
+  // Sesiones publicadas hasta la semana actual
+  var sesHastaHoy=stSeg.sesiones.filter(s=>+s.semana<=wHoy&&!s.libre);
   var totalPos=sesHastaHoy.length;
 
   var jugMap={};
   stSeg.registros.forEach(function(r){
-    if(+r.semana > +st.w) return; // ignorar semanas futuras
+    if(+r.semana > wHoy) return; // ignorar semanas futuras
     var k=r.email||r.nombre||r.id;
-    if(!jugMap[k]) jugMap[k]={nombre:r.nombre||k,email:r.email||"",hecho:new Set(),regsBySem:{}};
+    if(!jugMap[k]) jugMap[k]={nombre:r.nombre||k,apellido:r.apellido||"",email:r.email||"",hecho:new Set(),regsBySem:{}};
     jugMap[k].hecho.add(r.semana+"_"+r.sesionId);
     if(!jugMap[k].regsBySem[r.semana]) jugMap[k].regsBySem[r.semana]=[];
     jugMap[k].regsBySem[r.semana].push(r);
@@ -1314,8 +1312,8 @@ function segVistaAcumulado(){
 
   // 2 semanas seguidas sin actividad
   var sinAct2=0;
-  if(st.w>=2){
-    var w1=st.w, w2=st.w-1;
+  if(wHoy>=2){
+    var w1=wHoy, w2=wHoy-1;
     jugList.forEach(function(j){
       var hayW1=stSeg.registros.some(r=>(r.email||r.nombre||r.id)===(j.email||j.nombre)&&+r.semana===+w1);
       var hayW2=stSeg.registros.some(r=>(r.email||r.nombre||r.id)===(j.email||j.nombre)&&+r.semana===+w2);
@@ -1334,7 +1332,7 @@ function segVistaAcumulado(){
     var pct=totalPos>0?Math.round(100*j.hecho.size/totalPos):0;
     var col=pct<50?"#A32D2D":pct<80?"#555":"#0A0A0A";
     h+='<div class="seg-player-row" data-seg-det="'+esc(j.email||j.nombre)+'">'+
-      '<div style="flex:1;min-width:0"><div class="seg-player-name">'+esc(fmtNombre(j.nombre))+'</div></div>'+
+      '<div style="flex:1;min-width:0"><div class="seg-player-name">'+esc(fmtJugador(j.apellido,j.nombre))+'</div></div>'+
       '<div style="font-family:\'Barlow Condensed\',sans-serif;font-weight:600;font-size:20px;color:'+col+'">'+pct+'%</div>'+
     '</div>';
   });
