@@ -331,7 +331,9 @@ function encabezado(){
 }
 
 function tieneGym(d){
-  return d && d.semanas && d.semanas.some(function(s){ return (s.gym||[]).length>0; });
+  if(!d) return false;
+  if(d.horarioGym) return true;
+  return d.semanas && d.semanas.some(function(s){ return (s.gym||[]).length>0; });
 }
 
 function navHtml(){
