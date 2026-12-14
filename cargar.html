@@ -659,9 +659,12 @@ function vistaPanel(){
         (!esSelf?
           '<button class="btn-sec" id="btn-pf-toggle" data-uid="'+esc(u.uid)+'" data-activo="'+(activo?"true":"false")+'" style="min-height:44px;width:100%;color:'+(activo?"#A32D2D":"#1A6B00")+'">'+
             (activo?"Desactivar usuario":"Reactivar usuario")+
-          '</button>'
+          '</button>'+
+          '<div style="height:12px"></div>'+
+          '<button class="btn-sec" id="btn-pf-del" data-uid="'+esc(u.uid)+'" data-nombre="'+esc(u.nombre||u.email||u.uid)+'" style="min-height:44px;width:100%;color:#A32D2D;border-color:#A32D2D">Eliminar de la lista</button>'+
+          '<div style="font-size:11px;color:#999;margin-top:4px;text-align:center">Elimina el registro. La cuenta de Auth queda en Firebase Console.</div>'
           :
-          '<div style="font-size:12px;color:#999;text-align:center">No podés desactivarte a vos mismo.</div>')+
+          '<div style="font-size:12px;color:#999;text-align:center">No podés modificarte a vos mismo.</div>')+
       '</div>'+
     '</div>';
   } else if(p.tipo==="editar-campo"){
@@ -1594,6 +1597,19 @@ function bindEvents(){
       await sendPasswordResetEmail(auth,email);
       errEl.style.color="#1A6B00"; errEl.textContent="Mail enviado. Puede caer en spam.";
     }catch(e){ errEl.style.color="#A32D2D"; errEl.textContent="Error: "+(e.message||e.code||""); }
+  });
+
+  var btnPfDel = document.getElementById("btn-pf-del");
+  if(btnPfDel) btnPfDel.addEventListener("click", async function(){
+    var uid=this.dataset.uid, nombre=this.dataset.nombre;
+    if(!confirm("¿Eliminar a "+nombre+" de la lista? La cuenta de Auth queda en Firebase Console y hay que borrarla a mano desde ahí.")) return;
+    var errEl=document.getElementById("pf-edit-err");
+    errEl.textContent="";
+    try{
+      await deleteDoc(doc(db,"usuarios",uid));
+      stPF.lista=stPF.lista.filter(x=>x.uid!==uid);
+      st.panel=null; render();
+    }catch(e){ errEl.style.color="#A32D2D"; errEl.textContent="Error: "+(e.message||""); }
   });
 
   var btnPfToggle = document.getElementById("btn-pf-toggle");
