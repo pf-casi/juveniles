@@ -267,12 +267,13 @@ function vistaHdr(){
   var chipCat = "";
   if(cats.length <= 1){
     chipCat = '<span class="chip-cat solo">'+esc(st.cat||"")+'</span>';
-  } else if(esAdmin){
+  } else if(cats.length > 2 || esAdmin){
+    // Admin o PF con 3+ cats: select desplegable
     chipCat = '<select class="chip-cat" id="sel-cat">'+
       cats.map(c=>'<option value="'+c+'"'+(st.cat===c?" selected":"")+'>'+c+'</option>').join("")+
     '</select>';
   } else {
-    // PF con 2 cats: chip que alterna
+    // PF con exactamente 2 cats: botón que alterna
     var otra = cats.find(c=>c!==st.cat)||cats[0];
     chipCat = '<button class="chip-cat" data-alt-cat="'+esc(otra)+'">'+esc(st.cat||"")+' ▾</button>';
   }
