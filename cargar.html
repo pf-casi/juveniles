@@ -1137,20 +1137,24 @@ function tablasEditorRow(t, ti){
 var stSeg = { registros:[], sesiones:[], cargando:false, err:"", vista:"semana", semSeg:1, filtro:"todos", detChico:null };
 
 async function cargarDatosSeg(){
-  if(!st.usuario) return;
+  if(!st.usuario||!st.cat) return;
   stSeg.cargando=true; stSeg.err=""; render();
   try{
     var cat=st.cat;
+    // Solo where por categoria en ambas queries — sin publicado/eliminado para evitar índice compuesto
     var [snapReg, snapSes]=await Promise.all([
       getDocs(query(collection(db,"registros"),where("categoria","==",cat),limit(1000))),
-      getDocs(query(collection(db,"sesiones"),where("categoria","==",cat),where("publicado","==",true),where("eliminado","==",false),limit(500)))
+      getDocs(query(collection(db,"sesiones"),where("categoria","==",cat),limit(500)))
     ]);
     stSeg.registros=snapReg.docs.map(d=>({id:d.id,...d.data()}));
-    stSeg.sesiones=snapSes.docs.map(d=>({id:d.id,...d.data()}));
-    stSeg.semSeg=st.w||1;
+    // Filtrar publicado y no eliminado en cliente
+    stSeg.sesiones=snapSes.docs
+      .map(d=>({id:d.id,...d.data()}))
+      .filter(s=>s.publicado===true && !s.eliminado);
+    stSeg.semSeg=+(st.w||1);
   }catch(e){
-    console.error(e);
-    stSeg.err="Error al cargar: "+e.message;
+    console.error("cargarDatosSeg error:",e);
+    stSeg.err="Error al cargar: "+(e.message||String(e));
   }
   stSeg.cargando=false; render();
 }
@@ -1209,13 +1213,13 @@ function segVistaSemana(semanas){
   '</div></div>';
 
   // Sesiones publicadas de esta semana (sin días libres), campo primero, gym después, por orden
-  var sesCampo=stSeg.sesiones.filter(s=>s.semana===sem&&s.tipo==="campo"&&!s.libre).sort((a,b)=>(a.orden||1)-(b.orden||1));
-  var sesGym=stSeg.sesiones.filter(s=>s.semana===sem&&s.tipo==="gym"&&!s.libre).sort((a,b)=>(a.orden||1)-(b.orden||1));
+  var sesCampo=stSeg.sesiones.filter(s=>+s.semana===+sem&&s.tipo==="campo"&&!s.libre).sort((a,b)=>(a.orden||1)-(b.orden||1));
+  var sesGym=stSeg.sesiones.filter(s=>+s.semana===+sem&&s.tipo==="gym"&&!s.libre).sort((a,b)=>(a.orden||1)-(b.orden||1));
   var todasSes=[...sesCampo,...sesGym];
   var N=todasSes.length;
 
   // Registros de esta semana → mapa por email
-  var regsSem=stSeg.registros.filter(r=>r.semana===sem);
+  var regsSem=stSeg.registros.filter(r=>+r.semana===+sem);
   var jugMap={};
   regsSem.forEach(function(r){
     var k=r.email||r.nombre||r.id;
@@ -1247,6 +1251,9 @@ function segVistaSemana(semanas){
     '<button class="'+(stSeg.filtro==="completos"?"on":"")+'" data-seg-filtro="completos">Completos</button>'+
   '</div>';
 
+  // Debug temporal
+  h+='<div style="margin:0 16px 8px;font-size:11px;color:#999">Debug: '+stSeg.registros.length+' registros, '+stSeg.sesiones.length+' sesiones publicadas de '+esc(st.cat||"?")+'</div>';
+
   var filtrados=jugList;
   if(stSeg.filtro==="sin-actividad") filtrados=jugList.filter(j=>j.done.size===0);
   if(stSeg.filtro==="completos") filtrados=jugList.filter(j=>N>0&&j.done.size===N);
@@ -1272,7 +1279,7 @@ function segVistaSemana(semanas){
 
 function segVistaAcumulado(){
   // Sesiones publicadas hasta la semana actual (st.w)
-  var sesHastaHoy=stSeg.sesiones.filter(s=>s.semana<=st.w&&!s.libre);
+  var sesHastaHoy=stSeg.sesiones.filter(s=>+s.semana<=+st.w&&!s.libre);
   var totalPos=sesHastaHoy.length;
 
   var jugMap={};
@@ -1295,8 +1302,8 @@ function segVistaAcumulado(){
   if(st.w>=2){
     var w1=st.w, w2=st.w-1;
     jugList.forEach(function(j){
-      var hayW1=stSeg.registros.some(r=>(r.email||r.nombre||r.id)===(j.email||j.nombre)&&r.semana===w1);
-      var hayW2=stSeg.registros.some(r=>(r.email||r.nombre||r.id)===(j.email||j.nombre)&&r.semana===w2);
+      var hayW1=stSeg.registros.some(r=>(r.email||r.nombre||r.id)===(j.email||j.nombre)&&+r.semana===+w1);
+      var hayW2=stSeg.registros.some(r=>(r.email||r.nombre||r.id)===(j.email||j.nombre)&&+r.semana===+w2);
       if(!hayW1&&!hayW2) sinAct2++;
     });
   }
