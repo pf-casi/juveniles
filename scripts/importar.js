@@ -103,18 +103,16 @@ async function importarCatTipo(cat, tipo) {
   for (const semana of data.semanas) {
     const sesiones = semana[tipo] || [];
 
-    // Guardar datos de semana si tiene marcas especiales
-    const tieneMarca = semana.libreCampo || semana.libreGym ||
-                       semana.notaCampo  || semana.notaGym;
+    // Guardar marca de semana solo para el tipo que se importa
+    const marcaData = tipo === "campo"
+      ? { libreCampo: semana.libreCampo || false, notaCampo: semana.notaCampo || "" }
+      : { libreGym:   semana.libreGym   || false, notaGym:   semana.notaGym   || "" };
+    const tieneMarca = Object.values(marcaData).some(v => v !== false && v !== "");
     if (tieneMarca) {
-      await db.doc(`semanas/${cat}_${semana.n}`).set({
-        categoria: cat,
-        n: semana.n,
-        libreCampo: semana.libreCampo || false,
-        notaCampo:  semana.notaCampo  || "",
-        libreGym:   semana.libreGym   || false,
-        notaGym:    semana.notaGym    || ""
-      }, { merge: true });
+      await db.doc(`semanas/${cat}_${semana.n}`).set(
+        { categoria: cat, n: semana.n, ...marcaData },
+        { merge: true }
+      );
     }
 
     for (const ses of sesiones) {

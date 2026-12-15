@@ -4,13 +4,14 @@ on:
   workflow_dispatch:
     inputs:
       categoria:
-        description: 'Categoría a importar (M14, M16, M17, M19 o "todas")'
+        description: 'Categoría a importar (M14, M15, M16, M17, M19 o "todas")'
         required: true
         default: 'todas'
         type: choice
         options:
           - todas
           - M14
+          - M15
           - M16
           - M17
           - M19
