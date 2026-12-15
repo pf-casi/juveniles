@@ -61,7 +61,332 @@
       "libreGym": false,
       "notaGym": "",
       "campo": [],
-      "gym": []
+      "gym": [
+        {
+          "orden": 1,
+          "nombre": "",
+          "fecha": "2026-12-14",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque C3",
+                  "dosis": "3 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto altura",
+                  "dosis": "5 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "FFBB",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Remo pendlay",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos posteriores",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Lanz. MB acostado boca arriba",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep martillo",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Tricep c/baston",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "",
+          "fecha": "2026-12-15",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P2",
+                  "dosis": "3 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto longitud",
+                  "dosis": "5 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Oso",
+                  "dosis": "40″ C/PESO",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Press hombro c/barra",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "ISO hold estocada c/mancuerna",
+                  "dosis": "15″+15″ × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Push press arranque",
+                  "dosis": "4 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Twist c/landmine",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sit ups",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "nombre": "",
+          "fecha": "2026-12-16",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque P2",
+                  "dosis": "3 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Pecho plano",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Búlgaras",
+                  "dosis": "6+6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo plancha alta",
+                  "dosis": "6+6 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Remo banco 45",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Aterrizaje 1 pie",
+                  "dosis": "5+5 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Lanz. MB",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Remo menton",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Twist c/disco",
+                  "dosis": "12+12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 4,
+          "nombre": "",
+          "fecha": "2026-12-17",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada C3",
+                  "dosis": "3 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Chin ups",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Peso muerto ''B'' stance c/barra",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press inclinado 45",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Tiron alto P2",
+                  "dosis": "4 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Cuello c/banda",
+                  "dosis": "15″ C/PERFIL X4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Hiperextensiones en cajon",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep c/barra",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Flexiones triangulo",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "n": 2,
@@ -72,7 +397,164 @@
       "libreGym": false,
       "notaGym": "",
       "campo": [],
-      "gym": []
+      "gym": [
+        {
+          "orden": 1,
+          "nombre": "",
+          "fecha": "2026-12-21",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque C3",
+                  "dosis": "3 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto altura",
+                  "dosis": "5 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "FFBB",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Remo pendlay",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos posteriores",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Lanz. MB acostado boca arriba",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Press hombro c/barra",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "ISO hold estocada c/mancuerna",
+                  "dosis": "15″+15″ × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "",
+          "fecha": "2026-12-22",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada C3",
+                  "dosis": "3 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Tiron alto P2",
+                  "dosis": "4 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Cuello c/banda",
+                  "dosis": "15″ C/PERFIL X4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Hiperextensiones en cajon",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Remo menton",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Twist c/disco",
+                  "dosis": "12+12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep c/barra",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Flexiones triangulo",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "n": 3,
@@ -83,7 +565,170 @@
       "libreGym": false,
       "notaGym": "",
       "campo": [],
-      "gym": []
+      "gym": [
+        {
+          "orden": 1,
+          "nombre": "",
+          "fecha": "2026-12-28",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P2",
+                  "dosis": "3 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto longitud",
+                  "dosis": "5 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Oso",
+                  "dosis": "40″ C/PESO",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Chin ups",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Peso muerto ''B'' stance c/barra",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press inclinado 45",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep martillo",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Tricep c/baston",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "",
+          "fecha": "2026-12-29",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque P2",
+                  "dosis": "3 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Pecho plano",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Búlgaras",
+                  "dosis": "6+6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo plancha alta",
+                  "dosis": "6+6 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Remo banco 45",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Aterrizaje 1 pie",
+                  "dosis": "5+5 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Lanz. MB",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Twist c/landmine",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sit ups",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "n": 4,
@@ -129,7 +774,332 @@
           ]
         }
       ],
-      "gym": []
+      "gym": [
+        {
+          "orden": 1,
+          "nombre": "",
+          "fecha": "2027-01-04",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque C3",
+                  "dosis": "4 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla",
+                  "dosis": "8 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto altura",
+                  "dosis": "4 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "FFBB",
+                  "dosis": "15 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Remo pendlay",
+                  "dosis": "8 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos posteriores",
+                  "dosis": "12 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Lanz. MB acostado boca arriba",
+                  "dosis": "6 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep martillo",
+                  "dosis": "12 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Tricep c/baston",
+                  "dosis": "12 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "",
+          "fecha": "2027-01-05",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P2",
+                  "dosis": "4 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto",
+                  "dosis": "8 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto longitud",
+                  "dosis": "5 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Oso",
+                  "dosis": "40″ C/PESO",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Press hombro c/barra",
+                  "dosis": "10 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "ISO hold estocada c/mancuerna",
+                  "dosis": "15″+15″ × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Push press arranque",
+                  "dosis": "4 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Twist c/landmine",
+                  "dosis": "8+8 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sit ups",
+                  "dosis": "12 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "nombre": "",
+          "fecha": "2027-01-06",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque P2",
+                  "dosis": "4 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Pecho plano",
+                  "dosis": "8 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Búlgaras",
+                  "dosis": "6+6 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo plancha alta",
+                  "dosis": "6+6 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Remo banco 45",
+                  "dosis": "12 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Aterrizaje 1 pie",
+                  "dosis": "5+5 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Lanz. MB",
+                  "dosis": "10 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Remo menton",
+                  "dosis": "12 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Twist c/disco",
+                  "dosis": "12+12 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 4,
+          "nombre": "",
+          "fecha": "2027-01-07",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada C3",
+                  "dosis": "4 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Chin ups",
+                  "dosis": "8 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Peso muerto ''B'' stance c/barra",
+                  "dosis": "8+8 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press inclinado 45",
+                  "dosis": "10 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Tiron alto P2",
+                  "dosis": "4 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Cuello c/banda",
+                  "dosis": "15″ C/PERFIL X3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Hiperextensiones en cajon",
+                  "dosis": "12 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep c/barra",
+                  "dosis": "10 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Flexiones triangulo",
+                  "dosis": "10 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "n": 5,
@@ -175,7 +1145,332 @@
           ]
         }
       ],
-      "gym": []
+      "gym": [
+        {
+          "orden": 1,
+          "nombre": "",
+          "fecha": "2027-01-11",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque C3",
+                  "dosis": "4 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto altura",
+                  "dosis": "4 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "FFBB",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Remo pendlay",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos posteriores",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Lanz. MB acostado boca arriba",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep martillo",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Tricep c/baston",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "",
+          "fecha": "2027-01-12",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P2",
+                  "dosis": "4 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto longitud",
+                  "dosis": "5 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Oso",
+                  "dosis": "40″ C/PESO",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Press hombro c/barra",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "ISO hold estocada c/mancuerna",
+                  "dosis": "15″+15″ × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Push press arranque",
+                  "dosis": "4 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Twist c/landmine",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sit ups",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "nombre": "",
+          "fecha": "2027-01-13",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque P2",
+                  "dosis": "4 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Pecho plano",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Búlgaras",
+                  "dosis": "6+6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo plancha alta",
+                  "dosis": "6+6 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Remo banco 45",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Aterrizaje 1 pie",
+                  "dosis": "5+5 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Lanz. MB",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Remo menton",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Twist c/disco",
+                  "dosis": "12+12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 4,
+          "nombre": "",
+          "fecha": "2027-01-14",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada C3",
+                  "dosis": "4 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Chin ups",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Peso muerto ''B'' stance c/barra",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press inclinado 45",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Tiron alto P2",
+                  "dosis": "4 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Cuello c/banda",
+                  "dosis": "15″ C/PERFIL X4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Hiperextensiones en cajon",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep c/barra",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Flexiones triangulo",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "n": 6,
@@ -221,7 +1516,332 @@
           ]
         }
       ],
-      "gym": []
+      "gym": [
+        {
+          "orden": 1,
+          "nombre": "",
+          "fecha": "2027-01-18",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque C3",
+                  "dosis": "4 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla a pines",
+                  "dosis": "4 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto cajon",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "FFBB declinadas",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Remo c/barra",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos posteriores",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Lanz. MB arr.",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep c/barra",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Tricep c/baston",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "",
+          "fecha": "2027-01-19",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P2",
+                  "dosis": "4 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto c/manc",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto longitud 1 pie",
+                  "dosis": "6+6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Oso",
+                  "dosis": "40″ C/PESO",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Press hombro c/manc 1 mano",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "ISO hold sentadilla c/peso",
+                  "dosis": "40″ × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Push press arranque",
+                  "dosis": "4 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Bicho muerto c/peso",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sit ups",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "nombre": "",
+          "fecha": "2027-01-20",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque P2",
+                  "dosis": "4 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Press 45",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Estocadas",
+                  "dosis": "10+10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo serrucho",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Remo banco 45",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Aterrizaje + salto altura",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Lanz. arcoiris",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Remo menton c/manc",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Plancha baja c/peso",
+                  "dosis": "12+12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 4,
+          "nombre": "",
+          "fecha": "2027-01-21",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada C3",
+                  "dosis": "4 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Dominadas",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Peso muerto ''B'' stance c/manc",
+                  "dosis": "10+10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pecho inclinado c/barra",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Tiron alto P3",
+                  "dosis": "4 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Cuello c/banda",
+                  "dosis": "15″ C/PERFIL X4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Superman c/peso",
+                  "dosis": "10+10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep c/manc 2x1",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Flexiones triangulo",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "n": 7,
@@ -267,7 +1887,332 @@
           ]
         }
       ],
-      "gym": []
+      "gym": [
+        {
+          "orden": 1,
+          "nombre": "",
+          "fecha": "2027-01-25",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque C3",
+                  "dosis": "4 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla a pines",
+                  "dosis": "5 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto cajon",
+                  "dosis": "6 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "FFBB declinadas",
+                  "dosis": "10 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Remo c/barra",
+                  "dosis": "10 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos posteriores",
+                  "dosis": "12 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Lanz. MB arr.",
+                  "dosis": "8 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep c/barra",
+                  "dosis": "12 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Tricep c/baston",
+                  "dosis": "12 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "",
+          "fecha": "2027-01-26",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P2",
+                  "dosis": "4 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto c/manc",
+                  "dosis": "10 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto longitud 1 pie",
+                  "dosis": "6+6 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Oso",
+                  "dosis": "40″ C/PESO",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Press hombro c/manc 1 mano",
+                  "dosis": "8+8 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "ISO hold sentadilla c/peso",
+                  "dosis": "40″ × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Push press arranque",
+                  "dosis": "4 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Bicho muerto c/peso",
+                  "dosis": "8+8 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sit ups",
+                  "dosis": "12 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "nombre": "",
+          "fecha": "2027-01-27",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque P2",
+                  "dosis": "4 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Press 45",
+                  "dosis": "10 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Estocadas",
+                  "dosis": "10+10 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo serrucho",
+                  "dosis": "8+8 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Remo banco 45",
+                  "dosis": "8 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Aterrizaje + salto altura",
+                  "dosis": "6 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Lanz. arcoiris",
+                  "dosis": "8+8 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Remo menton c/manc",
+                  "dosis": "12 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Plancha baja c/peso",
+                  "dosis": "12+12 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 4,
+          "nombre": "",
+          "fecha": "2027-01-28",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada C3",
+                  "dosis": "4 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Dominadas",
+                  "dosis": "6 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Peso muerto ''B'' stance c/manc",
+                  "dosis": "10+10 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pecho inclinado c/barra",
+                  "dosis": "6 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Tiron alto P3",
+                  "dosis": "4 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Cuello c/banda",
+                  "dosis": "15″ C/PERFIL X3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Superman c/peso",
+                  "dosis": "10+10 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep c/manc 2x1",
+                  "dosis": "6 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Flexiones triangulo",
+                  "dosis": "10 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,447 @@
+{
+  "categoria": "M15",
+  "tablas": [],
+  "semanas": [
+    {
+      "n": 1,
+      "desde": "2026-12-14",
+      "hasta": "2026-12-20",
+      "libreCampo": false,
+      "notaCampo": "*Realizar una activación con consciencia y acorde a la tarea a realizar.",
+      "libreGym": false,
+      "notaGym": "",
+      "campo": [
+        {
+          "orden": 1,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "Trote continuo 12 minutos.",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "6 pasadas de 3 minutos. 2 minutos de descanso por pasada.",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "8 pasadas de 20 metros a velocidad máxima. 1 minuto entre cada una. 15 segundos de trote intenso por 45 segundos de trote suave, hasta completar 6 minutos continuos.",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gym": []
+    },
+    {
+      "n": 2,
+      "desde": "2026-12-21",
+      "hasta": "2026-12-27",
+      "libreCampo": false,
+      "notaCampo": "*Realizar una activación con consciencia y acorde a la tarea a realizar.",
+      "libreGym": false,
+      "notaGym": "",
+      "campo": [
+        {
+          "orden": 1,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "Trote continuo 15 minutos.",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "3 pasadas de 6 minutos. 3 minutos de descanso por pasada.",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "8 pasadas de 25 metros a velocidad máxima. 1 minuto 30 entre cada una. 20 segundos de trote intenso por 40 segundos de trote suave, hasta completar 6 minutos continuos.",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gym": []
+    },
+    {
+      "n": 3,
+      "desde": "2026-12-28",
+      "hasta": "2027-01-03",
+      "libreCampo": false,
+      "notaCampo": "*Realizar una activación con consciencia y acorde a la tarea a realizar.",
+      "libreGym": false,
+      "notaGym": "",
+      "campo": [
+        {
+          "orden": 1,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "Trote continuo 18 minutos.",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "6 pasadas de 3 minutos. 2 minutos de descanso por pasada.",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "6 pasadas de 30 metros a velocidad máxima. 2 minutos entre cada una. 15 segundos de trote intenso por 45 segundos de trote suave, hasta completar 8 minutos continuos.",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gym": []
+    },
+    {
+      "n": 4,
+      "desde": "2027-01-04",
+      "hasta": "2027-01-10",
+      "libreCampo": false,
+      "notaCampo": "*Realizar una activación con consciencia y acorde a la tarea a realizar.",
+      "libreGym": false,
+      "notaGym": "",
+      "campo": [
+        {
+          "orden": 1,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "Trote continuo 21 minutos.",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "3 pasadas de 6 minutos. 3 minutos de descanso por pasada.",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "6 pasadas de 35 metros a velocidad máxima. 3 minutos entre cada una. 20 segundos de trote intenso por 40 segundos de trote suave, hasta completar 8 minutos continuos.",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gym": []
+    },
+    {
+      "n": 5,
+      "desde": "2027-01-11",
+      "hasta": "2027-01-17",
+      "libreCampo": false,
+      "notaCampo": "*Realizar una activación con consciencia y acorde a la tarea a realizar.",
+      "libreGym": false,
+      "notaGym": "",
+      "campo": [
+        {
+          "orden": 1,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "Trote continuo 24 minutos.",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "8 pasadas de 3 minutos. 2 minutos de descanso por pasada.",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "4 pasadas de 40 metros a velocidad máxima. 4 minutos entre cada una. 15 segundos de trote intenso por 45 segundos de trote suave, hasta completar 10 minutos continuos.",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gym": []
+    },
+    {
+      "n": 6,
+      "desde": "2027-01-18",
+      "hasta": "2027-01-24",
+      "libreCampo": false,
+      "notaCampo": "*Realizar una activación con consciencia y acorde a la tarea a realizar.",
+      "libreGym": false,
+      "notaGym": "",
+      "campo": [
+        {
+          "orden": 1,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "Trote continuo 27 minutos.",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "4 pasadas de 6 minutos. 3 minutos de descanso por pasada.",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "4 pasadas de 45 metros a velocidad máxima. 4 minutos entre cada una. 20 segundos de trote intenso por 40 segundos de trote suave, hasta completar 10 minutos continuos.",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gym": []
+    },
+    {
+      "n": 7,
+      "desde": "2027-01-25",
+      "hasta": "2027-01-31",
+      "libreCampo": false,
+      "notaCampo": "*Realizar una activación con consciencia y acorde a la tarea a realizar.",
+      "libreGym": false,
+      "notaGym": "",
+      "campo": [
+        {
+          "orden": 1,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "Trote continuo 30 minutos.",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "8 pasadas de 3 minutos. 2 minutos de descanso por pasada.",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 3,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "4 pasadas de 50 metros a velocidad máxima. 4 minutos entre cada una. 15 segundos de trote intenso por 45 segundos de trote suave, hasta completar 12 minutos continuos.",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gym": []
+    }
+  ]
+}
