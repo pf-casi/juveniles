@@ -1,0 +1,109 @@
+name: Restaurar desde backup
+
+on:
+  workflow_dispatch:
+    inputs:
+      fecha:
+        description: "Fecha del backup (YYYY-MM-DD)"
+        required: true
+        type: string
+      categoria:
+        description: "Categoría"
+        required: true
+        type: choice
+        options:
+          - todas
+          - M12
+          - M13
+          - M14
+          - M15
+          - M16
+          - M17
+          - M19
+          - PS
+      colecciones:
+        description: "Qué restaurar (comma-separated)"
+        required: true
+        default: "sesiones,registros,semanas,tablas"
+        type: string
+      modo:
+        description: "Modo"
+        required: true
+        default: "simular"
+        type: choice
+        options:
+          - simular
+          - restaurar
+
+jobs:
+  restaurar:
+    name: "[${{ inputs.modo }}] ${{ inputs.categoria }} · ${{ inputs.fecha }}"
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Java 21 (emulador)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Instalar firebase-tools
+        run: npm install -g firebase-tools@15
+
+      - name: Instalar dependencias del script
+        run: npm install firebase-admin
+        working-directory: scripts
+
+      - name: Clonar backup (deploy key)
+        uses: webfactory/ssh-agent@v0.9.0
+        with:
+          ssh-private-key: ${{ secrets.BACKUP_DEPLOY_KEY }}
+
+      - name: Clonar repo de backup
+        run: |
+          git clone git@github.com:pf-casi/juveniles-backup.git ../juveniles-backup
+
+      - name: Iniciar emulador Firestore
+        run: |
+          firebase emulators:start --only firestore \
+            --project test-restaurar &
+          for i in $(seq 1 30); do
+            curl -s http://localhost:8080 > /dev/null 2>&1 && break
+            sleep 2
+          done
+          curl -sf http://localhost:8080 || { echo "ERROR: emulador no arrancó"; exit 1; }
+
+      - name: Correr restaurar.js
+        run: node --experimental-vm-modules scripts/restaurar.js
+        env:
+          FIRESTORE_EMULATOR_HOST: localhost:8080
+          GCLOUD_PROJECT: test-restaurar
+          BACKUP_DIR: ../juveniles-backup
+          INPUT_FECHA:       ${{ inputs.fecha }}
+          INPUT_CATEGORIA:   ${{ inputs.categoria }}
+          INPUT_COLECCIONES: ${{ inputs.colecciones }}
+          INPUT_MODO:        ${{ inputs.modo }}
+
+# ──────────────────────────────────────────────────────────
+# Para restaurar en la base real, reemplazá el paso
+# "Iniciar emulador" y "Correr restaurar.js" por:
+#
+#   - name: Correr restaurar.js (producción)
+#     run: node --experimental-vm-modules scripts/restaurar.js
+#     env:
+#       FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+#       BACKUP_DIR: ../juveniles-backup
+#       INPUT_FECHA:       ${{ inputs.fecha }}
+#       INPUT_CATEGORIA:   ${{ inputs.categoria }}
+#       INPUT_COLECCIONES: ${{ inputs.colecciones }}
+#       INPUT_MODO:        ${{ inputs.modo }}
+#
+# Nunca borres ese secreto del workflow de backup.
+# ──────────────────────────────────────────────────────────

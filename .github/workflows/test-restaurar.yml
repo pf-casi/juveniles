@@ -1,0 +1,136 @@
+name: Test restaurar.js (emulador)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/restaurar.js"
+      - ".github/workflows/test-restaurar.yml"
+
+jobs:
+  test:
+    name: Prueba restaurar en emulador Firestore
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Instalar firebase-tools
+        run: npm install -g firebase-tools@15
+
+      - name: Instalar firebase-admin
+        run: npm install firebase-admin
+        working-directory: scripts
+
+      - name: Crear backup de prueba
+        run: |
+          mkdir -p /tmp/backup-test/2026-01-01
+          # 3 sesiones (una de M17, una de PS)
+          cat > /tmp/backup-test/2026-01-01/sesiones.json << 'EOF'
+          [
+            {"id":"ses_m17_1","categoria":"M17","tipo":"campo","semana":1,"orden":1,"nombre":"Sesión M17","publicado":true,"origen":"importacion"},
+            {"id":"ses_ps_1","categoria":"PS","tipo":"campo","semana":1,"orden":1,"nombre":"Sesión PS","publicado":true,"origen":"importacion"},
+            {"id":"ses_m14_1","categoria":"M14","tipo":"campo","semana":1,"orden":1,"nombre":"Sesión M14","publicado":true,"origen":"importacion"}
+          ]
+          EOF
+          # 2 registros (SIN datos personales: email/nombre de prueba)
+          cat > /tmp/backup-test/2026-01-01/registros.json << 'EOF'
+          [
+            {"id":"ses_m17_1_aabbcc","sesionId":"ses_m17_1","categoria":"M17","tipo":"campo","semana":1,"orden":1,"nombre":"Test","apellido":"User","email":"test@test.com","ts":{"_seconds":1700000000,"_nanoseconds":0}},
+            {"id":"ses_ps_1_ddeeff","sesionId":"ses_ps_1","categoria":"PS","tipo":"campo","semana":1,"orden":1,"nombre":"Test","apellido":"User","email":"test@test.com","ts":{"_seconds":1700000001,"_nanoseconds":0}}
+          ]
+          EOF
+          # 1 semana
+          cat > /tmp/backup-test/2026-01-01/semanas.json << 'EOF'
+          [
+            {"id":"M17_1","categoria":"M17","n":1,"inicio":"2026-12-01"}
+          ]
+          EOF
+          # 1 tabla
+          cat > /tmp/backup-test/2026-01-01/tablas.json << 'EOF'
+          [
+            {"id":"M17","tipo":"campo","titulo":"Tabla test","columnas":["A","B"],"filas":[["1","2"]]}
+          ]
+          EOF
+
+      - name: Iniciar emulador Firestore
+        run: |
+          firebase emulators:start --only firestore \
+            --project test-restaurar &
+          for i in $(seq 1 30); do
+            curl -s http://localhost:8080 > /dev/null 2>&1 && break
+            sleep 2
+          done
+          curl -sf http://localhost:8080 || { echo "ERROR: emulador no arrancó"; exit 1; }
+
+      - name: "Paso 1: simular (emulador vacío → debe reportar docs nuevos)"
+        run: |
+          OUTPUT=$(node --experimental-vm-modules scripts/restaurar.js)
+          echo "$OUTPUT"
+          echo "$OUTPUT" | grep -q "SIMULAR: se restaurarían" || \
+            { echo "FALLO: se esperaba que hubiera docs nuevos para simular"; exit 1; }
+        env:
+          FIRESTORE_EMULATOR_HOST: localhost:8080
+          GCLOUD_PROJECT: test-restaurar
+          BACKUP_DIR: /tmp/backup-test
+          INPUT_FECHA: "2026-01-01"
+          INPUT_CATEGORIA: "todas"
+          INPUT_COLECCIONES: "sesiones,registros,semanas,tablas"
+          INPUT_MODO: "simular"
+
+      - name: "Paso 2: restaurar (escribe los docs en el emulador)"
+        run: |
+          OUTPUT=$(node --experimental-vm-modules scripts/restaurar.js)
+          echo "$OUTPUT"
+          echo "$OUTPUT" | grep -q "Restauración completa" || \
+            { echo "FALLO: se esperaba confirmación de restauración completa"; exit 1; }
+        env:
+          FIRESTORE_EMULATOR_HOST: localhost:8080
+          GCLOUD_PROJECT: test-restaurar
+          BACKUP_DIR: /tmp/backup-test
+          INPUT_FECHA: "2026-01-01"
+          INPUT_CATEGORIA: "todas"
+          INPUT_COLECCIONES: "sesiones,registros,semanas,tablas"
+          INPUT_MODO: "restaurar"
+
+      - name: "Paso 3: simular de nuevo (todos los docs ya están → 0 nuevos)"
+        run: |
+          OUTPUT=$(node --experimental-vm-modules scripts/restaurar.js)
+          echo "$OUTPUT"
+          echo "$OUTPUT" | grep "Nuevos (faltan en Firestore):" | grep -v ": 0" && \
+            { echo "FALLO: después de restaurar no deberían faltar docs"; exit 1; } || true
+          echo "OK: 0 docs nuevos después de restaurar"
+        env:
+          FIRESTORE_EMULATOR_HOST: localhost:8080
+          GCLOUD_PROJECT: test-restaurar
+          BACKUP_DIR: /tmp/backup-test
+          INPUT_FECHA: "2026-01-01"
+          INPUT_CATEGORIA: "todas"
+          INPUT_COLECCIONES: "sesiones,registros,semanas,tablas"
+          INPUT_MODO: "simular"
+
+      - name: "Paso 4: restaurar con filtro de categoría M17"
+        run: |
+          OUTPUT=$(node --experimental-vm-modules scripts/restaurar.js)
+          echo "$OUTPUT"
+          echo "$OUTPUT" | grep -q "Restauración completa" || \
+            { echo "FALLO: restaurar por categoría falló"; exit 1; }
+        env:
+          FIRESTORE_EMULATOR_HOST: localhost:8080
+          GCLOUD_PROJECT: test-restaurar
+          BACKUP_DIR: /tmp/backup-test
+          INPUT_FECHA: "2026-01-01"
+          INPUT_CATEGORIA: "M17"
+          INPUT_COLECCIONES: "sesiones,registros,semanas"
+          INPUT_MODO: "restaurar"
