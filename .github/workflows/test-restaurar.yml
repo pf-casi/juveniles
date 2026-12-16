@@ -73,9 +73,15 @@ print('Backup de prueba creado en', d)
 
       - name: "Paso 1: simular (emulador vacio - debe reportar docs nuevos)"
         run: |
-          OUTPUT=$(node scripts/restaurar.js 2>&1)
-          echo "$OUTPUT"
-          echo "$OUTPUT" | grep -q "SIMULAR: se restaurarian" || \
+          set +e
+          node scripts/restaurar.js > /tmp/out1.txt 2>&1
+          NODE_EXIT=$?
+          cat /tmp/out1.txt
+          if [ $NODE_EXIT -ne 0 ]; then
+            echo "ERROR: el script termino con exit $NODE_EXIT"
+            exit 1
+          fi
+          grep -q "SIMULAR: se restaurarian" /tmp/out1.txt || \
             { echo "FALLO: se esperaba que hubiera docs nuevos para simular"; exit 1; }
         env:
           FIRESTORE_EMULATOR_HOST: localhost:8080
@@ -88,9 +94,15 @@ print('Backup de prueba creado en', d)
 
       - name: "Paso 2: restaurar (escribe los docs en el emulador)"
         run: |
-          OUTPUT=$(node scripts/restaurar.js 2>&1)
-          echo "$OUTPUT"
-          echo "$OUTPUT" | grep -q "Restauracion completa" || \
+          set +e
+          node scripts/restaurar.js > /tmp/out2.txt 2>&1
+          NODE_EXIT=$?
+          cat /tmp/out2.txt
+          if [ $NODE_EXIT -ne 0 ]; then
+            echo "ERROR: el script termino con exit $NODE_EXIT"
+            exit 1
+          fi
+          grep -q "Restauracion completa" /tmp/out2.txt || \
             { echo "FALLO: se esperaba confirmacion de restauracion completa"; exit 1; }
         env:
           FIRESTORE_EMULATOR_HOST: localhost:8080
@@ -103,10 +115,15 @@ print('Backup de prueba creado en', d)
 
       - name: "Paso 3: simular de nuevo (todos ya estan - 0 nuevos)"
         run: |
-          OUTPUT=$(node scripts/restaurar.js 2>&1)
-          echo "$OUTPUT"
-          # Verificar que no haya ninguna coleccion con docs nuevos
-          if echo "$OUTPUT" | grep "Nuevos (faltan en Firestore):" | grep -v ": 0"; then
+          set +e
+          node scripts/restaurar.js > /tmp/out3.txt 2>&1
+          NODE_EXIT=$?
+          cat /tmp/out3.txt
+          if [ $NODE_EXIT -ne 0 ]; then
+            echo "ERROR: el script termino con exit $NODE_EXIT"
+            exit 1
+          fi
+          if grep "Nuevos (faltan en Firestore):" /tmp/out3.txt | grep -v ": 0"; then
             echo "FALLO: despues de restaurar no deberian faltar docs"
             exit 1
           fi
@@ -122,9 +139,15 @@ print('Backup de prueba creado en', d)
 
       - name: "Paso 4: restaurar con filtro de categoria M17"
         run: |
-          OUTPUT=$(node scripts/restaurar.js 2>&1)
-          echo "$OUTPUT"
-          echo "$OUTPUT" | grep -q "Restauracion completa" || \
+          set +e
+          node scripts/restaurar.js > /tmp/out4.txt 2>&1
+          NODE_EXIT=$?
+          cat /tmp/out4.txt
+          if [ $NODE_EXIT -ne 0 ]; then
+            echo "ERROR: el script termino con exit $NODE_EXIT"
+            exit 1
+          fi
+          grep -q "Restauracion completa" /tmp/out4.txt || \
             { echo "FALLO: restaurar por categoria fallo"; exit 1; }
         env:
           FIRESTORE_EMULATOR_HOST: localhost:8080
