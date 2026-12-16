@@ -24,6 +24,8 @@ const db = admin.firestore();
 db.settings({ ignoreUndefinedProperties: true });
 
 // ── Parámetros ────────────────────────────────────────────
+const TODAS_CATS = ["M12","M13","M14","M15","M16","M17","M19","PS"];
+
 const cat  = (process.env.INPUT_CATEGORIA || "").trim();
 const tipo = (process.env.INPUT_TIPO      || "").trim() === "gym" ? "gym" : "campo";
 const modo = (process.env.INPUT_MODO      || "solo-lo-nuevo").trim();
@@ -41,14 +43,21 @@ async function crearTemporadaSiNoExiste() {
   if (!snap.exists) {
     await ref.set({
       nombre: "Postemporada 2027",
-      categorias: ["M12","M13","M14","M15","M16","M17","M19"],
+      categorias: TODAS_CATS,
       inicio: "2026-12-14",
       fin: "2027-01-31",
       finPorCategoria: { "M12": "2027-02-14", "M13": "2027-02-14" }
     });
     console.log("config/temporada creado.");
   } else {
-    console.log("config/temporada ya existe, fin y finPorCategoria no se modifican.");
+    // Solo agregar PS a categorias si no está, sin tocar nada más
+    const cats = snap.data().categorias || [];
+    if (!cats.includes("PS")) {
+      await ref.update({ categorias: [...cats, "PS"] });
+      console.log("config/temporada: PS agregado a categorias.");
+    } else {
+      console.log("config/temporada ya existe, no se modifica.");
+    }
   }
 }
 
@@ -72,7 +81,7 @@ async function importarCatTipo() {
   const mapaExist = {};
   existSnap.docs.forEach(d => {
     const s = d.data();
-    mapaExist[`${s.semana}_${s.orden}`] = { id: d.id, publicado: s.publicado, eliminado: s.eliminado };
+    mapaExist[`${s.semana}_${s.orden}`] = { id: d.id, publicado: s.publicado, eliminado: s.eliminado, borrador: !!s.borrador };
   });
 
   const ahora = admin.firestore.FieldValue.serverTimestamp();
@@ -127,8 +136,8 @@ async function importarCatTipo() {
       } else if (soloNuevo) {
         sinTocar++;
       } else {
-        // actualizar-contenido: saltar si es borrador (publicado=false, no eliminada)
-        if (exist.publicado === false && !exist.eliminado) {
+        // actualizar-contenido: saltar si es borrador sin publicar o si tiene campo "borrador"
+        if ((exist.publicado === false && !exist.eliminado) || exist.borrador) {
           avisos.push(`  AVISO sem ${semana.n} orden ${ses.orden} (id=${exist.id}): tiene borrador → no tocada.`);
           sinTocar++; continue;
         }

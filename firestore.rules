@@ -38,15 +38,18 @@ service cloud.firestore {
     }
     match /config/estado {
       allow read: if activo();
-      // Solo se puede escribir ultimoCambio con serverTimestamp
       allow update: if activo()
         && request.resource.data.keys().hasOnly(['ultimoCambio'])
         && request.resource.data.ultimoCambio == request.time;
       allow create: if esAdmin();
     }
+    // Lista de rutinas de PS gym (Parte 2)
+    match /config/rutinas_PS {
+      allow read: if activo();
+      allow write: if esAdmin();
+    }
 
     // ── semanas ───────────────────────────────────────────────
-    // ID formato: CAT_n (ej: M17_1)
     match /semanas/{semId} {
       allow read:  if tieneCat(resource.data.categoria);
       allow write: if tieneCat(request.resource.data.categoria);
@@ -60,20 +63,12 @@ service cloud.firestore {
 
     // ── sesiones ──────────────────────────────────────────────
     match /sesiones/{sesId} {
-      // Lectura: admin o PF que tenga la categoría
       allow read: if tieneCat(resource.data.categoria);
-
-      // Creación: la categoría nueva tiene que estar en las del PF
       allow create: if tieneCat(request.resource.data.categoria);
-
-      // Actualización: mismo control, además un PF no puede mover a categoría ajena
       allow update: if tieneCat(resource.data.categoria)
         && tieneCat(request.resource.data.categoria);
-
-      // Borrado físico solo el admin
       allow delete: if esAdmin();
 
-      // ── versiones (sub-colección) ──────────────────────────
       match /versiones/{verId} {
         allow read:  if tieneCat(get(/databases/$(database)/documents/sesiones/$(sesId)).data.categoria);
         allow create: if tieneCat(get(/databases/$(database)/documents/sesiones/$(sesId)).data.categoria);
@@ -83,38 +78,56 @@ service cloud.firestore {
 
     // ── registros ─────────────────────────────────────────────
     // ID: {sesionId}_{hashEmail}
+    // PS gym: lleva campo "rutina" (obligatorio); resto: no permitido
     match /registros/{regId} {
-      // Escritura con o sin login, con validación estricta
-      allow create: if
-        request.resource.data.keys().hasAll(['categoria','tipo','semana','sesionId','orden','nombre','apellido','email','ts'])
-        && request.resource.data.keys().hasOnly(['categoria','tipo','semana','sesionId','orden','nombre','apellido','email','ts'])
-        && request.resource.data.categoria in ['M12','M13','M14','M15','M16','M17','M19']
-        && request.resource.data.tipo in ['campo','gym']
-        && request.resource.data.semana is int
-        && request.resource.data.semana >= 1
-        && request.resource.data.semana <= 52
-        && request.resource.data.sesionId is string
-        && request.resource.data.sesionId.size() <= 128
-        && request.resource.data.orden is int
-        && request.resource.data.orden >= 1
-        && request.resource.data.orden <= 20
-        && request.resource.data.nombre is string
-        && request.resource.data.nombre.size() >= 1
-        && request.resource.data.nombre.size() <= 60
-        && request.resource.data.apellido is string
-        && request.resource.data.apellido.size() >= 1
-        && request.resource.data.apellido.size() <= 60
-        && request.resource.data.email is string
-        && request.resource.data.email.size() >= 5
-        && request.resource.data.email.size() <= 100
-        && request.resource.data.email.matches('.*@.*\\..*')
-        && request.resource.data.ts == request.time;
+      allow create: if validarRegistro(request.resource.data);
 
-      // Sin update ni delete público
       allow update, delete: if false;
 
-      // Solo lectura para admin y PF de esa categoría
       allow read: if tieneCat(resource.data.categoria);
     }
   }
+}
+
+function validarRegistro(d) {
+  // Campos base siempre requeridos
+  let baseOk =
+    d.categoria is string
+    && d.categoria in ['M12','M13','M14','M15','M16','M17','M19','PS']
+    && d.tipo in ['campo','gym']
+    && d.semana is int
+    && d.semana >= 1
+    && d.semana <= 52
+    && d.sesionId is string
+    && d.sesionId.size() <= 128
+    && d.orden is int
+    && d.orden >= 1
+    && d.orden <= 20
+    && d.nombre is string
+    && d.nombre.size() >= 1
+    && d.nombre.size() <= 60
+    && d.apellido is string
+    && d.apellido.size() >= 1
+    && d.apellido.size() <= 60
+    && d.email is string
+    && d.email.size() >= 5
+    && d.email.size() <= 100
+    && d.email.matches('.*@.*\\..*')
+    && d.ts == request.time;
+
+  // PS gym: "rutina" es obligatorio y solo se permite aquí
+  let esPS_gym = d.categoria == 'PS' && d.tipo == 'gym';
+
+  let camposOk = esPS_gym
+    // PS gym: campos base + rutina, nada más
+    ? d.keys().hasAll(['categoria','tipo','semana','sesionId','orden','nombre','apellido','email','ts','rutina'])
+      && d.keys().hasOnly(['categoria','tipo','semana','sesionId','orden','nombre','apellido','email','ts','rutina'])
+      && d.rutina is string
+      && d.rutina.size() >= 1
+      && d.rutina.size() <= 60
+    // Todo lo demás: solo campos base, sin "rutina"
+    : d.keys().hasAll(['categoria','tipo','semana','sesionId','orden','nombre','apellido','email','ts'])
+      && d.keys().hasOnly(['categoria','tipo','semana','sesionId','orden','nombre','apellido','email','ts']);
+
+  return baseOk && camposOk;
 }

@@ -19,7 +19,7 @@ admin.initializeApp({ credential: admin.credential.cert(svc) });
 const db = admin.firestore();
 db.settings({ ignoreUndefinedProperties: true });
 
-const CATS = ["M12","M13","M14","M15","M16","M17","M19"];
+const CATS = ["M12","M13","M14","M15","M16","M17","M19","PS"];
 const DATA_DIR = "data";
 
 // ── Leer config/estado para saber si hubo cambios ────────

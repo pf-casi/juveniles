@@ -189,7 +189,9 @@ var st = {
   err: "",
 };
 
-var CATS_TODAS = ["M12","M13","M14","M15","M16","M17","M19"];
+var CATS_TODAS = ["M12","M13","M14","M15","M16","M17","M19","PS"];
+var CAT_NOMBRE = { PS: "Plantel Superior" };
+function catLabel(c){ return CAT_NOMBRE[c]||c; }
 var SUGS_CAMPO = ["ENTRADA EN CALOR","PARTE PRINCIPAL","VUELTA A LA CALMA"];
 var SUGS_GYM   = ["ENTRADA EN CALOR","BLOQUE A","BLOQUE B","BLOQUE C","BLOQUE D","VUELTA A LA CALMA"];
 
@@ -266,16 +268,16 @@ function vistaHdr(){
   var cats = esAdmin ? CATS_TODAS : (st.usuario ? st.usuario.categorias : []);
   var chipCat = "";
   if(cats.length <= 1){
-    chipCat = '<span class="chip-cat solo">'+esc(st.cat||"")+'</span>';
+    chipCat = '<span class="chip-cat solo">'+esc(catLabel(st.cat||""))+'</span>';
   } else if(cats.length > 2 || esAdmin){
     // Admin o PF con 3+ cats: select desplegable
     chipCat = '<select class="chip-cat" id="sel-cat">'+
-      cats.map(c=>'<option value="'+c+'"'+(st.cat===c?" selected":"")+'>'+c+'</option>').join("")+
+      cats.map(c=>'<option value="'+c+'"'+(st.cat===c?" selected":"")+'>'+catLabel(c)+'</option>').join("")+
     '</select>';
   } else {
     // PF con exactamente 2 cats: botón que alterna
     var otra = cats.find(c=>c!==st.cat)||cats[0];
-    chipCat = '<button class="chip-cat" data-alt-cat="'+esc(otra)+'">'+esc(st.cat||"")+' ▾</button>';
+    chipCat = '<button class="chip-cat" data-alt-cat="'+esc(otra)+'">'+esc(catLabel(st.cat||""))+' ▾</button>';
   }
   return '<div class="hdr">'+
     '<img src="assets/logo-casi-header.png" alt="">'+
@@ -320,11 +322,13 @@ function vistaLogin(){
 
 // ── TAB BAR ───────────────────────────────────────────────
 function tabBar(){
-  var r=st.vista==="rutinas",s=st.vista==="seguimiento",t=st.vista==="tablas";
+  var r=st.vista==="rutinas",s=st.vista==="seguimiento";
   var tipoCampo = st.tipo==="campo";
+  // PS gym se habilita en Parte 2
+  var mostrarGym = st.cat !== "PS";
   return '<div class="tab-bar">'+
     '<button class="'+(r&&tipoCampo?"on":"")+'" data-tab="campo">'+ICON_RUN+'<span>Campo</span></button>'+
-    '<button class="'+(r&&!tipoCampo?"on":"")+'" data-tab="gym">'+ICON_GYM+'<span>Gimnasio</span></button>'+
+    (mostrarGym ? '<button class="'+(r&&!tipoCampo?"on":"")+'" data-tab="gym">'+ICON_GYM+'<span>Gimnasio</span></button>' : '')+
     '<button class="'+(s?"on":"")+'" data-tab="seguimiento">'+ICON_SEG+'<span>Seguimiento</span></button>'+
   '</div>';
 }
@@ -1706,7 +1710,9 @@ function onClickApp(ev){
   // Tab bar
   if(d.tab){
     if(d.tab==="seguimiento"){ st.vista="seguimiento"; st.panel=null; stSeg.registros=[]; stSeg.sesiones=[]; cargarDatosSeg(); return; }
-    st.vista="rutinas"; st.tipo=d.tab; st.panel=null; cargarSesiones().then(render); return;
+    // PS gym se habilita en Parte 2
+    var tipoSel = (d.tab==="gym" && st.cat==="PS") ? "campo" : d.tab;
+    st.vista="rutinas"; st.tipo=tipoSel; st.panel=null; cargarSesiones().then(render); return;
   }
 
   // Semana
