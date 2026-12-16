@@ -1,6 +1,6 @@
 {
   "categoria": "M15",
-  "actualizado": "2026-12-15T18:41:15.760Z",
+  "actualizado": "2026-12-16T03:02:19.221Z",
   "tablas": [],
   "semanas": [
     {
@@ -73,7 +73,278 @@
           ]
         }
       ],
-      "gym": []
+      "gym": [
+        {
+          "id": "rt6YbIA09rayZDZfqlBO",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Oso + levanto brazo",
+                  "dosis": "8+8 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Situp c/ piernas estiradas",
+                  "dosis": "10 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Plancha lat + rot",
+                  "dosis": "1-2KG/8+8 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada C3 + sentadilla adelante",
+                  "dosis": "3+3 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Dominadas",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press hombro arrodillado",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Estocada atras",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto cajon",
+                  "dosis": "5 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s1R3jr8gskD4gXFtRdXt",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla adelante",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo banco 45",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "FFBB",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Tiron + cargada C3",
+                  "dosis": "1+1-4 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto longitud",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Plancha baja",
+                  "dosis": "45″ × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "11xVoKTqcrVejalneLkS",
+          "orden": 3,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Bicho muerto c/ fb",
+                  "dosis": "8+8 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Twists c/ disco",
+                  "dosis": "8+8 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Plancha alta",
+                  "dosis": "40″ × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Tiron + cargada P3",
+                  "dosis": "1+1-4 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Pecho plano",
+                  "dosis": "10 × 2 8 × 2",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Isquios c/ fb",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Remo pendlay",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Bulgaras",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hXpU2HGV4IdLa4YlOZLn",
+          "orden": 4,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo en plancha",
+                  "dosis": "6+6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto cajon",
+                  "dosis": "5 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Tiron + cargada P3",
+                  "dosis": "1+1-3 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press plano c/ mancuernas",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Twists c/ disco",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "n": 2,
@@ -145,7 +416,173 @@
           ]
         }
       ],
-      "gym": []
+      "gym": [
+        {
+          "id": "L9hTxo9eEGLnmNBmyLQ1",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Oso + levanto brazo",
+                  "dosis": "8+8 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Situp c/ piernas estiradas",
+                  "dosis": "10 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Plancha lat + rot",
+                  "dosis": "1-2KG/8+8 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada C3 + sentadilla adelante",
+                  "dosis": "3+3 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Dominadas",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press hombro arrodillado",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Estocada atras",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto cajon",
+                  "dosis": "5 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "BbDdMqU7BcS6KVB1DRyq",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Pecho plano",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Bulgaras",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Remo invertido",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Peso muerto B stance",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Plancha lat",
+                  "dosis": "20″+20″ × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep + hombros",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Situps",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phjXR0JK7ekQTM2KMkPo",
+          "orden": 3,
+          "nombre": "",
+          "libre": true,
+          "motivo": "Libre",
+          "bloques": []
+        },
+        {
+          "id": "xDkbEB7bRnrCGMDvhGsu",
+          "orden": 4,
+          "nombre": "",
+          "libre": true,
+          "motivo": "Libre",
+          "bloques": []
+        }
+      ]
     },
     {
       "n": 3,
@@ -217,7 +654,173 @@
           ]
         }
       ],
-      "gym": []
+      "gym": [
+        {
+          "id": "bDbxSTyxe1NeIwAPgwvW",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Oso + levanto brazo",
+                  "dosis": "8+8 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Situp c/ piernas estiradas",
+                  "dosis": "10 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Plancha lat + rot",
+                  "dosis": "1-2KG/8+8 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada C3 + sentadilla adelante",
+                  "dosis": "3+3 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Dominadas",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press hombro arrodillado",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Estocada atras",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Salto cajon",
+                  "dosis": "5 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rPwNspML2S7h6MUIdFB2",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Pecho plano",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Bulgaras",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Remo invertido",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Peso muerto B stance",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Plancha lat",
+                  "dosis": "20″+20″ × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep + hombros",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Situps",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "qD9i2JDPQu3uOH1lEjL3",
+          "orden": 3,
+          "nombre": "",
+          "libre": true,
+          "motivo": "Libre",
+          "bloques": []
+        },
+        {
+          "id": "3mcnNarBJDLUhNKxKcT9",
+          "orden": 4,
+          "nombre": "",
+          "libre": true,
+          "motivo": "Libre",
+          "bloques": []
+        }
+      ]
     },
     {
       "n": 4,
