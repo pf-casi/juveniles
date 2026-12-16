@@ -2,10 +2,11 @@
 // data/*.json e index.html son siempre network-first (nunca cacheados)
 // para que los chicos vean las rutinas actualizadas.
 
-const CACHE = "casi-static-v14";
+const CACHE = "casi-static-v15";
 const STATIC = [
+  "./index.html",
   "./cargar.html",
-  "./assets/app.css?v=14",
+  "./assets/app.css?v=15",
   "./assets/firebase.js",
   "./assets/render.js",
   "./assets/logo-casi.png",
@@ -34,7 +35,10 @@ self.addEventListener("install", ev => {
   ev.waitUntil(
     caches.open(CACHE).then(c =>
       Promise.all(
-        STATIC.map(url => c.put(url, fetch(new Request(url, { cache: "reload" })).then(r => r)))
+        STATIC.map(url => fetch(new Request(url, { cache: "reload" })).then(res => {
+          if (!res.ok) throw new Error("No se pudo guardar " + url);
+          return c.put(url, res);
+        }))
       )
     ).then(() => self.skipWaiting())
   );
@@ -54,13 +58,17 @@ self.addEventListener("fetch", ev => {
   // Network-only para datos y página principal
   if (esNetworkOnly(ev.request.url)) {
     ev.respondWith(
-      fetch(new Request(ev.request, { cache: "no-cache" })).catch(() =>
-        ev.request.url.includes("index.html") || new URL(ev.request.url).pathname.endsWith("/")
-          ? caches.match("./index.html")
-          : ev.request.url.includes("cargar.html")
-            ? caches.match("./cargar.html")
-            : Response.error()
-      )
+      fetch(new Request(ev.request.url, { cache: "no-cache" })).then(res => {
+        if (res.ok && !ev.request.url.includes("/data/")) {
+          const clone = res.clone();
+          const clave = ev.request.url.includes("cargar.html") ? "./cargar.html" : "./index.html";
+          ev.waitUntil(caches.open(CACHE).then(c => c.put(clave, clone)));
+        }
+        return res;
+      }).catch(() => {
+        if (ev.request.url.includes("/data/")) return Response.error();
+        return caches.match(ev.request.url.includes("cargar.html") ? "./cargar.html" : "./index.html");
+      })
     );
     return;
   }
