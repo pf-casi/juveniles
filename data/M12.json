@@ -1,6 +1,6 @@
 {
   "categoria": "M12",
-  "actualizado": "2026-12-16T17:55:58.208Z",
+  "actualizado": "2026-12-16T18:04:28.469Z",
   "tablas": [],
   "semanas": [
     {
@@ -15,7 +15,7 @@
         {
           "id": "TuVCTe2ICF9IU71SWn0F",
           "orden": 1,
-          "nombre": "",
+          "nombre": "Trote",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 3 pasadas de 3′",
@@ -48,7 +48,7 @@
         {
           "id": "wNXgwJuR1w76bRqkgK4J",
           "orden": 2,
-          "nombre": "",
+          "nombre": "Pasadas + Trote continuo",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 5 pasadas de 20″",
@@ -73,9 +73,14 @@
                   "dosis": "entre pasada 1min / entre bloque 3min",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "5min trote suave",
                   "nota": "",
                   "video": ""
@@ -99,7 +104,7 @@
         {
           "id": "MNScYVq8HccCFjr8rOJm",
           "orden": 1,
-          "nombre": "",
+          "nombre": "Trote",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 4 pasadas de 3′",
@@ -132,7 +137,7 @@
         {
           "id": "3L1PsUMkNyJxeFuiPF9v",
           "orden": 2,
-          "nombre": "",
+          "nombre": "Pasadas + Trote continuo",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 6 pasadas de 20″",
@@ -157,9 +162,14 @@
                   "dosis": "entre pasada 1min / entre bloque 3min",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "5min trote suave",
                   "nota": "",
                   "video": ""
@@ -183,7 +193,7 @@
         {
           "id": "e4PApBNOfPp3BkuYE8NK",
           "orden": 1,
-          "nombre": "",
+          "nombre": "Trote",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 4 pasadas de 3′",
@@ -216,7 +226,7 @@
         {
           "id": "YjfRIJyijssEN9mvRRae",
           "orden": 2,
-          "nombre": "",
+          "nombre": "Pasadas + Trote continuo",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 7 pasadas de 20″",
@@ -241,9 +251,14 @@
                   "dosis": "entre pasada 1min / entre bloque 3min",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "5min trote suave",
                   "nota": "",
                   "video": ""
@@ -267,7 +282,7 @@
         {
           "id": "kOQqp7OkdFvqdynGK4BT",
           "orden": 1,
-          "nombre": "",
+          "nombre": "Trote",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 5 pasadas de 3′",
@@ -300,7 +315,7 @@
         {
           "id": "s2iloqz5T01bAdhSBgVn",
           "orden": 2,
-          "nombre": "",
+          "nombre": "Pasadas + Trote continuo",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 7 pasadas de 20″",
@@ -325,9 +340,14 @@
                   "dosis": "entre pasada 1min / entre bloque 3min",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "6min trote suave",
                   "nota": "",
                   "video": ""
@@ -351,7 +371,7 @@
         {
           "id": "18tr6eZ21Aqli0KPn7Ok",
           "orden": 1,
-          "nombre": "",
+          "nombre": "Trote",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 4 pasadas de 3′30″",
@@ -384,7 +404,7 @@
         {
           "id": "4pEgFVv4X5wJSD12UiNT",
           "orden": 2,
-          "nombre": "",
+          "nombre": "Pasadas + Trote continuo",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 8 pasadas de 20″",
@@ -409,9 +429,14 @@
                   "dosis": "entre pasada 1min / entre bloque 3min",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "6min trote suave",
                   "nota": "",
                   "video": ""
@@ -435,7 +460,7 @@
         {
           "id": "AWZwVBQImPEBg4cL7wdv",
           "orden": 1,
-          "nombre": "",
+          "nombre": "Trote",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 5 pasadas de 3′30″",
@@ -468,7 +493,7 @@
         {
           "id": "4jU25M4jDZCi1EPtgpTw",
           "orden": 2,
-          "nombre": "",
+          "nombre": "Pasadas + Trote continuo",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 6 pasadas de 22″",
@@ -493,9 +518,14 @@
                   "dosis": "entre pasada 1min / entre bloque 3min",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "6min trote suave",
                   "nota": "",
                   "video": ""
@@ -519,7 +549,7 @@
         {
           "id": "GqVNOqZd13CTzQQmUYpZ",
           "orden": 1,
-          "nombre": "",
+          "nombre": "Trote",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 4 pasadas de 4′",
@@ -552,7 +582,7 @@
         {
           "id": "a3kLNRySc1e4cDZSnP4o",
           "orden": 2,
-          "nombre": "",
+          "nombre": "Pasadas + Trote continuo",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 7 pasadas de 22″",
@@ -577,9 +607,14 @@
                   "dosis": "entre pasada 1min / entre bloque 3min",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "7min trote suave",
                   "nota": "",
                   "video": ""
@@ -603,7 +638,7 @@
         {
           "id": "FXB33kgxPB6lel81dbod",
           "orden": 1,
-          "nombre": "",
+          "nombre": "Trote",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 5 pasadas de 4′",
@@ -636,7 +671,7 @@
         {
           "id": "fnTxwUm9qmKEcSHXsIlZ",
           "orden": 2,
-          "nombre": "",
+          "nombre": "Pasadas + Trote continuo",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 8 pasadas de 22″",
@@ -661,9 +696,14 @@
                   "dosis": "entre pasada 1min / entre bloque 3min",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "7min trote suave",
                   "nota": "",
                   "video": ""
@@ -687,7 +727,7 @@
         {
           "id": "bMySt2jgHlxAqs0nSPCc",
           "orden": 1,
-          "nombre": "",
+          "nombre": "Trote",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 4 pasadas de 4′30″",
@@ -720,7 +760,7 @@
         {
           "id": "drOPd20DHv0wcf0fmkyE",
           "orden": 2,
-          "nombre": "",
+          "nombre": "Pasadas + Trote continuo",
           "libre": false,
           "motivo": "",
           "resumen": "3 bloques de 6 pasadas de 20″",
@@ -745,9 +785,14 @@
                   "dosis": "entre pasada 1min / entre bloque 3min",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "8min trote suave",
                   "nota": "",
                   "video": ""

@@ -1,6 +1,6 @@
 {
   "categoria": "M13",
-  "actualizado": "2026-12-16T17:55:58.208Z",
+  "actualizado": "2026-12-16T18:04:28.469Z",
   "horarioGym": "Horarios de gimnasio a confirmar. Para hacer tienen que estar con profesor a cargo",
   "tablas": [],
   "semanas": [
@@ -16,7 +16,7 @@
         {
           "id": "XuY4Ck0zaEEW8BUZckd9",
           "orden": 1,
-          "nombre": "",
+          "nombre": "Trote",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 3 pasadas de 3′",
@@ -49,7 +49,7 @@
         {
           "id": "ZXp9Wdfb6EPNu9US32u7",
           "orden": 2,
-          "nombre": "",
+          "nombre": "Pasadas + Trote continuo",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 6 pasadas de 20″",
@@ -74,9 +74,14 @@
                   "dosis": "entre pasada 1min / entre bloque 3min",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "5min trote suave",
                   "nota": "",
                   "video": ""
@@ -88,7 +93,7 @@
         {
           "id": "aH5LtGiqbw6VA0WjVXey",
           "orden": 3,
-          "nombre": "",
+          "nombre": "Velocidad + Trote variable",
           "libre": false,
           "motivo": "",
           "resumen": "8 aceleraciones de 30m",
@@ -113,11 +118,16 @@
                   "dosis": "vuelve caminando / descansa 30″",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "Fartlek: 5 rep de 30″ ritmo 3/4 x 1′ suave",
-                  "nota": "Fartlek es correr alternando rápido con despacio.",
+                  "nota": "Correr rápido alternando con despacio.",
                   "video": ""
                 }
               ]
@@ -139,7 +149,7 @@
         {
           "id": "K1KQd0b3iRwgLWlwIw3x",
           "orden": 1,
-          "nombre": "",
+          "nombre": "Trote",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 4 pasadas de 3′",
@@ -172,7 +182,7 @@
         {
           "id": "oHr46VDiKOJoq4hgJs6P",
           "orden": 2,
-          "nombre": "",
+          "nombre": "Pasadas + Trote continuo",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 7 pasadas de 20″",
@@ -197,9 +207,14 @@
                   "dosis": "entre pasada 1min / entre bloque 3min",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "5min trote suave",
                   "nota": "",
                   "video": ""
@@ -211,7 +226,7 @@
         {
           "id": "ojEFNlzcky9vUgI3vDpq",
           "orden": 3,
-          "nombre": "",
+          "nombre": "Velocidad + Trote variable",
           "libre": false,
           "motivo": "",
           "resumen": "9 aceleraciones de 30m",
@@ -236,11 +251,16 @@
                   "dosis": "vuelve caminando / descansa 30″",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "Fartlek: 5 rep de 30″ ritmo 3/4 x 1′ suave",
-                  "nota": "Fartlek es correr alternando rápido con despacio.",
+                  "nota": "Correr rápido alternando con despacio.",
                   "video": ""
                 }
               ]
@@ -262,7 +282,7 @@
         {
           "id": "vPrhmVDTttovXTftBK3V",
           "orden": 1,
-          "nombre": "",
+          "nombre": "Trote",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 5 pasadas de 3′",
@@ -295,7 +315,7 @@
         {
           "id": "bQDvra3q3311sf57mp95",
           "orden": 2,
-          "nombre": "",
+          "nombre": "Pasadas + Trote continuo",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 8 pasadas de 20″",
@@ -320,9 +340,14 @@
                   "dosis": "entre pasada 1min / entre bloque 3min",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "5min trote suave",
                   "nota": "",
                   "video": ""
@@ -334,7 +359,7 @@
         {
           "id": "ydbE8apSkJiltHrHCQpM",
           "orden": 3,
-          "nombre": "",
+          "nombre": "Velocidad + Trote variable",
           "libre": false,
           "motivo": "",
           "resumen": "10 aceleraciones de 30m",
@@ -359,11 +384,16 @@
                   "dosis": "vuelve caminando / descansa 30″",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "Fartlek: 6 rep de 30″ ritmo 3/4 x 1′ suave",
-                  "nota": "Fartlek es correr alternando rápido con despacio.",
+                  "nota": "Correr rápido alternando con despacio.",
                   "video": ""
                 }
               ]
@@ -385,7 +415,7 @@
         {
           "id": "qSjXGYNtu0XEQt33CkO3",
           "orden": 1,
-          "nombre": "",
+          "nombre": "Trote",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 4 pasadas de 3′30″",
@@ -418,7 +448,7 @@
         {
           "id": "dE0gNMIBc25UuFHb2rhW",
           "orden": 2,
-          "nombre": "",
+          "nombre": "Pasadas + Trote continuo",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 6 pasadas de 22″",
@@ -443,9 +473,14 @@
                   "dosis": "entre pasada 1min / entre bloque 3min",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "5min trote suave",
                   "nota": "",
                   "video": ""
@@ -457,7 +492,7 @@
         {
           "id": "GRsT6SmmKEKdCMc8KK87",
           "orden": 3,
-          "nombre": "",
+          "nombre": "Velocidad + Trote variable",
           "libre": false,
           "motivo": "",
           "resumen": "8 aceleraciones de 35m",
@@ -482,11 +517,16 @@
                   "dosis": "vuelve caminando / descansa 30″",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "Fartlek: 6 rep de 35″ ritmo 3/4 x 1′ suave",
-                  "nota": "Fartlek es correr alternando rápido con despacio.",
+                  "nota": "Correr rápido alternando con despacio.",
                   "video": ""
                 }
               ]
@@ -508,7 +548,7 @@
         {
           "id": "7izAIU4V4OgrQlhVCnRO",
           "orden": 1,
-          "nombre": "",
+          "nombre": "Trote",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 5 pasadas de 3′30″",
@@ -541,7 +581,7 @@
         {
           "id": "ztIal7VxrjXPCIEX9O0e",
           "orden": 2,
-          "nombre": "",
+          "nombre": "Pasadas + Trote continuo",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 7 pasadas de 22″",
@@ -566,9 +606,14 @@
                   "dosis": "entre pasada 1min / entre bloque 3min",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "5min trote suave",
                   "nota": "",
                   "video": ""
@@ -580,7 +625,7 @@
         {
           "id": "xXvQYsdusXlIrtdCIFpK",
           "orden": 3,
-          "nombre": "",
+          "nombre": "Velocidad + Trote variable",
           "libre": false,
           "motivo": "",
           "resumen": "9 aceleraciones de 35m",
@@ -605,11 +650,16 @@
                   "dosis": "vuelve caminando / descansa 30″",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "Fartlek: 7 rep de 35″ ritmo 3/4 x 1′ suave",
-                  "nota": "Fartlek es correr alternando rápido con despacio.",
+                  "nota": "Correr rápido alternando con despacio.",
                   "video": ""
                 }
               ]
@@ -631,7 +681,7 @@
         {
           "id": "sXuYFpx7FRoxm9HFkW3M",
           "orden": 1,
-          "nombre": "",
+          "nombre": "Trote",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 4 pasadas de 4′",
@@ -664,7 +714,7 @@
         {
           "id": "b9NXrTTBqc6FRkQql8ul",
           "orden": 2,
-          "nombre": "",
+          "nombre": "Pasadas + Trote continuo",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 8 pasadas de 22″",
@@ -689,9 +739,14 @@
                   "dosis": "entre pasada 1min / entre bloque 3min",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "5min trote suave",
                   "nota": "",
                   "video": ""
@@ -703,7 +758,7 @@
         {
           "id": "WCgfx7PQz1Spz91pBtNi",
           "orden": 3,
-          "nombre": "",
+          "nombre": "Velocidad + Trote variable",
           "libre": false,
           "motivo": "",
           "resumen": "10 aceleraciones de 35m",
@@ -728,11 +783,16 @@
                   "dosis": "vuelve caminando / descansa 30″",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "Fartlek: 6 rep de 40″ ritmo 3/4 x 1′ suave",
-                  "nota": "Fartlek es correr alternando rápido con despacio.",
+                  "nota": "Correr rápido alternando con despacio.",
                   "video": ""
                 }
               ]
@@ -754,7 +814,7 @@
         {
           "id": "BKrfvb7qcRn6gbKLOjmB",
           "orden": 1,
-          "nombre": "",
+          "nombre": "Trote",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 5 pasadas de 4′",
@@ -787,7 +847,7 @@
         {
           "id": "sdLXJPKomvODCYxkoVK3",
           "orden": 2,
-          "nombre": "",
+          "nombre": "Pasadas + Trote continuo",
           "libre": false,
           "motivo": "",
           "resumen": "3 bloques de 6 pasadas de 20″",
@@ -812,9 +872,14 @@
                   "dosis": "entre pasada 1min / entre bloque 3min",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "5min trote suave",
                   "nota": "",
                   "video": ""
@@ -826,7 +891,7 @@
         {
           "id": "1GIzzco5hRznnQ5wIYde",
           "orden": 3,
-          "nombre": "",
+          "nombre": "Velocidad + Trote variable",
           "libre": false,
           "motivo": "",
           "resumen": "10 aceleraciones de 40m",
@@ -851,11 +916,16 @@
                   "dosis": "vuelve caminando / descansa 30″",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "Fartlek: 7 rep de 40″ ritmo 3/4 x 1′ suave",
-                  "nota": "Fartlek es correr alternando rápido con despacio.",
+                  "nota": "Correr rápido alternando con despacio.",
                   "video": ""
                 }
               ]
@@ -877,7 +947,7 @@
         {
           "id": "yD6ybUMYDLVjuus0KM7d",
           "orden": 1,
-          "nombre": "",
+          "nombre": "Trote",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 4 pasadas de 4′30″",
@@ -910,7 +980,7 @@
         {
           "id": "lZDO4RVBlEfg5b15we46",
           "orden": 2,
-          "nombre": "",
+          "nombre": "Pasadas + Trote continuo",
           "libre": false,
           "motivo": "",
           "resumen": "3 bloques de 7 pasadas de 20″",
@@ -935,9 +1005,14 @@
                   "dosis": "entre pasada 1min / entre bloque 3min",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "5min trote suave",
                   "nota": "",
                   "video": ""
@@ -949,7 +1024,7 @@
         {
           "id": "QQoDjRFUElpiGNvlPpbm",
           "orden": 3,
-          "nombre": "",
+          "nombre": "Velocidad + Trote variable",
           "libre": false,
           "motivo": "",
           "resumen": "11 aceleraciones de 40m",
@@ -974,11 +1049,16 @@
                   "dosis": "vuelve caminando / descansa 30″",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "Fartlek: 8 rep de 35″ ritmo 3/4 x 45″ suave",
-                  "nota": "Fartlek es correr alternando rápido con despacio.",
+                  "nota": "Correr rápido alternando con despacio.",
                   "video": ""
                 }
               ]
@@ -1000,7 +1080,7 @@
         {
           "id": "zcRJ3TDJ4hfFTcTxnyOJ",
           "orden": 1,
-          "nombre": "",
+          "nombre": "Trote",
           "libre": false,
           "motivo": "",
           "resumen": "2 bloques de 4 pasadas de 5′",
@@ -1033,7 +1113,7 @@
         {
           "id": "K7aTnbYUrErt6RKjHs5G",
           "orden": 2,
-          "nombre": "",
+          "nombre": "Pasadas + Trote continuo",
           "libre": false,
           "motivo": "",
           "resumen": "3 bloques de 7 pasadas de 22″",
@@ -1058,9 +1138,14 @@
                   "dosis": "entre pasada 1min / entre bloque 3min",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "5min trote suave",
                   "nota": "",
                   "video": ""
@@ -1072,7 +1157,7 @@
         {
           "id": "lVFNfSEQ0Gqyuhx1vjYT",
           "orden": 3,
-          "nombre": "",
+          "nombre": "Velocidad + Trote variable",
           "libre": false,
           "motivo": "",
           "resumen": "12 aceleraciones de 40m",
@@ -1097,11 +1182,16 @@
                   "dosis": "vuelve caminando / descansa 30″",
                   "nota": "",
                   "video": ""
-                },
+                }
+              ]
+            },
+            {
+              "titulo": "FINALIZAR",
+              "ejercicios": [
                 {
-                  "nombre": "Finalizar",
+                  "nombre": "",
                   "dosis": "Fartlek: 8 rep de 40″ ritmo 3/4 x 45″ suave",
-                  "nota": "Fartlek es correr alternando rápido con despacio.",
+                  "nota": "Correr rápido alternando con despacio.",
                   "video": ""
                 }
               ]
