@@ -125,7 +125,7 @@ print('Backup de prueba creado en', d)
             echo "ERROR: el script termino con exit $NODE_EXIT"
             exit 1
           fi
-          if grep "Nuevos (faltan en Firestore):" /tmp/out3.txt | grep -v ": 0"; then
+          if grep "Nuevos (faltan en Firestore):" /tmp/out3.txt | grep -vE ":[[:space:]]+0$"; then
             echo "FALLO: despues de restaurar no deberian faltar docs"
             exit 1
           fi
@@ -139,7 +139,25 @@ print('Backup de prueba creado en', d)
           INPUT_COLECCIONES: "sesiones,registros,semanas,tablas"
           INPUT_MODO: "simular"
 
-      - name: "Paso 4: restaurar-modificados con categoria M17"
+      - name: "Paso 4a: modificar docs en emulador (simular cambios post-backup)"
+        run: |
+          # Cambiar el nombre de ses_m17_1 (categoria M17) y ses_m14_1 (M14)
+          # Tras restaurar-modificados M17: ses_m17_1 debe volver al backup; ses_m14_1 no se toca
+          BASE="http://localhost:8080/v1/projects/test-restaurar/databases/(default)/documents"
+          curl -sf -X PATCH \
+            "${BASE}/sesiones/ses_m17_1?updateMask.fieldPaths=nombre" \
+            -H "Content-Type: application/json" \
+            -d '{"fields":{"nombre":{"stringValue":"MODIFICADO"}}}' > /dev/null
+          curl -sf -X PATCH \
+            "${BASE}/sesiones/ses_m14_1?updateMask.fieldPaths=nombre" \
+            -H "Content-Type: application/json" \
+            -d '{"fields":{"nombre":{"stringValue":"MODIFICADO"}}}' > /dev/null
+          # Verificar que el cambio se guardó
+          NOMBRE_M17=$(curl -sf "${BASE}/sesiones/ses_m17_1" | python3 -c "import sys,json; d=json.load(sys.stdin); print(d['fields']['nombre']['stringValue'])")
+          [ "$NOMBRE_M17" = "MODIFICADO" ] || { echo "FALLO: ses_m17_1 no cambio en el emulador"; exit 1; }
+          echo "OK: docs modificados en emulador (ses_m17_1 y ses_m14_1 ahora dicen MODIFICADO)"
+
+      - name: "Paso 4b: restaurar-modificados con categoria M17"
         run: |
           set +e
           node scripts/restaurar.js > /tmp/out4.txt 2>&1
@@ -151,7 +169,7 @@ print('Backup de prueba creado en', d)
           fi
           grep -q "Restauracion completa" /tmp/out4.txt || \
             { echo "FALLO: restaurar-modificados por categoria fallo"; exit 1; }
-          echo "OK: restaurar-modificados por categoria M17"
+          echo "OK: restauracion completa"
         env:
           FIRESTORE_EMULATOR_HOST: localhost:8080
           GCLOUD_PROJECT: test-restaurar
@@ -160,6 +178,17 @@ print('Backup de prueba creado en', d)
           INPUT_CATEGORIA: "M17"
           INPUT_COLECCIONES: "sesiones,registros,semanas"
           INPUT_MODO: "restaurar-modificados"
+
+      - name: "Paso 4c: verificar resultados de restaurar-modificados"
+        run: |
+          BASE="http://localhost:8080/v1/projects/test-restaurar/databases/(default)/documents"
+          NOMBRE_M17=$(curl -sf "${BASE}/sesiones/ses_m17_1" | python3 -c "import sys,json; d=json.load(sys.stdin); print(d['fields']['nombre']['stringValue'])")
+          NOMBRE_M14=$(curl -sf "${BASE}/sesiones/ses_m14_1" | python3 -c "import sys,json; d=json.load(sys.stdin); print(d['fields']['nombre']['stringValue'])")
+          echo "ses_m17_1.nombre = $NOMBRE_M17"
+          echo "ses_m14_1.nombre = $NOMBRE_M14"
+          [ "$NOMBRE_M17" = "Sesion M17" ] || { echo "FALLO: ses_m17_1 debio volver al backup ('Sesion M17'), tiene '$NOMBRE_M17'"; exit 1; }
+          [ "$NOMBRE_M14" = "MODIFICADO" ] || { echo "FALLO: ses_m14_1 no debia tocarse (es M14, no M17), tiene '$NOMBRE_M14'"; exit 1; }
+          echo "OK: ses_m17_1 volvio al backup; ses_m14_1 no fue modificado (categoria diferente)"
 
       - name: "Paso 5: restaurar-modificados con 'todas' debe fallar"
         run: |
@@ -181,18 +210,22 @@ print('Backup de prueba creado en', d)
           INPUT_COLECCIONES: "sesiones"
           INPUT_MODO: "restaurar-modificados"
 
-      - name: "Paso 6: modo restaurar sin confirmar no escribe en base real"
+      - name: "Paso 6: restaurar sin confirmar debe cancelarse (base real simulada)"
         run: |
           set +e
-          FIRESTORE_EMULATOR_HOST="" node scripts/restaurar.js > /tmp/out6.txt 2>&1
+          node scripts/restaurar.js > /tmp/out6.txt 2>&1
           NODE_EXIT=$?
           cat /tmp/out6.txt
+          if [ $NODE_EXIT -eq 0 ]; then
+            echo "FALLO: debia terminar con exit != 0"
+            exit 1
+          fi
           grep -q "CANCELADO" /tmp/out6.txt || \
-          grep -q "ERROR" /tmp/out6.txt || \
-            { echo "FALLO: se esperaba rechazo sin confirmar o sin credencial"; exit 1; }
-          echo "OK: rechazo sin confirmar"
+            { echo "FALLO: se esperaba mensaje CANCELADO en la salida"; exit 1; }
+          echo "OK: rechazado con CANCELADO y exit != 0"
         env:
-          GCLOUD_PROJECT: test-restaurar
+          FIRESTORE_EMULATOR_HOST: ""
+          FIREBASE_SERVICE_ACCOUNT: '{"project_id":"falso","client_email":"x@falso.iam.gserviceaccount.com","private_key":"-----BEGIN RSA PRIVATE KEY-----\nMIIEowIBAAKCAQEA0Z3VS5JJcds3xHn/ygWep4DP7g5rNZPsLOrKxYOamYhBXOlL\na9LcMOEEMhPq1pXZOzxj5T2CRPO7G1QViqCrOeVAFzTPEGp2hbmVqkE6RQKQO1t\n-----END RSA PRIVATE KEY-----\n"}'
           BACKUP_DIR: /tmp/backup-test
           INPUT_FECHA: "2026-01-01"
           INPUT_CATEGORIA: "M17"
