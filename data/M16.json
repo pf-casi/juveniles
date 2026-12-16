@@ -1,6 +1,6 @@
 {
   "categoria": "M16",
-  "actualizado": "2026-12-15T18:41:15.760Z",
+  "actualizado": "2026-12-16T15:02:34.828Z",
   "tablas": [
     {
       "tipo": "campo",
@@ -57,11 +57,52 @@
       "n": 1,
       "desde": "2026-12-14",
       "hasta": "2026-12-20",
-      "libreCampo": true,
+      "libreCampo": false,
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "nAFFjKow6oZPBTMz3V4a",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "(6 × 200) x2 (MACROPAUSA 2.30′)",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fTEWDpwokgV65Lgb3SYB",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "Pasadas velocidad (40mts x6) (30mts x6)",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": [
         {
           "id": "4fis9weNCROenWdulMuy",
@@ -401,11 +442,52 @@
       "n": 2,
       "desde": "2026-12-21",
       "hasta": "2026-12-27",
-      "libreCampo": true,
+      "libreCampo": false,
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "cqasSt1za3WNe6izWn4X",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "(5 × 150) x3 (PAUSA ENTRE PASADAS 1:15′) (MACROPAUSA 2′) (CONSULTAR TIEMPO DE PASADA EN TABLA)",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Xs93yrq9N2XAf5KlHYU6",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "Pasadas velocidad (50mts x10) (PAUSA ENTRE PASADAS 2′)",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": [
         {
           "id": "0Jvrif9hEUWWva2Z1jUO",
@@ -573,11 +655,52 @@
       "n": 3,
       "desde": "2026-12-28",
       "hasta": "2027-01-03",
-      "libreCampo": true,
+      "libreCampo": false,
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "23l2WQ3EO0uZp57ljFd5",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "I.L.C.O x2 + 1 × 100 (PAUSA ENTRE PASADAS 1:15′) (CONSULTAR TIEMPO DE PASADA EN TABLA)",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "3EVxayJtDocpENnZWYFQ",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "Pasadas velocidad (30mts x10) (60mts x5)",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": [
         {
           "id": "ZXd7owfmJFtDDONgLaT0",

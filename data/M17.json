@@ -1,7 +1,44 @@
 {
   "categoria": "M17",
-  "actualizado": "2026-12-13T15:36:03.052Z",
+  "actualizado": "2026-12-16T15:02:34.828Z",
   "tablas": [
+    {
+      "tipo": "campo",
+      "titulo": "Tempo run",
+      "columnas": [
+        "Distancia",
+        "Tiempo Forwards",
+        "Tiempo Backs"
+      ],
+      "filas": [
+        [
+          "100 m",
+          "18″",
+          "16″"
+        ],
+        [
+          "150 m",
+          "28″",
+          "25″"
+        ],
+        [
+          "200 m",
+          "41″",
+          "36″"
+        ],
+        [
+          "300 m",
+          "70″",
+          "62″"
+        ],
+        [
+          "400 m",
+          "96″",
+          "85″"
+        ]
+      ],
+      "nota": ""
+    },
     {
       "tipo": "campo",
       "titulo": "MIP y MAP",
@@ -287,6 +324,24 @@
                 {
                   "nombre": "",
                   "dosis": "2 × 15 m desde 2 puntos (MIP: 1′10″)",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "TEMPO RUN",
+              "nota": "3 series de: · MAP: 3′",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "3 × 100 m (MIP: 1′10″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 200 m (MIP: 2′)",
                   "nota": "",
                   "video": ""
                 }
@@ -730,6 +785,17 @@
                   "video": ""
                 }
               ]
+            },
+            {
+              "titulo": "INTERMITENTES",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "Series: 2 · Repeticiones: 10 · Trabajo: 10″ · Pausa: 10″ · Pausa entre series: 3′",
+                  "nota": "m/pasada Forwards: 45 · m/pasada Backs: 48",
+                  "video": ""
+                }
+              ]
             }
           ]
         },
@@ -851,6 +917,30 @@
                 {
                   "nombre": "",
                   "dosis": "2 × 10 m desde 2 puntos (MIP: 45″)",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "TEMPO RUN",
+              "nota": "2 series de: · MAP: 3′",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "2 × 100 m (MIP: 1′10″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2 × 150 m (MIP: 1′30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2 × 200 m (MIP: 2′)",
                   "nota": "",
                   "video": ""
                 }
@@ -1213,6 +1303,17 @@
                   "video": ""
                 }
               ]
+            },
+            {
+              "titulo": "INTERMITENTES",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "Series: 3 · Repeticiones: 6 · Trabajo: 15″ · Pausa: 30″ · Pausa entre series: 3′",
+                  "nota": "m/pasada Forwards: 80 · m/pasada Backs: 83",
+                  "video": ""
+                }
+              ]
             }
           ]
         },
@@ -1358,6 +1459,36 @@
                 {
                   "nombre": "",
                   "dosis": "2 × 15 m desde 2 puntos (MIP: 1′10″)",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "TEMPO RUN",
+              "nota": "1 serie de:",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "1 × 300 m (MIP: 3′)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "3 × 200 m (MIP: 2′)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "4 × 150 m (MIP: 1′30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "6 × 100 m (MIP: 1′10″)",
                   "nota": "",
                   "video": ""
                 }
@@ -1720,6 +1851,17 @@
                   "video": ""
                 }
               ]
+            },
+            {
+              "titulo": "INTERMITENTES",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "Series: 2 · Repeticiones: 6 · Trabajo: 10″ · Pausa: 20″ · Pausa entre series: 3′",
+                  "nota": "m/pasada Forwards: 50 · m/pasada Backs: 53",
+                  "video": ""
+                }
+              ]
             }
           ]
         },
@@ -1865,6 +2007,30 @@
                 {
                   "nombre": "",
                   "dosis": "2 × 15 m desde 2 puntos (MIP: 1′10″)",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "TEMPO RUN",
+              "nota": "2 series de: · MAP: 3′",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "2 × 100 m (MIP: 1′10″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2 × 150 m (MIP: 1′30″)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 200 m (MIP: 2′)",
                   "nota": "",
                   "video": ""
                 }
@@ -2347,6 +2513,17 @@
                   "video": ""
                 }
               ]
+            },
+            {
+              "titulo": "INTERMITENTES",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "Series: 3 · Repeticiones: 6 · Trabajo: 20″ · Pausa: 20″ · Pausa entre series: 3′",
+                  "nota": "m/pasada Forwards: 85 · m/pasada Backs: 90",
+                  "video": ""
+                }
+              ]
             }
           ]
         },
@@ -2494,6 +2671,30 @@
                   "dosis": "3 × 15 m (MIP: 1′10″)",
                   "nota": "",
                   "video": "https://vimeo.com/376229505"
+                }
+              ]
+            },
+            {
+              "titulo": "TEMPO RUN",
+              "nota": "3 series de: · MAP: 3′",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "1 × 300 m (MIP: 3′)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 200 m (MIP: 2′)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2 × 150 m (MIP: 1′30″)",
+                  "nota": "",
+                  "video": ""
                 }
               ]
             }
@@ -2968,6 +3169,17 @@
                   "video": ""
                 }
               ]
+            },
+            {
+              "titulo": "INTERMITENTES",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "Series: 4 · Repeticiones: 6 · Trabajo: 15″ · Pausa: 10″ · Pausa entre series: 2′30″",
+                  "nota": "m/pasada Forwards: 64 · m/pasada Backs: 67",
+                  "video": ""
+                }
+              ]
             }
           ]
         },
@@ -3115,6 +3327,30 @@
                   "dosis": "2 × 15 m (MIP: 1′10″)",
                   "nota": "",
                   "video": "https://vimeo.com/397773121"
+                }
+              ]
+            },
+            {
+              "titulo": "TEMPO RUN",
+              "nota": "3 series de: · MAP: 3′",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "1 × 400 m (MIP: 4′)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 300 m (MIP: 3′)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 200 m (MIP: 2′)",
+                  "nota": "",
+                  "video": ""
                 }
               ]
             }
@@ -3595,6 +3831,23 @@
                   "video": ""
                 }
               ]
+            },
+            {
+              "titulo": "INTERMITENTES",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "Series: 2 · Repeticiones: 10 · Trabajo: 10″ · Pausa: 5″ · Pausa entre series: 3′",
+                  "nota": "m/pasada Forwards: 43 · m/pasada Backs: 45",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "Series: 2 · Repeticiones: 6 · Trabajo: 20″ · Pausa: 10″ · Pausa entre series: 3′",
+                  "nota": "m/pasada Forwards: 85 · m/pasada Backs: 90",
+                  "video": ""
+                }
+              ]
             }
           ]
         },
@@ -3740,6 +3993,36 @@
                 {
                   "nombre": "",
                   "dosis": "3 × 15 m desde 2 puntos (MIP: 1′10″)",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "TEMPO RUN",
+              "nota": "2 series de: · MAP: 2′",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "1 × 400 m (MIP: 4′)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2 × 300 m (MIP: 3′)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "1 × 200 m (MIP: 2′)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2 × 150 m (MIP: 1′30″)",
                   "nota": "",
                   "video": ""
                 }
