@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-title" content="Postemporada">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/app.css?v=15">
+<link rel="stylesheet" href="assets/app.css?v=16">
 <style>
 #btn-instalar{
   position:fixed;bottom:76px;right:16px;z-index:50;
@@ -51,8 +51,10 @@ import { doc, setDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs
 var LOGO        = "assets/logo-casi.png";         // con círculo → pantalla inicio
 var LOGO_HEADER = "assets/logo-casi-header.png";  // sin círculo → header
 var CATS = ["M12","M13","M14","M15","M16","M17","M19","PS"];
-var CAT_NOMBRE = { PS: "Plantel Superior" }; // nombre largo para categorías especiales
+var CAT_NOMBRE        = { PS: "Plantel Superior" }; // nombre largo para botón de inicio
+var CAT_NOMBRE_CORTO  = { PS: "Plantel" };          // nombre corto para header
 function catLabel(c){ return CAT_NOMBRE[c]||c; }
+function catLabelCorto(c){ return CAT_NOMBRE_CORTO[c]||c; }
 var store = {
   get: function(k){ try{ return JSON.parse(localStorage.getItem("casi-"+k)); }catch(e){ return null; } },
   set: function(k,v){ try{ localStorage.setItem("casi-"+k, JSON.stringify(v)); }catch(e){} }
@@ -267,6 +269,12 @@ function vistaPrincipal(){
           '</div>'+
         '</div>'+
       '</div>';
+    } else if(notaTipo){
+      h+='<div class="card" style="background:#F2F2F2;cursor:default">'+
+        '<div class="top" style="cursor:default;padding:16px">'+
+          '<div style="font-size:14px;color:#444;white-space:pre-line">'+esc(notaTipo)+'</div>'+
+        '</div>'+
+      '</div>';
     } else {
       h+='<div class="vacio">Tu PF todavía no cargó esta semana.</div>';
     }
@@ -361,13 +369,11 @@ function vistaPrincipal(){
 function encabezado(){
   return '<img src="'+LOGO_HEADER+'" alt="">'+
     '<div><div class="t cond" style="font-size:19px;line-height:1.2">Club Atlético de San Isidro</div><div class="s">Postemporada 2026-2027</div></div>'+
-    '<button class="chip" data-act="cambiar" aria-label="Cambiar categoría">'+esc(catLabel(st.cat))+' ▾</button>';
+    '<button class="chip" data-act="cambiar" aria-label="Cambiar categoría">'+esc(catLabelCorto(st.cat))+' ▾</button>';
 }
 
 function tieneGym(d){
   if(!d) return false;
-  // PS gym se habilita en Parte 2
-  if(st.cat==="PS") return false;
   if(d.horarioGym) return true;
   return d.semanas && d.semanas.some(function(s){ return (s.gym||[]).length>0; });
 }

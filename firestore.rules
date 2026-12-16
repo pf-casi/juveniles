@@ -26,8 +26,7 @@ service cloud.firestore {
     }
 
     function validarRegistro(d) {
-      let baseOk =
-        d.categoria is string
+      return d.categoria is string
         && d.categoria in ['M12','M13','M14','M15','M16','M17','M19','PS']
         && d.tipo in ['campo','gym']
         && d.semana is int
@@ -48,21 +47,9 @@ service cloud.firestore {
         && d.email.size() >= 5
         && d.email.size() <= 100
         && d.email.matches('.*@.*\\..*')
-        && d.ts == request.time;
-
-      // PS gym: "rutina" obligatorio; todo lo demás: prohibido
-      let esPS_gym = d.categoria == 'PS' && d.tipo == 'gym';
-
-      let camposOk = esPS_gym
-        ? d.keys().hasAll(['categoria','tipo','semana','sesionId','orden','nombre','apellido','email','ts','rutina'])
-          && d.keys().hasOnly(['categoria','tipo','semana','sesionId','orden','nombre','apellido','email','ts','rutina'])
-          && d.rutina is string
-          && d.rutina.size() >= 1
-          && d.rutina.size() <= 60
-        : d.keys().hasAll(['categoria','tipo','semana','sesionId','orden','nombre','apellido','email','ts'])
-          && d.keys().hasOnly(['categoria','tipo','semana','sesionId','orden','nombre','apellido','email','ts']);
-
-      return baseOk && camposOk;
+        && d.ts == request.time
+        && d.keys().hasAll(['categoria','tipo','semana','sesionId','orden','nombre','apellido','email','ts'])
+        && d.keys().hasOnly(['categoria','tipo','semana','sesionId','orden','nombre','apellido','email','ts']);
     }
 
     // ── usuarios ──────────────────────────────────────────────
@@ -83,11 +70,6 @@ service cloud.firestore {
         && request.resource.data.ultimoCambio == request.time;
       allow create: if esAdmin();
     }
-    match /config/rutinas_PS {
-      allow read: if activo();
-      allow write: if esAdmin();
-    }
-
     // ── semanas ───────────────────────────────────────────────
     match /semanas/{semId} {
       allow read:  if tieneCat(resource.data.categoria);
@@ -118,7 +100,8 @@ service cloud.firestore {
     // ── registros ─────────────────────────────────────────────
     match /registros/{regId} {
       allow create: if validarRegistro(request.resource.data);
-      allow update, delete: if false;
+      allow update: if false;
+      allow delete: if esAdmin();
       allow read: if tieneCat(resource.data.categoria);
     }
   }

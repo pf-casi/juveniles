@@ -6,7 +6,7 @@
 <title>CASI · PF</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/app.css?v=15">
+<link rel="stylesheet" href="assets/app.css?v=16">
 <style>
 /* ── Layout base ───────────────────────────────────────── */
 .hdr{display:flex;align-items:center;gap:10px;padding:10px 16px;background:#0A0A0A;border-bottom:4px solid #5BB8F5;position:sticky;top:0;z-index:20}
@@ -191,7 +191,9 @@ var st = {
 };
 
 var CATS_TODAS = ["M12","M13","M14","M15","M16","M17","M19","PS"];
-var CAT_NOMBRE = { PS: "Plantel Superior" };
+var CAT_NOMBRE       = { PS: "Plantel Superior" };
+var CAT_NOMBRE_CORTO = { PS: "Plantel" };
+function catLabelCorto(c){ return CAT_NOMBRE_CORTO[c]||c; }
 function catLabel(c){ return CAT_NOMBRE[c]||c; }
 var SUGS_CAMPO = ["ENTRADA EN CALOR","PARTE PRINCIPAL","VUELTA A LA CALMA"];
 var SUGS_GYM   = ["ENTRADA EN CALOR","BLOQUE A","BLOQUE B","BLOQUE C","BLOQUE D","VUELTA A LA CALMA"];
@@ -283,16 +285,16 @@ function vistaHdr(){
   var cats = esAdmin ? CATS_TODAS : (st.usuario ? st.usuario.categorias : []);
   var chipCat = "";
   if(cats.length <= 1){
-    chipCat = '<span class="chip-cat solo">'+esc(catLabel(st.cat||""))+'</span>';
+    chipCat = '<span class="chip-cat solo">'+esc(catLabelCorto(st.cat||""))+'</span>';
   } else if(cats.length > 2 || esAdmin){
     // Admin o PF con 3+ cats: select desplegable
     chipCat = '<select class="chip-cat" id="sel-cat">'+
-      cats.map(c=>'<option value="'+c+'"'+(st.cat===c?" selected":"")+'>'+catLabel(c)+'</option>').join("")+
+      cats.map(c=>'<option value="'+c+'"'+(st.cat===c?" selected":"")+'>'+catLabelCorto(c)+'</option>').join("")+
     '</select>';
   } else {
     // PF con exactamente 2 cats: botón que alterna
     var otra = cats.find(c=>c!==st.cat)||cats[0];
-    chipCat = '<button class="chip-cat" data-alt-cat="'+esc(otra)+'">'+esc(catLabel(st.cat||""))+' ▾</button>';
+    chipCat = '<button class="chip-cat" data-alt-cat="'+esc(otra)+'">'+esc(catLabelCorto(st.cat||""))+' ▾</button>';
   }
   return '<div class="hdr">'+
     '<img src="assets/logo-casi-header.png" alt="">'+
@@ -339,11 +341,9 @@ function vistaLogin(){
 function tabBar(){
   var r=st.vista==="rutinas",s=st.vista==="seguimiento";
   var tipoCampo = st.tipo==="campo";
-  // PS gym se habilita en Parte 2
-  var mostrarGym = st.cat !== "PS";
   return '<div class="tab-bar">'+
     '<button class="'+(r&&tipoCampo?"on":"")+'" data-tab="campo">'+ICON_RUN+'<span>Campo</span></button>'+
-    (mostrarGym ? '<button class="'+(r&&!tipoCampo?"on":"")+'" data-tab="gym">'+ICON_GYM+'<span>Gimnasio</span></button>' : '')+
+    '<button class="'+(r&&!tipoCampo?"on":"")+'" data-tab="gym">'+ICON_GYM+'<span>Gimnasio</span></button>'+
     '<button class="'+(s?"on":"")+'" data-tab="seguimiento">'+ICON_SEG+'<span>Seguimiento</span></button>'+
   '</div>';
 }
@@ -377,8 +377,16 @@ function vistaRutinas(){
   }
 
   // Lista de sesiones
+  var notaSem = (st.tipo==="campo" ? sem.notaCampo : sem.notaGym)||"";
   h += '<div style="padding:0 0 8px">';
   if(st.sesiones.length===0){
+    if(!libreEsteTab && notaSem){
+      h += '<div class="card" style="background:#F2F2F2;cursor:default">'+
+        '<div class="top" style="cursor:default;padding:16px">'+
+          '<div style="font-size:14px;color:#444;white-space:pre-line">'+esc(notaSem)+'</div>'+
+        '</div>'+
+      '</div>';
+    }
     h += '<div class="vacio">No hay sesiones en esta semana. Usá "+ Sesión" para agregar.</div>';
   } else {
     st.sesiones.forEach((ses,i)=>{
@@ -656,6 +664,9 @@ function vistaPanel(){
         }).join("");
       }())+
       '</div>'+
+      (st.usuario&&st.usuario.rol==="admin"
+        ? '<div style="padding:0 20px 20px"><button class="panel-item rojo" style="width:100%" data-borrar-regs="'+esc(emailDet)+'" data-cat-regs="'+esc(st.cat)+'">Borrar registros</button></div>'
+        : '')+
     '</div>';
 
   } else if(p.tipo==="det-pf"){
@@ -1273,6 +1284,20 @@ function resolverSesId(r){
   return getSesOrdenMap()[r.tipo+"_"+r.semana+"_"+(r.orden||1)] || id;
 }
 
+async function borrarRegistrosJugador(email, cat){
+  var regs = stSeg.registros.filter(r=>(r.email||r.nombre||r.id)===email && r.categoria===cat);
+  if(!regs.length){ alert("No hay registros de este jugador en "+cat+"."); return; }
+  var r0 = regs[0];
+  var nombre = r0.apellido && r0.nombre ? r0.apellido+", "+r0.nombre : (r0.nombre||email);
+  if(!confirm("Se van a borrar "+regs.length+" registro"+(regs.length!==1?"s":"")+" de "+nombre+" en "+cat+". No se puede deshacer.")) return;
+  for(var r of regs){
+    await deleteDoc(doc(db,"registros",r.id));
+  }
+  st.panel=null;
+  stSeg.registros=[]; stSeg.sesiones=[];
+  await cargarDatosSeg();
+}
+
 async function cargarDatosSeg(){
   if(!st.usuario||!st.cat) return;
   stSeg.cargando=true; stSeg.err=""; _sesOrdenMap=null; render();
@@ -1721,7 +1746,7 @@ function bindEvents(){
 }
 
 function onClickApp(ev){
-  var t = ev.target.closest("[data-act],[data-tab],[data-w],[data-cat],[data-alt-cat],[data-abrir],[data-cerrar],[data-panel-ses],[data-panel-ej],[data-panel-pegar],[data-add-ej],[data-add-bloque],[data-ej-nota],[data-ej-video],[data-ej-subir],[data-ej-bajar],[data-ej-del],[data-act-ses-dup],[data-act-ses-historial],[data-act-ord],[data-act-ses-otra-cat],[data-act-ses-conv-libre],[data-act-ses-desp],[data-act-ses-descartar],[data-act-ses-del],[data-restaurar],[data-restaurar-ver],[data-seg-vista],[data-seg-sem],[data-seg-filtro],[data-seg-det],[data-tbl-del],[data-tbl-addfila],[data-tbl-delfila],[data-tbl-addcol],[data-pf-uid]");
+  var t = ev.target.closest("[data-act],[data-tab],[data-w],[data-cat],[data-alt-cat],[data-abrir],[data-cerrar],[data-panel-ses],[data-panel-ej],[data-panel-pegar],[data-add-ej],[data-add-bloque],[data-ej-nota],[data-ej-video],[data-ej-subir],[data-ej-bajar],[data-ej-del],[data-act-ses-dup],[data-act-ses-historial],[data-act-ord],[data-act-ses-otra-cat],[data-act-ses-conv-libre],[data-act-ses-desp],[data-act-ses-descartar],[data-act-ses-del],[data-restaurar],[data-restaurar-ver],[data-seg-vista],[data-seg-sem],[data-seg-filtro],[data-seg-det],[data-tbl-del],[data-tbl-addfila],[data-tbl-delfila],[data-tbl-addcol],[data-pf-uid],[data-borrar-regs]");
   if(!t||t.disabled) return;
   var d = t.dataset;
 
@@ -1748,9 +1773,7 @@ function onClickApp(ev){
   // Tab bar
   if(d.tab){
     if(d.tab==="seguimiento"){ st.vista="seguimiento"; st.panel=null; stSeg.registros=[]; stSeg.sesiones=[]; cargarDatosSeg(); return; }
-    // PS gym se habilita en Parte 2
-    var tipoSel = (d.tab==="gym" && st.cat==="PS") ? "campo" : d.tab;
-    st.vista="rutinas"; st.tipo=tipoSel; st.panel=null; cargarSesiones().then(render); return;
+    st.vista="rutinas"; st.tipo=d.tab; st.panel=null; cargarSesiones().then(render); return;
   }
 
   // Semana
@@ -1790,6 +1813,7 @@ function onClickApp(ev){
   if(d.actSesConvLibre){ st.panel={tipo:"motivo-libre",sesId:d.actSesConvLibre,motivo:""}; render(); return; }
   if(d.actSesDesp){ despublicarSesion(d.actSesDesp); return; }
   if(d.actSesDescartar){ descartarBorrador(d.actSesDescartar); return; }
+  if(d.borrarRegs){ borrarRegistrosJugador(d.borrarRegs, d.catRegs); return; }
   if(d.actSesDel){ eliminarSesion(d.actSesDel); return; }
 
   if(d.restaurar){ restaurarSesion(d.restaurar); return; }
