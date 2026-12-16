@@ -455,7 +455,7 @@ document.addEventListener("click", async function(ev){
     render(); window.scrollTo(0,0);
     cargarData(d.cat); return;
   }
-  if(d.act==="cambiar"){ store.set("cat",null); set({cat:null, data:null}); window.scrollTo(0,0); return; }
+  if(d.act==="cambiar"){ store.set("cat",null); set({cat:null, data:null}); window.scrollTo(0,0); prefetchPS(); return; }
   if(d.act==="tablas"){ set({tablas:!st.tablas}); return; }
   if(d.act==="noyo"){ st.id=null; store.set("id",null); set({ask:st.o}); return; }
   if(d.tipo){ store.set("tipo",d.tipo); set({tipo:d.tipo, o:-1, ask:-1}); return; }
