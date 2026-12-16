@@ -2,9 +2,10 @@
 // data/*.json e index.html son siempre network-first (nunca cacheados)
 // para que los chicos vean las rutinas actualizadas.
 
-const CACHE = "casi-static-v13";
+const CACHE = "casi-static-v14";
 const STATIC = [
-  "./assets/app.css?v=13",
+  "./cargar.html",
+  "./assets/app.css?v=14",
   "./assets/firebase.js",
   "./assets/render.js",
   "./assets/logo-casi.png",
@@ -25,6 +26,7 @@ function esNetworkOnly(url) {
   const u = new URL(url);
   return u.pathname.includes("/data/") ||
          u.pathname.endsWith("index.html") ||
+         u.pathname.endsWith("cargar.html") ||
          u.pathname.endsWith("/");
 }
 
@@ -52,10 +54,12 @@ self.addEventListener("fetch", ev => {
   // Network-only para datos y página principal
   if (esNetworkOnly(ev.request.url)) {
     ev.respondWith(
-      fetch(ev.request).catch(() =>
+      fetch(new Request(ev.request, { cache: "no-cache" })).catch(() =>
         ev.request.url.includes("index.html") || new URL(ev.request.url).pathname.endsWith("/")
           ? caches.match("./index.html")
-          : Response.error()
+          : ev.request.url.includes("cargar.html")
+            ? caches.match("./cargar.html")
+            : Response.error()
       )
     );
     return;
