@@ -1,14 +1,14 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>CASI · PF</title>
+<title>CASI Â· PF</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/app.css?v=17">
+<link rel="stylesheet" href="assets/app.css?v=18">
 <style>
-/* ── Layout base ───────────────────────────────────────── */
+/* â”€â”€ Layout base â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .hdr{display:flex;align-items:center;gap:10px;padding:10px 16px;background:#0A0A0A;border-bottom:4px solid #5BB8F5;position:sticky;top:0;z-index:20}
 .hdr img{width:64px;height:64px;object-fit:contain;flex:none}
 .hdr-mid{flex:1;min-width:0;display:flex;align-items:center;gap:8px;overflow:hidden}
@@ -20,17 +20,17 @@ select.chip-cat{appearance:none;-webkit-appearance:none;background:#5BB8F5 url("
 .guardado-ok.vis{opacity:1}
 @media(max-width:400px){.hdr{gap:8px;padding:10px 12px}.hdr img{width:48px;height:48px}}
 
-/* ── Tab bar inferior ──────────────────────────────────── */
+/* â”€â”€ Tab bar inferior â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .tab-bar{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:480px;background:#FFF;border-top:1px solid #E6E6E6;display:flex;z-index:20;padding-bottom:env(safe-area-inset-bottom)}
 .tab-bar button{flex:1;min-height:52px;background:none;border:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:10px;font-family:Barlow,sans-serif;color:#888;cursor:pointer;padding:6px 0}
 .tab-bar button svg{width:22px;height:22px;stroke:#888;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .tab-bar button.on{color:#5BB8F5}
 .tab-bar button.on svg{stroke:#5BB8F5}
 
-/* ── Contenido ─────────────────────────────────────────── */
+/* â”€â”€ Contenido â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .contenido{padding:0 0 120px}
 
-/* ── Pastillas de semana ───────────────────────────────── */
+/* â”€â”€ Pastillas de semana â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .sem-row{display:flex;align-items:center;gap:0;padding:10px 0 10px 16px;overflow:hidden}
 .sem-scroll{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1;padding-right:8px}
 .sem-scroll::-webkit-scrollbar{display:none}
@@ -38,30 +38,30 @@ select.chip-cat{appearance:none;-webkit-appearance:none;background:#5BB8F5 url("
 .sem-scroll button.on{background:#0A0A0A;color:#FFFFFF;border-color:#0A0A0A}
 .btn-sem-mas{flex:none;min-height:44px;min-width:44px;background:none;border:0;font-size:18px;color:#555;padding:0 12px 0 4px;cursor:pointer;white-space:nowrap;font-size:13px;font-family:Barlow,sans-serif;font-weight:600}
 
-/* ── Chips tipo Campo/Gimnasio ─────────────────────────── */
+/* â”€â”€ Chips tipo Campo/Gimnasio â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .tipo-bar{display:flex;gap:6px;padding:0 16px 8px;overflow-x:auto;scrollbar-width:none}
 .tipo-bar::-webkit-scrollbar{display:none}
 .tipo-bar button{flex:none;min-height:38px;padding:0 16px;border-radius:19px;border:1px solid #CCCCCC;background:#FFFFFF;font-size:14px;font-weight:600}
 .tipo-bar button.on{background:#0A0A0A;color:#FFFFFF;border-color:#0A0A0A}
 
-/* ── Chips de estado de sesión ─────────────────────────── */
+/* â”€â”€ Chips de estado de sesiÃ³n â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .chip-estado{font-size:11px;font-weight:600;padding:3px 8px;border-radius:9px;white-space:nowrap;flex:none}
 .chip-pub{background:#5BB8F5;color:#0A0A0A}
 .chip-bor{background:#E6E6E6;color:#555}
 .chip-cambios{background:#0A0A0A;color:#FFF}
 
-/* ── Tarjeta PF (wrapper con chip de estado) ───────────── */
+/* â”€â”€ Tarjeta PF (wrapper con chip de estado) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .card-pf-wrap{position:relative;margin:0 16px 10px}
 .card-pf-wrap .chip-estado{position:absolute;top:10px;right:10px;z-index:2}
 .card-pf-wrap .card{margin:0}
 
-/* ── Edición inline ────────────────────────────────────── */
+/* â”€â”€ EdiciÃ³n inline â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .edit-inline{background:transparent;border:0;border-bottom:2px solid #5BB8F5;border-radius:0;padding:2px 4px;font:inherit;color:inherit;width:100%;outline:none;min-height:36px}
 .edit-inline:focus{background:#F7FBFF}
 .edit-block{display:block;width:100%;background:#F7FBFF;border:1px solid #5BB8F5;border-radius:6px;padding:6px 8px;font:14px Barlow,sans-serif;color:#0A0A0A;outline:none;min-height:38px;box-sizing:border-box}
 .edit-block:focus{outline:2px solid #5BB8F5;border-color:transparent}
 
-/* ── Botones inline de ejercicios ──────────────────────── */
+/* â”€â”€ Botones inline de ejercicios â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .ej-pf{display:flex;align-items:flex-start;gap:6px;padding:6px 0;border-bottom:1px solid #F0F0F0}
 .ej-pf-txt{flex:1;min-width:0}
 .ej-pf-txt .en{font-size:14px;font-weight:600;cursor:pointer;min-height:28px;padding:2px 0;display:flex;align-items:center}
@@ -74,13 +74,13 @@ select.chip-cat{appearance:none;-webkit-appearance:none;background:#5BB8F5 url("
 .add-ses-card{display:flex;align-items:center;justify-content:center;min-height:60px;border:2px dashed #BDBDBD;border-radius:14px;background:none;width:100%;font-size:16px;font-weight:600;color:#555;cursor:pointer;margin:0 0 10px}
 .btn-tres-ptos{min-height:44px;min-width:44px;background:none;border:1px solid #E6E6E6;border-radius:8px;color:#555;font-size:18px;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center;flex:none}
 
-/* ── Header name ──────────────────────────────────────────── */
+/* â”€â”€ Header name â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .hdr-name{flex:1;min-width:0}
 .hdr-name-t{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:14px;color:#F2F2F2;line-height:1.2;word-break:break-word}
 .hdr-name-s{font-size:11px;color:#BDBDBD;margin-top:2px}
 .hdr-mid{flex:none!important}
 
-/* ── Seguimiento ───────────────────────────────────────────── */
+/* â”€â”€ Seguimiento â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .seg-vista-bar{display:flex;gap:6px;padding:12px 16px 8px}
 .seg-vista-bar button{flex:1;min-height:36px;border-radius:18px;border:1.5px solid #CCCCCC;background:#FFF;font-size:14px;font-weight:600;font-family:'Barlow Condensed',sans-serif;color:#555;cursor:pointer}
 .seg-vista-bar button.on{background:#5BB8F5;border-color:#5BB8F5;color:#0A0A0A}
@@ -104,16 +104,16 @@ select.chip-cat{appearance:none;-webkit-appearance:none;background:#5BB8F5 url("
 .pf-row:active{background:#F9F9F9}
 .seg-btn-csv{display:block;width:calc(100% - 32px);margin:16px 16px 0;min-height:44px;border-radius:12px;border:1.5px solid #0A0A0A;background:#FFF;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:16px;cursor:pointer}
 
-/* ── Botón publicar (sticky bottom encima del tab bar) ──── */
+/* â”€â”€ BotÃ³n publicar (sticky bottom encima del tab bar) â”€â”€â”€â”€ */
 .btn-publicar-wrap{position:fixed;bottom:calc(52px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:calc(100% - 32px);max-width:448px;z-index:19;padding:8px 0}
 .btn-publicar{width:100%;min-height:52px;background:#5BB8F5;color:#0A0A0A;border:0;border-radius:14px;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:18px;cursor:pointer;box-shadow:0 2px 12px rgba(91,184,245,.4)}
 .btn-publicar:disabled{background:#BDBDBD;color:#FFF;box-shadow:none;cursor:default}
 
-/* ── Aviso publicado ───────────────────────────────────── */
+/* â”€â”€ Aviso publicado â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .aviso-pub{background:#EAF6FF;border:1px solid #5BB8F5;color:#0A0A0A;border-radius:8px;padding:10px 14px;margin:0 16px 10px;font-size:14px;display:flex;justify-content:space-between;align-items:center}
 .aviso-pub button{background:none;border:0;font-size:18px;cursor:pointer;padding:0;min-height:28px;min-width:28px}
 
-/* ── Panel desde abajo ─────────────────────────────────── */
+/* â”€â”€ Panel desde abajo â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .panel-bg{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:100;display:flex;align-items:flex-end;justify-content:center}
 .panel{background:#FFF;border-radius:20px 20px 0 0;width:100%;max-width:480px;padding-bottom:env(safe-area-inset-bottom);max-height:85vh;overflow-y:auto}
 .panel-head{display:flex;align-items:center;justify-content:space-between;padding:16px 16px 10px}
@@ -124,16 +124,16 @@ select.chip-cat{appearance:none;-webkit-appearance:none;background:#5BB8F5 url("
 .panel-item:first-of-type{border-top:0}
 .panel-sep{height:1px;background:#E6E6E6;margin:4px 0}
 
-/* ── Input de "pegar varios" ───────────────────────────── */
+/* â”€â”€ Input de "pegar varios" â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .pegar-wrap{padding:12px 16px 20px}
 .pegar-wrap textarea{width:100%;min-height:120px;border:1px solid #BDBDBD;border-radius:8px;padding:8px 10px;font:14px Barlow,sans-serif;resize:vertical;box-sizing:border-box}
 .pegar-wrap .ayuda{font-size:12px;color:#777;margin:4px 0 10px}
 .pegar-wrap .btn-prim{width:100%}
 
-/* ── Vista de semana libre ─────────────────────────────── */
+/* â”€â”€ Vista de semana libre â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .libre-label{padding:16px;font-size:16px;font-weight:600;color:#A32D2D;text-align:center}
 
-/* ── Papelera, tablas, seguimiento, alta, config ─────────── */
+/* â”€â”€ Papelera, tablas, seguimiento, alta, config â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:100;display:flex;align-items:flex-end}
 .modal{background:#FFF;border-radius:20px 20px 0 0;width:100%;max-width:480px;margin:0 auto;max-height:92vh;overflow-y:auto;padding-bottom:env(safe-area-inset-bottom)}
 .modal-head{display:flex;align-items:center;gap:10px;padding:16px 16px 0}
@@ -154,7 +154,7 @@ select.chip-cat{appearance:none;-webkit-appearance:none;background:#5BB8F5 url("
 </style>
 </head>
 <body>
-<div id="app"><div class="cargando">Cargando…</div></div>
+<div id="app"><div class="cargando">Cargandoâ€¦</div></div>
 
 <script type="module">
 import { app as fbApp, auth, db, firebaseConfig } from "./assets/firebase.js";
@@ -168,12 +168,12 @@ import {
   query, where, orderBy, limit, startAfter, serverTimestamp, Timestamp
 } from "https://www.gstatic.com/firebasejs/11.1.0/firebase-firestore.js";
 
-// ── Íconos de tab bar (mismos que index.html) ──────────────
+// â”€â”€ Ãconos de tab bar (mismos que index.html) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 var ICON_RUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>';
 var ICON_GYM = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6.5h1M4 9v6M7 6v12M17 6v12M20 9v6M7 12h10"/></svg>';
 var ICON_SEG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M9 10l-2 5 3 2 2-3 2 3 3-2-2-5"/><path d="M12 7v3"/></svg>';
 
-// ── Estado global ─────────────────────────────────────────
+// â”€â”€ Estado global â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 var st = {
   usuario: null,     // {uid, nombre, rol, categorias, activo}
   errLogin: "",      // mensaje de error persistente en pantalla de login
@@ -183,10 +183,10 @@ var st = {
   w: 1,
   sesiones: [],
   tempConfig: null,
-  semanas: {},      // mapa "CAT_N" -> {libreCampo,libreGym,notaCampo,notaGym} leído de Firestore
+  semanas: {},      // mapa "CAT_N" -> {libreCampo,libreGym,notaCampo,notaGym} leÃ­do de Firestore
   papelera: [],
   panel: null,       // panel abierto: {tipo, ...datos}
-  sesAbierta: null,  // id de sesión expandida
+  sesAbierta: null,  // id de sesiÃ³n expandida
   avisoPublicado: false,
   err: "",
 };
@@ -199,14 +199,14 @@ function catLabel(c){ return CAT_NOMBRE[c]||c; }
 var SUGS_CAMPO = ["ENTRADA EN CALOR","PARTE PRINCIPAL","VUELTA A LA CALMA"];
 var SUGS_GYM   = ["ENTRADA EN CALOR","BLOQUE A","BLOQUE B","BLOQUE C","BLOQUE D","VUELTA A LA CALMA"];
 
-// ── Auth ──────────────────────────────────────────────────
+// â”€â”€ Auth â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 render();
 setPersistence(auth, browserLocalPersistence).catch(()=>{});
 onAuthStateChanged(auth, async user => {
   if(!user){ st.usuario=null; st.vista="login"; render(); return; }
   try{
     const snap = await getDoc(doc(db,"usuarios",user.uid));
-    if(!snap.exists()||!snap.data().activo){ st.errLogin="Tu usuario está desactivado. Hablá con Agustín."; await signOut(auth); return; }
+    if(!snap.exists()||!snap.data().activo){ st.errLogin="Tu usuario estÃ¡ desactivado. HablÃ¡ con AgustÃ­n."; await signOut(auth); return; }
     const d = snap.data();
     st.usuario = { uid:user.uid, nombre:d.nombre||user.email, rol:d.rol, categorias:d.categorias||[], activo:true };
     st.cat = st.cat || st.usuario.categorias[0] || null;
@@ -269,7 +269,7 @@ async function cargarPapelera(){
   }catch(e){}
 }
 
-// ── Render principal ──────────────────────────────────────
+// â”€â”€ Render principal â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function render(){
   document.getElementById("app").innerHTML = vista();
   bindEvents();
@@ -280,7 +280,7 @@ function vista(){
   return vistaHdr() + vistaContenido() + (st.panel ? vistaPanel() : "");
 }
 
-// ── HEADER ────────────────────────────────────────────────
+// â”€â”€ HEADER â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function vistaHdr(){
   var esAdmin = st.usuario && st.usuario.rol==="admin";
   var cats = esAdmin ? CATS_TODAS : (st.usuario ? st.usuario.categorias : []);
@@ -293,22 +293,22 @@ function vistaHdr(){
       cats.map(c=>'<option value="'+c+'"'+(st.cat===c?" selected":"")+'>'+catLabelCorto(c)+'</option>').join("")+
     '</select>';
   } else {
-    // PF con exactamente 2 cats: botón que alterna
+    // PF con exactamente 2 cats: botÃ³n que alterna
     var otra = cats.find(c=>c!==st.cat)||cats[0];
-    chipCat = '<button class="chip-cat" data-alt-cat="'+esc(otra)+'">'+esc(catLabelCorto(st.cat||""))+' ▾</button>';
+    chipCat = '<button class="chip-cat" data-alt-cat="'+esc(otra)+'">'+esc(catLabelCorto(st.cat||""))+' â–¾</button>';
   }
   return '<div class="hdr">'+
     '<img src="assets/logo-casi-header.png" alt="">'+
     '<div class="hdr-name">'+
-      '<div class="hdr-name-t">Club Atlético de San Isidro</div>'+
+      '<div class="hdr-name-t">Club AtlÃ©tico de San Isidro</div>'+
       '<div class="hdr-name-s">Postemporada 2026-2027</div>'+
     '</div>'+
-    '<div class="hdr-mid">'+chipCat+'<span class="guardado-ok" id="gok">Guardado ✓</span></div>'+
-    '<button class="btn-menu" data-act="abrir-menu">☰</button>'+
+    '<div class="hdr-mid">'+chipCat+'<span class="guardado-ok" id="gok">Guardado âœ“</span></div>'+
+    '<button class="btn-menu" data-act="abrir-menu">â˜°</button>'+
   '</div>';
 }
 
-// ── CONTENIDO ─────────────────────────────────────────────
+// â”€â”€ CONTENIDO â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function vistaContenido(){
   switch(st.vista){
     case "rutinas":     return vistaRutinas();
@@ -321,24 +321,24 @@ function vistaContenido(){
   }
 }
 
-// ── LOGIN ─────────────────────────────────────────────────
+// â”€â”€ LOGIN â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function vistaLogin(){
   return '<div class="login-wrap">'+
     '<img src="assets/logo-casi.png" alt="" style="width:80px;height:80px;display:block;margin:0 auto 16px;border-radius:50%">'+
-    '<h1 class="cond">CASI · PF</h1>'+
+    '<h1 class="cond">CASI Â· PF</h1>'+
     '<div class="campo"><label>Mail</label><input id="l-mail" type="email" autocomplete="email" placeholder="tu@mail.com"></div>'+
-    '<div class="campo"><label>Contraseña</label><input id="l-pass" type="password" autocomplete="current-password"></div>'+
+    '<div class="campo"><label>ContraseÃ±a</label><input id="l-pass" type="password" autocomplete="current-password"></div>'+
     '<div class="er-login" id="l-err">'+esc(st.errLogin||st.err||"")+'</div>'+
     '<button class="btn-prim" id="l-btn">Ingresar</button>'+
     '<div style="text-align:center;margin-top:12px">'+
-      '<button class="link-txt" id="l-reset">Olvidé mi contraseña</button>'+
+      '<button class="link-txt" id="l-reset">OlvidÃ© mi contraseÃ±a</button>'+
     '</div>'+
     '<div style="text-align:center;margin-top:28px;font-size:12px;color:#555">'+
-      '<a href="index.html" style="text-decoration:underline">← Volver a la vista de los chicos</a>'+
+      '<a href="index.html" style="text-decoration:underline">â† Volver a la vista de los chicos</a>'+
     '</div></div>';
 }
 
-// ── TAB BAR ───────────────────────────────────────────────
+// â”€â”€ TAB BAR â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function tabBar(){
   var r=st.vista==="rutinas",s=st.vista==="seguimiento";
   var tipoCampo = st.tipo==="campo";
@@ -349,7 +349,7 @@ function tabBar(){
   '</div>';
 }
 
-// ── RUTINAS ───────────────────────────────────────────────
+// â”€â”€ RUTINAS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function vistaRutinas(){
   var semanas = generarSemanas(st.tempConfig, st.cat);
   var sem = semDatos(st.w);
@@ -359,17 +359,17 @@ function vistaRutinas(){
   var pendientes = st.sesiones.filter(s=>!s.libre && tieneBorador(s));
 
   var h = '<div class="contenido">';
-  // Pastillas de semana + botón ⋯ Semana
+  // Pastillas de semana + botÃ³n â‹¯ Semana
   h += '<div class="sem-row">'+
     '<div class="sem-scroll">'+
       semanas.map(s=>'<button class="'+(st.w===s.n?"on cond":"cond")+'" data-w="'+s.n+'">Sem. '+s.n+'</button>').join("")+
     '</div>'+
-    '<button class="btn-sem-mas" data-act="abrir-sem-panel">⋯ Semana</button>'+
+    '<button class="btn-sem-mas" data-act="abrir-sem-panel">â‹¯ Semana</button>'+
   '</div>';
 
   // Aviso publicado
   if(st.avisoPublicado){
-    h += '<div class="aviso-pub">Los chicos lo van a ver en hasta 15 minutos. <button data-act="cerrar-aviso">✕</button></div>';
+    h += '<div class="aviso-pub">Los chicos lo van a ver en hasta 15 minutos. <button data-act="cerrar-aviso">âœ•</button></div>';
   }
 
   // Semana libre
@@ -388,7 +388,7 @@ function vistaRutinas(){
         '</div>'+
       '</div>';
     } else {
-      h += '<div class="vacio">No hay sesiones en esta semana. Usá "+ Sesión" para agregar.</div>';
+      h += '<div class="vacio">No hay sesiones en esta semana. UsÃ¡ "+ SesiÃ³n" para agregar.</div>';
     }
   } else {
     st.sesiones.forEach((ses,i)=>{
@@ -414,7 +414,7 @@ function vistaRutinas(){
           detalleEditable(ses, i, sesDatos)+
         '</div>';
       } else {
-        var etqCerr = (st.tipo==="gym"?"DÍA ":"SESIÓN ")+(ses.orden||i+1);
+        var etqCerr = (st.tipo==="gym"?"DÃA ":"SESIÃ“N ")+(ses.orden||i+1);
         var nomCerr = (sesDatos.nombre||"").trim();
         h += '<div class="card-pf-wrap" data-ses-id="'+ses.id+'">'+
           chip+
@@ -431,15 +431,15 @@ function vistaRutinas(){
   }
   h += '</div>';
 
-  // Tarjetas "+ Sesión" y "+ Día libre"
+  // Tarjetas "+ SesiÃ³n" y "+ DÃ­a libre"
   h += '<div style="padding:0 16px 8px">'+
-    '<button class="add-ses-card" data-act="nueva-ses">+ '+(st.tipo==="gym"?"Día":"Sesión")+'</button>'+
-    '<button class="add-ses-card" style="font-size:14px;color:#777;border-color:#DDD" data-act="abrir-dia-libre">+ Día libre</button>'+
+    '<button class="add-ses-card" data-act="nueva-ses">+ '+(st.tipo==="gym"?"DÃ­a":"SesiÃ³n")+'</button>'+
+    '<button class="add-ses-card" style="font-size:14px;color:#777;border-color:#DDD" data-act="abrir-dia-libre">+ DÃ­a libre</button>'+
   '</div>';
 
   h += '</div>'; // contenido
 
-  // Botón Publicar sticky
+  // BotÃ³n Publicar sticky
   if(pendientes.length){
     var txt = pendientes.some(s=>s.publicado) ? "Publicar cambios ("+pendientes.length+")" : "Publicar ("+pendientes.length+")";
     h += '<div class="btn-publicar-wrap"><button class="btn-publicar" data-act="publicar-pendientes">'+txt+'</button></div>';
@@ -461,20 +461,20 @@ function datosPF(ses){
   return ses;
 }
 
-// ── Detalle editable inline ───────────────────────────────
+// â”€â”€ Detalle editable inline â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function detalleEditable(ses, indice, datos){
-  var etq = (st.tipo==="gym"?"DÍA ":"SESIÓN ")+(ses.orden||indice+1);
+  var etq = (st.tipo==="gym"?"DÃA ":"SESIÃ“N ")+(ses.orden||indice+1);
   var sugs = st.tipo==="gym" ? SUGS_GYM : SUGS_CAMPO;
 
   var h = '<div class="card op" style="border-radius:14px;overflow:hidden">';
-  // Cabecera con nombre editable y ⋯ de sesión
+  // Cabecera con nombre editable y â‹¯ de sesiÃ³n
   h += '<div class="top" style="cursor:default">'+
     '<span class="l" style="flex:1;min-width:0">'+
       '<span class="n">'+esc(etq)+'</span>'+
-      '<input class="edit-inline nm cond" data-field="ses-nombre" data-ses="'+ses.id+'" placeholder="Nombre de sesión (opcional)" value="'+esc(datos.nombre||"")+'">'+
+      '<input class="edit-inline nm cond" data-field="ses-nombre" data-ses="'+ses.id+'" placeholder="Nombre de sesiÃ³n (opcional)" value="'+esc(datos.nombre||"")+'">'+
       '<div class="sum" data-edit="ses-resumen" data-ses="'+ses.id+'" style="cursor:text;color:#888;font-size:12px" title="Tocar para editar resumen">'+(datos.resumen?esc(datos.resumen):'<span style="color:#CCC">Resumen (opcional, se ve en la tarjeta)</span>')+'</div>'+
     '</span>'+
-    '<button class="btn-tres-ptos" data-panel-ses="'+ses.id+'" style="margin-left:8px">⋯</button>'+
+    '<button class="btn-tres-ptos" data-panel-ses="'+ses.id+'" style="margin-left:8px">â‹¯</button>'+
     '<button class="btn-tres-ptos" style="margin-left:4px;border:0;background:none" data-cerrar="'+ses.id+'">'+ICON.up+'</button>'+
   '</div>';
 
@@ -483,7 +483,7 @@ function detalleEditable(ses, indice, datos){
   var bloques = datos.bloques||[];
   bloques.forEach((b,bi)=>{
     h += '<div class="bt-wrap" data-bi="'+bi+'">';
-    // Título de bloque editable
+    // TÃ­tulo de bloque editable
     h += '<button class="btn-bloque-titulo" data-field="bloque-titulo" data-ses="'+ses.id+'" data-bi="'+bi+'" title="Tocar para editar">'+esc(b.titulo||("BLOQUE "+(bi+1)))+'</button>';
     if(b.nota) h += '<div class="bn">'+esc(b.nota)+'</div>';
     // Ejercicios editables
@@ -495,13 +495,13 @@ function detalleEditable(ses, indice, datos){
         h += '<div class="en" data-edit="ej-nombre" data-ses="'+ses.id+'" data-bi="'+bi+'" data-ei="'+ei+'">'+esc(e.nombre)+'</div>';
         h += '<div class="ed" data-edit="ej-dosis" data-ses="'+ses.id+'" data-bi="'+bi+'" data-ei="'+ei+'">'+esc(e.dosis||"(sin dosis)")+'</div>';
       } else {
-        h += '<div class="ed" data-edit="ej-dosis" data-ses="'+ses.id+'" data-bi="'+bi+'" data-ei="'+ei+'">'+(e.dosis?esc(e.dosis):'<span style="color:#BBB">Dosis…</span>')+'</div>';
+        h += '<div class="ed" data-edit="ej-dosis" data-ses="'+ses.id+'" data-bi="'+bi+'" data-ei="'+ei+'">'+(e.dosis?esc(e.dosis):'<span style="color:#BBB">Dosisâ€¦</span>')+'</div>';
         h += '<div class="en" data-edit="ej-nombre" data-ses="'+ses.id+'" data-bi="'+bi+'" data-ei="'+ei+'" style="color:#BBB;font-weight:400;font-size:12px">+ Nombre (opcional)</div>';
       }
       if(e.nota) h += '<div class="eo">'+esc(e.nota)+'</div>';
       if(e.video) h += '<a class="vid" href="'+esc(e.video)+'" target="_blank" rel="noopener noreferrer">'+ICON.play+'Video</a>';
       h += '</div>';
-      h += '<button class="btn-mas-ej" data-panel-ej="'+ses.id+'" data-bi="'+bi+'" data-ei="'+ei+'">⋯</button>';
+      h += '<button class="btn-mas-ej" data-panel-ej="'+ses.id+'" data-bi="'+bi+'" data-ei="'+ei+'">â‹¯</button>';
       h += '</div>';
     });
     h += '<button class="add-ej-btn" data-add-ej="'+ses.id+'" data-bi="'+bi+'">+ Ejercicio</button>';
@@ -514,7 +514,7 @@ function detalleEditable(ses, indice, datos){
   return h;
 }
 
-// ── PANEL desde abajo ─────────────────────────────────────
+// â”€â”€ PANEL desde abajo â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function vistaPanel(){
   var p = st.panel;
   if(!p) return "";
@@ -523,7 +523,7 @@ function vistaPanel(){
   if(p.tipo==="menu"){
     var esAdmin = st.usuario && st.usuario.rol==="admin";
     h += '<div class="panel">'+
-      '<div class="panel-head"><h3>Menú</h3><button data-act="cerrar-panel">✕</button></div>'+
+      '<div class="panel-head"><h3>MenÃº</h3><button data-act="cerrar-panel">âœ•</button></div>'+
       '<button class="panel-item" data-act="ver-chico">Ver como chico</button>'+
       '<button class="panel-item" data-act="ir-papelera">Papelera</button>'+
       (esAdmin ? '<div class="panel-sep"></div>' : '')+
@@ -539,7 +539,7 @@ function vistaPanel(){
     var libreC = !!sem.libreCampo, libreG = !!sem.libreGym;
     var notaC = sem.notaCampo||"", notaG = sem.notaGym||"";
     h += '<div class="panel">'+
-      '<div class="panel-head"><h3>Opciones Semana '+st.w+'</h3><button data-act="cerrar-panel">✕</button></div>'+
+      '<div class="panel-head"><h3>Opciones Semana '+st.w+'</h3><button data-act="cerrar-panel">âœ•</button></div>'+
       '<div style="padding:8px 20px 20px;display:flex;flex-direction:column;gap:14px">'+
         '<label style="display:flex;align-items:center;gap:10px;font-size:16px;cursor:pointer;min-height:44px">'+
           '<input type="checkbox" id="chk-libre-c" '+(libreC?"checked":"")+' style="width:20px;height:20px">'+
@@ -569,13 +569,13 @@ function vistaPanel(){
     var cats = st.usuario.rol==="admin" ? CATS_TODAS : (st.usuario.categorias||[]);
     var otraCat = cats.find(c=>c!==st.cat);
     h += '<div class="panel">'+
-      '<div class="panel-head"><h3>Sesión</h3><button data-act="cerrar-panel">✕</button></div>'+
+      '<div class="panel-head"><h3>SesiÃ³n</h3><button data-act="cerrar-panel">âœ•</button></div>'+
       '<button class="panel-item" data-act-ses-dup="'+p.sesId+'">Duplicar</button>'+
       '<button class="panel-item" data-act-ses-historial="'+p.sesId+'">Historial</button>'+
       '<button class="panel-item" data-act-ord="'+p.sesId+'" data-dir="-1">Subir</button>'+
       '<button class="panel-item" data-act-ord="'+p.sesId+'" data-dir="1">Bajar</button>'+
       (otraCat ? '<button class="panel-item" data-act-ses-otra-cat="'+p.sesId+'">Copiar a '+esc(otraCat)+'</button>' : '')+
-      (!ses.libre ? '<button class="panel-item" data-act-ses-conv-libre="'+p.sesId+'">Convertir en día libre</button>' : '')+
+      (!ses.libre ? '<button class="panel-item" data-act-ses-conv-libre="'+p.sesId+'">Convertir en dÃ­a libre</button>' : '')+
       (ses.publicado ? '<button class="panel-item" data-act-ses-desp="'+p.sesId+'">Despublicar</button>' : '')+
       (ses.publicado && ses.borrador ? '<button class="panel-item rojo" data-act-ses-descartar="'+p.sesId+'">Descartar cambios</button>' : '')+
       '<div class="panel-sep"></div>'+
@@ -585,7 +585,7 @@ function vistaPanel(){
 
   } else if(p.tipo==="ej-opts"){
     h += '<div class="panel">'+
-      '<div class="panel-head"><h3>Ejercicio</h3><button data-act="cerrar-panel">✕</button></div>'+
+      '<div class="panel-head"><h3>Ejercicio</h3><button data-act="cerrar-panel">âœ•</button></div>'+
       '<button class="panel-item" data-ej-nota="'+p.sesId+'" data-bi="'+p.bi+'" data-ei="'+p.ei+'">Nota</button>'+
       '<button class="panel-item" data-ej-video="'+p.sesId+'" data-bi="'+p.bi+'" data-ei="'+p.ei+'">Video (link)</button>'+
       '<button class="panel-item" data-ej-subir="'+p.sesId+'" data-bi="'+p.bi+'" data-ei="'+p.ei+'">Subir</button>'+
@@ -598,29 +598,29 @@ function vistaPanel(){
   } else if(p.tipo==="pegar"){
     var sugs2 = st.tipo==="gym" ? SUGS_GYM : SUGS_CAMPO;
     h += '<div class="panel">'+
-      '<div class="panel-head"><h3>Pegar varios ejercicios</h3><button data-act="cerrar-panel">✕</button></div>'+
+      '<div class="panel-head"><h3>Pegar varios ejercicios</h3><button data-act="cerrar-panel">âœ•</button></div>'+
       '<div class="pegar-wrap">'+
-        '<div class="ayuda">Cada línea = un ejercicio. Si hay tab: antes del tab = nombre, después = dosis.</div>'+
-        '<textarea id="txt-pegar" placeholder="Pegá los ejercicios acá…"></textarea>'+
+        '<div class="ayuda">Cada lÃ­nea = un ejercicio. Si hay tab: antes del tab = nombre, despuÃ©s = dosis.</div>'+
+        '<textarea id="txt-pegar" placeholder="PegÃ¡ los ejercicios acÃ¡â€¦"></textarea>'+
         '<button class="btn-prim" id="btn-pegar" data-ses="'+p.sesId+'" data-bi="'+p.bi+'">Agregar</button>'+
       '</div>'+
     '</div>';
 
   } else if(p.tipo==="historial"){
     h += '<div class="panel" id="panel-historial">'+
-      '<div class="panel-head"><h3>Historial</h3><button data-act="cerrar-panel">✕</button></div>'+
-      '<div id="hist-body"><div class="vacio">Cargando…</div></div>'+
+      '<div class="panel-head"><h3>Historial</h3><button data-act="cerrar-panel">âœ•</button></div>'+
+      '<div id="hist-body"><div class="vacio">Cargandoâ€¦</div></div>'+
     '</div>';
 
   } else if(p.tipo==="motivo-libre"){
-    // Panel para nuevo día libre o convertir sesión en día libre
+    // Panel para nuevo dÃ­a libre o convertir sesiÃ³n en dÃ­a libre
     h += '<div class="panel">'+
-      '<div class="panel-head"><h3>Día libre</h3><button data-act="cerrar-panel">✕</button></div>'+
+      '<div class="panel-head"><h3>DÃ­a libre</h3><button data-act="cerrar-panel">âœ•</button></div>'+
       '<div style="padding:8px 20px 24px">'+
         '<label style="font-size:13px;color:#555;display:block;margin-bottom:6px">Motivo (opcional)</label>'+
-        '<input id="inp-motivo" class="edit-block" placeholder="Ej: Gimnasio cerrado, Feriado…" value="'+esc(p.motivo||"")+'" style="min-height:48px;font-size:16px">'+
+        '<input id="inp-motivo" class="edit-block" placeholder="Ej: Gimnasio cerrado, Feriadoâ€¦" value="'+esc(p.motivo||"")+'" style="min-height:48px;font-size:16px">'+
         '<div style="height:12px"></div>'+
-        '<button class="btn-prim" id="btn-motivo-ok" data-ses="'+(p.sesId||"")+'" style="width:100%;min-height:48px;font-size:16px">'+(p.sesId?"Convertir en día libre":"Agregar día libre")+'</button>'+
+        '<button class="btn-prim" id="btn-motivo-ok" data-ses="'+(p.sesId||"")+'" style="width:100%;min-height:48px;font-size:16px">'+(p.sesId?"Convertir en dÃ­a libre":"Agregar dÃ­a libre")+'</button>'+
       '</div>'+
     '</div>';
 
@@ -635,9 +635,12 @@ function vistaPanel(){
     });
     var r0Det=regsChico[0]||{};
     var nombreDet=r0Det.nombre||emailDet, apellidoDet=r0Det.apellido||"";
+    var esAdminDet=!!(st.usuario&&st.usuario.rol==="admin");
+    var nombreCompl=fmtJugador(apellidoDet,nombreDet);
     h+='<div class="panel">'+
-      '<div class="panel-head"><h3>'+esc(fmtJugador(apellidoDet,nombreDet))+'</h3><button data-act="cerrar-panel">✕</button></div>'+
+      '<div class="panel-head"><h3>'+esc(nombreCompl)+'</h3><button data-act="cerrar-panel">âœ•</button></div>'+
       '<div style="padding:2px 20px 8px"><div style="font-size:13px;color:#555">'+esc(emailDet)+'</div></div>'+
+      (p.err?'<div style="margin:0 20px 8px;padding:10px 12px;background:#FFF0F0;border-radius:8px;color:#A32D2D;font-size:13px">'+esc(p.err)+'</div>':'')+
       '<div style="max-height:60vh;overflow-y:auto;padding:0 20px 24px">'+
       (function(){
         if(!regsChico.length) return '<div style="color:#555;padding:12px 0">Sin registros.</div>';
@@ -652,22 +655,28 @@ function vistaPanel(){
           var rows="";
           if(campo.length) rows+=campo.map(function(r){
             var label=etqByIdTipo(resolverSesId(r),r.tipo);
-            var fecha=r.ts&&r.ts.toDate?r.ts.toDate().toLocaleString("es-AR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit",timeZone:"America/Argentina/Buenos_Aires"}):"—";
+            var fecha=r.ts&&r.ts.toDate?r.ts.toDate().toLocaleString("es-AR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit",timeZone:"America/Argentina/Buenos_Aires"}):"\u2014";
+            var labelSes=esc("Semana "+w+" \u00b7 Campo \u00b7 "+label);
             return '<div style="display:flex;align-items:center;gap:6px;padding:5px 0;border-bottom:1px solid #F5F5F5">'+
-              ICON_CAMPO_S+'<div><div style="font-weight:600;font-size:13px">'+esc(label)+'</div><div style="font-size:11px;color:#777">'+esc(fecha)+'</div></div></div>';
+              ICON_CAMPO_S+'<div style="flex:1"><div style="font-weight:600;font-size:13px">'+esc(label)+'</div><div style="font-size:11px;color:#777">'+esc(fecha)+'</div></div>'+
+              (esAdminDet?'<button data-borrar-reg-id="'+r.id+'" data-borrar-reg-email="'+esc(emailDet)+'" data-borrar-reg-cat="'+esc(st.cat)+'" data-borrar-reg-label="'+labelSes+'" data-borrar-reg-nombre="'+esc(nombreCompl)+'" style="flex:none;min-width:32px;min-height:32px;border:0;background:none;color:#A32D2D;font-size:16px;cursor:pointer;padding:0 4px">âœ•</button>':'')+
+            '</div>';
           }).join("");
           if(gym.length) rows+=gym.map(function(r){
             var label=etqByIdTipo(resolverSesId(r),r.tipo);
-            var fecha=r.ts&&r.ts.toDate?r.ts.toDate().toLocaleString("es-AR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit",timeZone:"America/Argentina/Buenos_Aires"}):"—";
+            var fecha=r.ts&&r.ts.toDate?r.ts.toDate().toLocaleString("es-AR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit",timeZone:"America/Argentina/Buenos_Aires"}):"\u2014";
+            var labelSes=esc("Semana "+w+" \u00b7 Gimnasio \u00b7 "+label);
             return '<div style="display:flex;align-items:center;gap:6px;padding:5px 0;border-bottom:1px solid #F5F5F5">'+
-              ICON_GYM_S+'<div><div style="font-weight:600;font-size:13px">'+esc(label)+'</div><div style="font-size:11px;color:#777">'+esc(fecha)+'</div></div></div>';
+              ICON_GYM_S+'<div style="flex:1"><div style="font-weight:600;font-size:13px">'+esc(label)+'</div><div style="font-size:11px;color:#777">'+esc(fecha)+'</div></div>'+
+              (esAdminDet?'<button data-borrar-reg-id="'+r.id+'" data-borrar-reg-email="'+esc(emailDet)+'" data-borrar-reg-cat="'+esc(st.cat)+'" data-borrar-reg-label="'+labelSes+'" data-borrar-reg-nombre="'+esc(nombreCompl)+'" style="flex:none;min-width:32px;min-height:32px;border:0;background:none;color:#A32D2D;font-size:16px;cursor:pointer;padding:0 4px">âœ•</button>':'')+
+            '</div>';
           }).join("");
           return '<div style="padding:4px 0 2px"><div style="font-weight:700;font-size:13px;color:#555;margin-bottom:2px">Semana '+w+'</div>'+rows+'</div>';
         }).join("");
       }())+
       '</div>'+
       (st.usuario&&st.usuario.rol==="admin"
-        ? '<div style="padding:0 20px 20px"><button class="panel-item rojo" style="width:100%" data-borrar-regs="'+esc(emailDet)+'" data-cat-regs="'+esc(st.cat)+'">Borrar registros</button></div>'
+        ? '<div style="padding:0 20px 20px"><button class="panel-item rojo" style="width:100%" data-borrar-regs="'+esc(emailDet)+'" data-cat-regs="'+esc(st.cat)+'">Borrar todos los registros</button></div>'
         : '')+
     '</div>';
 
@@ -676,21 +685,21 @@ function vistaPanel(){
     var esSelf=u.uid===st.usuario.uid;
     var activo=u.activo!==false;
     h+='<div class="panel">'+
-      '<div class="panel-head"><h3>'+esc(u.nombre||u.email||u.uid)+'</h3><button data-act="cerrar-panel">✕</button></div>'+
+      '<div class="panel-head"><h3>'+esc(u.nombre||u.email||u.uid)+'</h3><button data-act="cerrar-panel">âœ•</button></div>'+
       '<div style="padding:8px 20px 24px">'+
         '<div style="font-size:13px;color:#777;margin-bottom:14px">'+esc(u.email||"")+'</div>'+
-        // Categorías
-        '<div style="font-size:13px;font-weight:600;margin-bottom:8px">Categorías</div>'+
+        // CategorÃ­as
+        '<div style="font-size:13px;font-weight:600;margin-bottom:8px">CategorÃ­as</div>'+
         '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px">'+
           CATS_TODAS.map(c=>'<label style="display:flex;align-items:center;gap:4px;font-size:15px;cursor:pointer;min-height:40px">'+
             '<input type="checkbox" class="pf-edit-cat" value="'+c+'"'+(( u.categorias||[]).includes(c)?" checked":"")+' style="width:18px;height:18px">'+c+'</label>').join("")+
         '</div>'+
         '<div class="er" id="pf-edit-err"></div>'+
-        '<button class="btn-prim" id="btn-pf-cats" data-uid="'+esc(u.uid)+'" style="min-height:44px;width:100%;margin-bottom:12px">Guardar categorías</button>'+
+        '<button class="btn-prim" id="btn-pf-cats" data-uid="'+esc(u.uid)+'" style="min-height:44px;width:100%;margin-bottom:12px">Guardar categorÃ­as</button>'+
         // Password
-        '<button class="btn-sec" id="btn-pf-pass" data-uid="'+esc(u.uid)+'" data-email="'+esc(u.email||"")+'" style="min-height:44px;width:100%;margin-bottom:4px">Reenviar mail de contraseña</button>'+
+        '<button class="btn-sec" id="btn-pf-pass" data-uid="'+esc(u.uid)+'" data-email="'+esc(u.email||"")+'" style="min-height:44px;width:100%;margin-bottom:4px">Reenviar mail de contraseÃ±a</button>'+
         '<div style="font-size:11px;color:#999;margin-bottom:14px">Puede caer en spam.</div>'+
-        // Activar / Desactivar (no para sí mismo)
+        // Activar / Desactivar (no para sÃ­ mismo)
         (!esSelf?
           '<button class="btn-sec" id="btn-pf-toggle" data-uid="'+esc(u.uid)+'" data-activo="'+(activo?"true":"false")+'" style="min-height:44px;width:100%;color:'+(activo?"#A32D2D":"#1A6B00")+'">'+
             (activo?"Desactivar usuario":"Reactivar usuario")+
@@ -699,13 +708,13 @@ function vistaPanel(){
           '<button class="btn-sec" id="btn-pf-del" data-uid="'+esc(u.uid)+'" data-nombre="'+esc(u.nombre||u.email||u.uid)+'" style="min-height:44px;width:100%;color:#A32D2D;border-color:#A32D2D">Eliminar de la lista</button>'+
           '<div style="font-size:11px;color:#999;margin-top:4px;text-align:center">Elimina el registro. La cuenta de Auth queda en Firebase Console.</div>'
           :
-          '<div style="font-size:12px;color:#999;text-align:center">No podés modificarte a vos mismo.</div>')+
+          '<div style="font-size:12px;color:#999;text-align:center">No podÃ©s modificarte a vos mismo.</div>')+
       '</div>'+
     '</div>';
   } else if(p.tipo==="editar-campo"){
     var esNota = p.field==="ej-nota";
     h += '<div class="panel">'+
-      '<div class="panel-head"><h3>'+esc(p.label||"Editar")+'</h3><button data-act="cerrar-panel">✕</button></div>'+
+      '<div class="panel-head"><h3>'+esc(p.label||"Editar")+'</h3><button data-act="cerrar-panel">âœ•</button></div>'+
       '<div style="padding:8px 20px 24px">'+
         (esNota
           ? '<textarea id="campo-inline" class="edit-block" rows="6" style="font-size:16px;resize:vertical;white-space:pre-wrap" data-ses="'+p.sesId+'" data-field="'+p.field+'" data-bi="'+p.bi+'" data-ei="'+p.ei+'">'+esc(p.valor||"")+'</textarea>'
@@ -720,8 +729,8 @@ function vistaPanel(){
   return h;
 }
 
-// ── GUARDAR BORRADOR ──────────────────────────────────────
-// Autoguarda en Firestore: si publicado → campo "borrador"; si no → campos normales
+// â”€â”€ GUARDAR BORRADOR â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// Autoguarda en Firestore: si publicado â†’ campo "borrador"; si no â†’ campos normales
 async function guardarBorrador(sesId){
   var ses = st.sesiones.find(s=>s.id===sesId);
   if(!ses) return;
@@ -762,7 +771,7 @@ function mostrarGuardado(){
   el._t = setTimeout(()=>el.classList.remove("vis"), 2000);
 }
 
-// ── PUBLICAR PENDIENTES ───────────────────────────────────
+// â”€â”€ PUBLICAR PENDIENTES â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 async function publicarPendientes(){
   var pendientes = st.sesiones.filter(s=>!s.libre && tieneBorador(s));
   if(!pendientes.length) return;
@@ -773,7 +782,7 @@ async function publicarPendientes(){
       resumen: ses.borrador.resumen||"",
       bloques: ses.borrador.bloques||[],
     } : {};
-    // Guardar versión anterior antes de publicar
+    // Guardar versiÃ³n anterior antes de publicar
     var prev = await getDoc(doc(db,"sesiones",ses.id));
     if(prev.exists()){
       var colVer = collection(doc(db,"sesiones",ses.id),"versiones");
@@ -798,7 +807,7 @@ async function publicarPendientes(){
   render();
 }
 
-// ── NUEVA SESIÓN ──────────────────────────────────────────
+// â”€â”€ NUEVA SESIÃ“N â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 async function nuevaSesion(libre, motivo){
   var ord = st.sesiones.length ? Math.max(...st.sesiones.map(s=>s.orden||0))+1 : 1;
   var propBloque = st.tipo==="gym" ? "BLOQUE A" : "";
@@ -816,7 +825,7 @@ async function nuevaSesion(libre, motivo){
   }catch(e){ alert("Error: "+e.message); }
 }
 
-// ── OPERACIONES SOBRE SESIONES (desde panel) ──────────────
+// â”€â”€ OPERACIONES SOBRE SESIONES (desde panel) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 async function duplicarSesion(id){
   var ses = st.sesiones.find(s=>s.id===id);
   if(!ses) return;
@@ -834,7 +843,7 @@ async function duplicarSesion(id){
 
 async function eliminarSesion(id){
   var uid = st.usuario.uid;
-  // Guardar versión antes de eliminar
+  // Guardar versiÃ³n antes de eliminar
   var prev = await getDoc(doc(db,"sesiones",id));
   if(prev.exists()){
     var colVer = collection(doc(db,"sesiones",id),"versiones");
@@ -855,7 +864,7 @@ async function despublicarSesion(id){
 }
 
 async function descartarBorrador(id){
-  if(!confirm("Se borran los cambios sin publicar y queda como está en la web. ¿Descartar?")) return;
+  if(!confirm("Se borran los cambios sin publicar y queda como estÃ¡ en la web. Â¿Descartar?")) return;
   await updateDoc(doc(db,"sesiones",id),{borrador:null,actualizado:serverTimestamp(),actualizadoPor:st.usuario.uid});
   var idx = st.sesiones.findIndex(s=>s.id===id);
   if(idx>=0) st.sesiones[idx].borrador = null;
@@ -916,11 +925,11 @@ async function mostrarHistorial(id){
   var html = '<div style="padding:0 16px 20px">';
   snap.docs.forEach((d,i)=>{
     var v=d.data();
-    var fecha=v.guardadoEn?.toDate ? v.guardadoEn.toDate().toLocaleString("es-AR") : "—";
+    var fecha=v.guardadoEn?.toDate ? v.guardadoEn.toDate().toLocaleString("es-AR") : "â€”";
     html += '<div style="padding:10px 0;border-bottom:1px solid #F0F0F0">'+
-      '<div style="font-size:14px;font-weight:600">Versión '+(snap.docs.length-i)+'</div>'+
+      '<div style="font-size:14px;font-weight:600">VersiÃ³n '+(snap.docs.length-i)+'</div>'+
       '<div style="font-size:12px;color:#777">'+fecha+'</div>'+
-      '<button class="btn-sec" style="margin-top:6px;min-height:36px" data-restaurar-ver="'+id+'" data-ver-id="'+d.id+'">Restaurar esta versión</button>'+
+      '<button class="btn-sec" style="margin-top:6px;min-height:36px" data-restaurar-ver="'+id+'" data-ver-id="'+d.id+'">Restaurar esta versiÃ³n</button>'+
     '</div>';
   });
   el.innerHTML = html+'</div>';
@@ -938,7 +947,7 @@ async function restaurarVersion(sesId, verId){
   await cargarSesiones(); render();
 }
 
-// ── EDICIÓN INLINE ────────────────────────────────────────
+// â”€â”€ EDICIÃ“N INLINE â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 // Convierte un div de texto en input al tocarlo
 function activarEdicionInline(el){
   var field = el.dataset.edit;
@@ -953,7 +962,7 @@ function activarEdicionInline(el){
   if(field==="ej-dosis")    val = (datos.bloques[bi]?.ejercicios[ei]?.dosis)||"";
   if(field==="ses-resumen") val = datos.resumen||"";
 
-  var label = field==="ej-nombre" ? "Nombre del ejercicio" : field==="ses-resumen" ? "Resumen (vacío = automático)" : "Dosis";
+  var label = field==="ej-nombre" ? "Nombre del ejercicio" : field==="ses-resumen" ? "Resumen (vacÃ­o = automÃ¡tico)" : "Dosis";
   st.panel = {tipo:"editar-campo", sesId, field, bi, ei, valor:val, label};
   render();
 }
@@ -984,7 +993,7 @@ async function aplicarCampoInline(){
     if(datos.bloques[p.bi]) datos.bloques[p.bi].titulo=val;
   }
 
-  // Escribir de vuelta en la sesión en memoria
+  // Escribir de vuelta en la sesiÃ³n en memoria
   var idx2 = st.sesiones.findIndex(s=>s.id===p.sesId);
   if(idx2>=0){
     if(ses.publicado){
@@ -1000,7 +1009,7 @@ async function aplicarCampoInline(){
   await guardarBorrador(p.sesId);
 }
 
-// Nombre de sesión: edición directa en el input inline (blur)
+// Nombre de sesiÃ³n: ediciÃ³n directa en el input inline (blur)
 async function guardarNombreSes(input){
   var sesId = input.dataset.ses;
   var val = input.value.replace(/^\s+|\s+$/g,"");
@@ -1019,7 +1028,7 @@ async function guardarNombreSes(input){
   await guardarBorrador(sesId);
 }
 
-// Título de bloque: edición directa (blur)
+// TÃ­tulo de bloque: ediciÃ³n directa (blur)
 async function guardarTituloBloque(sesId, bi, val){
   val = val.replace(/^\s+|\s+$/g,"");
   var ses = st.sesiones.find(s=>s.id===sesId);
@@ -1034,7 +1043,7 @@ async function guardarTituloBloque(sesId, bi, val){
   await guardarBorrador(sesId);
 }
 
-// ── AGREGAR EJERCICIO / BLOQUE ────────────────────────────
+// â”€â”€ AGREGAR EJERCICIO / BLOQUE â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 async function agregarEjercicio(sesId, bi){
   var ses = st.sesiones.find(s=>s.id===sesId);
   if(!ses) return;
@@ -1126,18 +1135,18 @@ async function pegarVarios(sesId, bi, texto){
   await guardarBorrador(sesId);
 }
 
-// ── VISTAS SECUNDARIAS ─────────────────────────────────────
+// â”€â”€ VISTAS SECUNDARIAS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function vistaPapelera(){
   var h = '<div class="contenido">'+
     '<div style="padding:12px 16px 4px;display:flex;align-items:center;gap:8px">'+
-      '<button class="btn-sec" data-act="ir-rutinas">←</button>'+
+      '<button class="btn-sec" data-act="ir-rutinas">â†</button>'+
       '<span style="font-size:16px;font-weight:600">Papelera</span>'+
     '</div>';
   if(st.papelera.length===0){
-    h += '<div class="vacio">La papelera está vacía.</div>';
+    h += '<div class="vacio">La papelera estÃ¡ vacÃ­a.</div>';
   } else {
     st.papelera.forEach(ses=>{
-      var etq = (ses.tipo==="gym"?"DÍA ":"SESIÓN ")+(ses.orden||"?")+" | "+ses.categoria+" Sem."+ses.semana;
+      var etq = (ses.tipo==="gym"?"DÃA ":"SESIÃ“N ")+(ses.orden||"?")+" | "+ses.categoria+" Sem."+ses.semana;
       h += '<div class="papelera-row">'+
         '<div class="p-info">'+
           '<div style="font-size:15px;font-weight:600">'+esc(ses.nombre||etq)+'</div>'+
@@ -1150,7 +1159,7 @@ function vistaPapelera(){
   return h+'</div>'+tabBar();
 }
 
-// Tablas y seguimiento: conservo la lógica existente
+// Tablas y seguimiento: conservo la lÃ³gica existente
 
 var stTablas = { tablas: [], cargando: false, err: "" };
 async function cargarTablas(){
@@ -1191,7 +1200,7 @@ function leerTablasDom(){
   return tablas;
 }
 function vistaTablas(){
-  if(stTablas.cargando) return '<div class="contenido">'+tabBar()+'<div class="vacio">Cargando tablas…</div></div>';
+  if(stTablas.cargando) return '<div class="contenido">'+tabBar()+'<div class="vacio">Cargando tablasâ€¦</div></div>';
   var cats = st.usuario.rol==="admin" ? CATS_TODAS : (st.usuario.categorias||[]);
   var h = '<div class="contenido">'+tabBar();
   if(cats.length>1){
@@ -1216,8 +1225,8 @@ function tablasEditorRow(t, ti){
         '<option value="campo"'+(t.tipo==="campo"?" selected":"")+'>Campo</option>'+
         '<option value="gym"'+(t.tipo==="gym"?" selected":"")+'>Gimnasio</option>'+
       '</select>'+
-      '<input class="tbl-titulo" placeholder="Título" value="'+esc(t.titulo||"")+'" style="flex:1;min-height:34px;border-radius:6px;border:1px solid #DDD;padding:0 8px;font:14px Barlow,sans-serif">'+
-      '<button data-tbl-del="'+ti+'" style="color:#A32D2D;min-height:30px;padding:0 10px;border-radius:6px;border:1px solid #DDD;background:#FFF;font-size:13px">✕</button>'+
+      '<input class="tbl-titulo" placeholder="TÃ­tulo" value="'+esc(t.titulo||"")+'" style="flex:1;min-height:34px;border-radius:6px;border:1px solid #DDD;padding:0 8px;font:14px Barlow,sans-serif">'+
+      '<button data-tbl-del="'+ti+'" style="color:#A32D2D;min-height:30px;padding:0 10px;border-radius:6px;border:1px solid #DDD;background:#FFF;font-size:13px">âœ•</button>'+
     '</div>'+
     '<div style="padding:10px 12px">'+
       '<div style="display:flex;gap:6px;margin-bottom:6px;align-items:center">'+
@@ -1229,7 +1238,7 @@ function tablasEditorRow(t, ti){
       (t.filas||[]).map(function(f,fi){
         return '<div class="tbl-fila" style="display:flex;gap:4px;margin-bottom:4px">'+
           f.map(function(c){ return '<input class="tbl-celda" value="'+esc(c)+'" style="flex:1;min-height:30px;border-radius:6px;border:1px solid #DDD;padding:0 6px;font:13px Barlow,sans-serif">'; }).join("")+
-          '<button data-tbl-delfila="'+fi+'" style="min-height:30px;padding:0 8px;border-radius:6px;border:1px solid #DDD;background:#FFF;font-size:12px;color:#A32D2D">✕</button>'+
+          '<button data-tbl-delfila="'+fi+'" style="min-height:30px;padding:0 8px;border-radius:6px;border:1px solid #DDD;background:#FFF;font-size:12px;color:#A32D2D">âœ•</button>'+
         '</div>';
       }).join("")+
       '</div>'+
@@ -1239,7 +1248,7 @@ function tablasEditorRow(t, ti){
   return h;
 }
 
-// ── SEGUIMIENTO ────────────────────────────────────────────
+// â”€â”€ SEGUIMIENTO â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 var stSeg = { registros:[], sesiones:[], cargando:false, err:"", vista:"semana", semSeg:1, filtro:"todos", detChico:null };
 var stPF  = { lista:[], cargando:false, err:"" };
 
@@ -1258,7 +1267,7 @@ function semanaActualN(cfg, cat){
   return sems.length?sems[sems.length-1].n:1;
 }
 
-// Paginación: lee todos los docs de una query en páginas de 500
+// PaginaciÃ³n: lee todos los docs de una query en pÃ¡ginas de 500
 async function getAllDocs(baseQ){
   var all=[], last=null;
   while(true){
@@ -1271,7 +1280,7 @@ async function getAllDocs(baseQ){
   return all;
 }
 
-// Mapa tipo_semana_orden → sesionId para resolver registros huérfanos
+// Mapa tipo_semana_orden â†’ sesionId para resolver registros huÃ©rfanos
 var _sesOrdenMap=null;
 function getSesOrdenMap(){
   if(!_sesOrdenMap){
@@ -1292,12 +1301,32 @@ async function borrarRegistrosJugador(email, cat){
   var r0 = regs[0];
   var nombre = r0.apellido && r0.nombre ? r0.apellido+", "+r0.nombre : (r0.nombre||email);
   if(!confirm("Se van a borrar "+regs.length+" registro"+(regs.length!==1?"s":"")+" de "+nombre+" en "+cat+". No se puede deshacer.")) return;
-  for(var r of regs){
-    await deleteDoc(doc(db,"registros",r.id));
+  try{
+    for(var r of regs){
+      await deleteDoc(doc(db,"registros",r.id));
+    }
+  }catch(e){
+    st.panel={tipo:"det-chico",email:email,err:"Error al borrar: "+(e.message||String(e))};
+    render(); return;
   }
   st.panel=null;
   stSeg.registros=[]; stSeg.sesiones=[];
   await cargarDatosSeg();
+}
+
+async function borrarUnRegistro(regId, emailDet, cat, labelSes, nombreDet){
+  if(!confirm("Se va a borrar "+labelSes+" de "+nombreDet+". No se puede deshacer.")) return;
+  try{
+    await deleteDoc(doc(db,"registros",regId));
+  }catch(e){
+    st.panel={tipo:"det-chico",email:emailDet,err:"Error al borrar: "+(e.message||String(e))};
+    render(); return;
+  }
+  stSeg.registros=[]; stSeg.sesiones=[];
+  await cargarDatosSeg();
+  var queda=stSeg.registros.filter(r=>(r.email||r.nombre||r.id)===emailDet);
+  st.panel=queda.length?{tipo:"det-chico",email:emailDet}:null;
+  render();
 }
 
 async function cargarDatosSeg(){
@@ -1326,11 +1355,11 @@ function etqSesBox(ses){
   return (ses.tipo==="gym"?"G":"C")+(ses.orden||1);
 }
 function etqSesLabel(ses){
-  return ses.tipo==="gym"?"Día "+(ses.orden||1):"Sesión "+(ses.orden||1);
+  return ses.tipo==="gym"?"DÃ­a "+(ses.orden||1):"SesiÃ³n "+(ses.orden||1);
 }
 function etqByIdTipo(sesionId, tipo){
   var ses=stSeg.sesiones.find(s=>s.id===sesionId);
-  if(!ses) return tipo==="gym"?"Día ?":"Sesión ?";
+  if(!ses) return tipo==="gym"?"DÃ­a ?":"SesiÃ³n ?";
   return etqSesLabel(ses);
 }
 
@@ -1344,13 +1373,13 @@ function exportarCSV(){
     return ta-tb;
   });
   var SEP=";";
-  var lines=[["Apellido","Nombre","Mail","Tipo","Semana","Sesión","Fecha/hora"].join(SEP)];
+  var lines=[["Apellido","Nombre","Mail","Tipo","Semana","SesiÃ³n","Fecha/hora"].join(SEP)];
   rows.forEach(function(r){
     var label=etqByIdTipo(resolverSesId(r),r.tipo);
     var fecha=r.ts&&r.ts.toDate?r.ts.toDate().toLocaleString("es-AR",{day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit",timeZone:"America/Argentina/Buenos_Aires"}):"";
     lines.push([csvEsc(r.apellido||""),csvEsc(r.nombre||""),csvEsc(r.email||""),csvEsc(r.tipo||""),r.semana||"",csvEsc(label),csvEsc(fecha)].join(SEP));
   });
-  var blob=new Blob(["﻿"+lines.join("\n")],{type:"text/csv;charset=utf-8"});
+  var blob=new Blob(["ï»¿"+lines.join("\n")],{type:"text/csv;charset=utf-8"});
   var a=document.createElement("a"); a.href=URL.createObjectURL(blob);
   a.download="seguimiento-"+(st.cat||"cat")+".csv"; a.click();
 }
@@ -1362,10 +1391,10 @@ function vistaSeguimiento(){
     '<button class="'+(stSeg.vista==="semana"?"on":"")+'" data-seg-vista="semana">Esta semana</button>'+
     '<button class="'+(stSeg.vista==="acumulado"?"on":"")+'" data-seg-vista="acumulado">Acumulado</button>'+
   '</div>';
-  if(stSeg.cargando){ return h+'<div class="vacio">Cargando…</div></div>'; }
+  if(stSeg.cargando){ return h+'<div class="vacio">Cargandoâ€¦</div></div>'; }
   if(stSeg.err){ return h+'<div class="vacio" style="color:#A32D2D">'+esc(stSeg.err)+'</div></div>'; }
   h += stSeg.vista==="semana" ? segVistaSemana(semanas) : segVistaAcumulado();
-  h += '<button class="seg-btn-csv" data-act="seg-exportar">↓ Exportar CSV</button><div style="height:24px"></div>';
+  h += '<button class="seg-btn-csv" data-act="seg-exportar">â†“ Exportar CSV</button><div style="height:24px"></div>';
   return h+'</div>';
 }
 
@@ -1375,13 +1404,13 @@ function segVistaSemana(semanas){
     semanas.map(s=>'<button class="'+(sem===s.n?"on cond":"cond")+'" data-seg-sem="'+s.n+'">Sem. '+s.n+'</button>').join("")+
   '</div></div>';
 
-  // Sesiones publicadas de esta semana (sin días libres), campo primero, gym después, por orden
+  // Sesiones publicadas de esta semana (sin dÃ­as libres), campo primero, gym despuÃ©s, por orden
   var sesCampo=stSeg.sesiones.filter(s=>+s.semana===+sem&&s.tipo==="campo"&&!s.libre).sort((a,b)=>(a.orden||1)-(b.orden||1));
   var sesGym=stSeg.sesiones.filter(s=>+s.semana===+sem&&s.tipo==="gym"&&!s.libre).sort((a,b)=>(a.orden||1)-(b.orden||1));
   var todasSes=[...sesCampo,...sesGym];
   var N=todasSes.length;
 
-  // Registros de esta semana → mapa por email
+  // Registros de esta semana â†’ mapa por email
   var regsSem=stSeg.registros.filter(r=>+r.semana===+sem);
   var jugMap={};
   regsSem.forEach(function(r){
@@ -1389,7 +1418,7 @@ function segVistaSemana(semanas){
     if(!jugMap[k]) jugMap[k]={nombre:r.nombre||k,apellido:r.apellido||"",email:r.email||"",done:new Set()};
     var sid=resolverSesId(r); if(sid) jugMap[k].done.add(sid);
   });
-  // Incluir jugadores con 0 sesiones esta semana (que sí aparecen en otras)
+  // Incluir jugadores con 0 sesiones esta semana (que sÃ­ aparecen en otras)
   var todosEmails=new Set(stSeg.registros.map(r=>r.email||r.nombre||r.id));
   todosEmails.forEach(function(k){
     if(!jugMap[k]){
@@ -1483,7 +1512,7 @@ function segVistaAcumulado(){
     '<div class="seg-stat"><div class="seg-stat-n">'+sinAct2+'</div><div class="seg-stat-l">2 sem. sin actividad</div></div>'+
   '</div>';
   h+='<div>';
-  if(!jugList.length) h+='<div class="vacio">Sin registros aún.</div>';
+  if(!jugList.length) h+='<div class="vacio">Sin registros aÃºn.</div>';
   jugList.forEach(function(j){
     var pct=totalPos>0?Math.round(100*j.hecho.size/totalPos):0;
     var col=pct<50?"#A32D2D":pct<80?"#555":"#0A0A0A";
@@ -1509,17 +1538,17 @@ function vistaAltaPF(){
   var lista=stPF.lista;
   return '<div class="contenido">'+
     '<div style="padding:14px 16px 8px;display:flex;align-items:center;gap:8px">'+
-      '<button class="btn-sec" data-act="ir-rutinas">←</button>'+
+      '<button class="btn-sec" data-act="ir-rutinas">â†</button>'+
       '<span style="font-size:18px;font-weight:600;font-family:\'Barlow Condensed\',sans-serif">Profes</span>'+
     '</div>'+
-    // ── Lista primero ────────────────────────────────────────
+    // â”€â”€ Lista primero â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
     '<div style="padding:0 16px">'+
       (stPF.cargando?
-        '<div style="color:#555;font-size:14px;padding:12px 0">Cargando lista…</div>':
+        '<div style="color:#555;font-size:14px;padding:12px 0">Cargando listaâ€¦</div>':
        stPF.err?
         '<div style="color:#A32D2D;font-size:13px;padding:8px 0;background:#FFF0F0;border-radius:8px;padding:10px 12px;margin-bottom:8px">'+esc(stPF.err)+'</div>':
        !lista.length?
-        '<div style="color:#555;font-size:14px;padding:12px 0">Sin profes aún.</div>':
+        '<div style="color:#555;font-size:14px;padding:12px 0">Sin profes aÃºn.</div>':
        lista.map(function(u){
          var activo=u.activo!==false;
          var cats=(u.categorias||[]).map(c=>'<span style="font-size:11px;font-weight:600;padding:2px 7px;border-radius:9px;background:#F0F0F0;color:#444">'+esc(c)+'</span>').join(" ");
@@ -1534,19 +1563,19 @@ function vistaAltaPF(){
          '</div>';
        }).join(""))+
     '</div>'+
-    // ── Alta ────────────────────────────────────────────────
+    // â”€â”€ Alta â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
     '<div style="padding:4px 16px 0;border-top:1px solid #EEEEEE;margin-top:8px">'+
       '<div style="font-size:13px;font-weight:600;color:#555;margin:12px 0 8px">Dar de alta</div>'+
       '<div class="form-row"><label>Nombre</label><input id="pf-nombre" autocomplete="off"></div>'+
       '<div class="form-row"><label>Mail</label><input id="pf-mail" type="email" autocomplete="off"></div>'+
-      '<div class="form-row"><label>Categorías</label>'+
+      '<div class="form-row"><label>CategorÃ­as</label>'+
         '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:4px">'+
           CATS_TODAS.map(c=>'<label style="display:flex;align-items:center;gap:5px;font-size:15px;cursor:pointer;min-height:44px">'+
             '<input type="checkbox" class="pf-cat" value="'+c+'" style="width:18px;height:18px">'+c+'</label>').join("")+
         '</div>'+
       '</div>'+
       '<div class="er" id="alta-err"></div>'+
-      '<div style="font-size:12px;color:#555;margin-bottom:12px">El PF va a recibir un mail para elegir su contraseña.</div>'+
+      '<div style="font-size:12px;color:#555;margin-bottom:12px">El PF va a recibir un mail para elegir su contraseÃ±a.</div>'+
       '<button class="btn-prim" id="btn-alta-pf" style="min-height:48px;width:100%;font-size:16px">Dar de alta</button>'+
       '<div id="alta-ok" style="color:#1A6B00;font-size:14px;margin-top:8px"></div>'+
     '</div>'+
@@ -1558,7 +1587,7 @@ function vistaConfig(){
   var hgs = cfg.horariosGym||{};
   return '<div class="contenido">'+
     '<div style="padding:14px 16px 0;display:flex;align-items:center;gap:8px">'+
-      '<button class="btn-sec" data-act="ir-rutinas">←</button>'+
+      '<button class="btn-sec" data-act="ir-rutinas">â†</button>'+
       '<span style="font-size:18px;font-weight:600;font-family:\'Barlow Condensed\',sans-serif">Temporada</span>'+
     '</div>'+
     '<div style="padding:12px 16px">'+
@@ -1566,10 +1595,10 @@ function vistaConfig(){
       '<div class="form-row"><label>Inicio (lunes)</label><input id="cfg-inicio" type="date" value="'+esc(cfg.inicio||"")+'"></div>'+
       '<div class="form-row"><label>Fin</label><input id="cfg-fin" type="date" value="'+esc(cfg.fin||"")+'"></div>'+
       '<div style="font-size:13px;font-weight:600;color:#555;margin:16px 0 6px">Horarios de gimnasio</div>'+
-      '<div style="font-size:12px;color:#888;margin-bottom:10px">Si la categoría no tiene rutinas de gym, se muestra este texto en la pestaña Gimnasio. Dejalo vacío si no aplica.</div>'+
+      '<div style="font-size:12px;color:#888;margin-bottom:10px">Si la categorÃ­a no tiene rutinas de gym, se muestra este texto en la pestaÃ±a Gimnasio. Dejalo vacÃ­o si no aplica.</div>'+
       CATS_TODAS.map(c=>
         '<div class="form-row"><label style="min-width:46px">'+c+'</label>'+
-        '<input id="hg-'+c+'" value="'+esc(hgs[c]||"")+'" placeholder="Ej: Lunes y miércoles de 17.30 a 18.30hs"></div>'
+        '<input id="hg-'+c+'" value="'+esc(hgs[c]||"")+'" placeholder="Ej: Lunes y miÃ©rcoles de 17.30 a 18.30hs"></div>'
       ).join("")+
       '<div class="er" id="cfg-err"></div>'+
       '<button class="btn-prim" id="btn-guardar-cfg" style="min-height:48px;width:100%;font-size:16px;margin-bottom:12px">Guardar</button>'+
@@ -1578,7 +1607,7 @@ function vistaConfig(){
   '</div>'+tabBar();
 }
 
-// ── BIND DE EVENTOS ────────────────────────────────────────
+// â”€â”€ BIND DE EVENTOS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function bindEvents(){
   var ap = document.getElementById("app");
 
@@ -1594,8 +1623,8 @@ function bindEvents(){
   var lReset = document.getElementById("l-reset");
   if(lReset) lReset.addEventListener("click", async ()=>{
     var mail=document.getElementById("l-mail").value.trim();
-    if(!mail){document.getElementById("l-err").textContent="Ingresá tu mail primero."; return;}
-    try{ await sendPasswordResetEmail(auth,mail); document.getElementById("l-err").textContent=""; alert("Mail de recuperación enviado. Revisá spam."); }
+    if(!mail){document.getElementById("l-err").textContent="IngresÃ¡ tu mail primero."; return;}
+    try{ await sendPasswordResetEmail(auth,mail); document.getElementById("l-err").textContent=""; alert("Mail de recuperaciÃ³n enviado. RevisÃ¡ spam."); }
     catch(e){ document.getElementById("l-err").textContent=tradErr(e.code); }
   });
 
@@ -1628,17 +1657,17 @@ function bindEvents(){
     if(txt.trim()) pegarVarios(st.panel.sesId, +st.panel.bi, txt);
   });
 
-  // Día libre: confirmar motivo
+  // DÃ­a libre: confirmar motivo
   var btnMotivoOK = document.getElementById("btn-motivo-ok");
   if(btnMotivoOK) btnMotivoOK.addEventListener("click", async ()=>{
     var motivo = (document.getElementById("inp-motivo")?.value||"").replace(/^\s+|\s+$/g,"");
     var sesId = btnMotivoOK.dataset.ses;
     if(sesId){
-      // Convertir sesión existente en día libre
+      // Convertir sesiÃ³n existente en dÃ­a libre
       await updateDoc(doc(db,"sesiones",sesId),{libre:true,motivo,nombre:"",bloques:[],borrador:null,publicado:false,actualizado:serverTimestamp(),actualizadoPor:st.usuario.uid});
       st.sesAbierta=null;
     } else {
-      // Nueva sesión libre
+      // Nueva sesiÃ³n libre
       await nuevaSesion(true, motivo);
     }
     st.panel=null;
@@ -1651,20 +1680,20 @@ function bindEvents(){
   var campInline = document.getElementById("campo-inline");
   if(campInline) campInline.addEventListener("keydown",e=>{ if(e.key==="Enter"&&campInline.tagName!=="TEXTAREA"){e.preventDefault();aplicarCampoInline();} });
 
-  // Nombre de sesión (input inline blur)
+  // Nombre de sesiÃ³n (input inline blur)
   document.querySelectorAll('[data-field="ses-nombre"]').forEach(inp=>{
     inp.addEventListener("blur",()=>guardarNombreSes(inp));
     inp.addEventListener("keydown",e=>{ if(e.key==="Enter"){e.preventDefault();inp.blur();} });
   });
 
-  // Título de bloque (en detalle editable) → blur abre panel editar-campo
+  // TÃ­tulo de bloque (en detalle editable) â†’ blur abre panel editar-campo
   document.querySelectorAll('[data-field="bloque-titulo"]').forEach(btn=>{
     btn.addEventListener("click",()=>{
       var sesId=btn.dataset.ses, bi=+btn.dataset.bi;
       var ses=st.sesiones.find(s=>s.id===sesId);
       if(!ses) return;
       var val=datosPF(ses).bloques[bi]?.titulo||"";
-      st.panel={tipo:"editar-campo",sesId,field:"bloque-titulo",bi,ei:0,valor:val,label:"Título del bloque"};
+      st.panel={tipo:"editar-campo",sesId,field:"bloque-titulo",bi,ei:0,valor:val,label:"TÃ­tulo del bloque"};
       render();
     });
   });
@@ -1706,7 +1735,7 @@ function bindEvents(){
   var btnPfDel = document.getElementById("btn-pf-del");
   if(btnPfDel) btnPfDel.addEventListener("click", async function(){
     var uid=this.dataset.uid, nombre=this.dataset.nombre;
-    if(!confirm("¿Eliminar a "+nombre+" de la lista? La cuenta de Auth queda en Firebase Console y hay que borrarla a mano desde ahí.")) return;
+    if(!confirm("Â¿Eliminar a "+nombre+" de la lista? La cuenta de Auth queda en Firebase Console y hay que borrarla a mano desde ahÃ­.")) return;
     var errEl=document.getElementById("pf-edit-err");
     errEl.textContent="";
     try{
@@ -1723,7 +1752,7 @@ function bindEvents(){
     var accion=activoActual?"desactivar":"reactivar";
     var u=stPF.lista.find(x=>x.uid===uid);
     var nombre=u?u.nombre||u.email||uid:uid;
-    if(!confirm((activoActual?"¿Desactivar a ":"¿Reactivar a ")+nombre+"?"+(activoActual?" No va a poder ingresar.":""))) return;
+    if(!confirm((activoActual?"Â¿Desactivar a ":"Â¿Reactivar a ")+nombre+"?"+(activoActual?" No va a poder ingresar.":""))) return;
     var errEl=document.getElementById("pf-edit-err");
     errEl.textContent="";
     try{
@@ -1748,7 +1777,7 @@ function bindEvents(){
 }
 
 function onClickApp(ev){
-  var t = ev.target.closest("[data-act],[data-tab],[data-w],[data-cat],[data-alt-cat],[data-abrir],[data-cerrar],[data-panel-ses],[data-panel-ej],[data-panel-pegar],[data-add-ej],[data-add-bloque],[data-ej-nota],[data-ej-video],[data-ej-subir],[data-ej-bajar],[data-ej-del],[data-act-ses-dup],[data-act-ses-historial],[data-act-ord],[data-act-ses-otra-cat],[data-act-ses-conv-libre],[data-act-ses-desp],[data-act-ses-descartar],[data-act-ses-del],[data-restaurar],[data-restaurar-ver],[data-seg-vista],[data-seg-sem],[data-seg-filtro],[data-seg-det],[data-tbl-del],[data-tbl-addfila],[data-tbl-delfila],[data-tbl-addcol],[data-pf-uid],[data-borrar-regs]");
+  var t = ev.target.closest("[data-act],[data-tab],[data-w],[data-cat],[data-alt-cat],[data-abrir],[data-cerrar],[data-panel-ses],[data-panel-ej],[data-panel-pegar],[data-add-ej],[data-add-bloque],[data-ej-nota],[data-ej-video],[data-ej-subir],[data-ej-bajar],[data-ej-del],[data-act-ses-dup],[data-act-ses-historial],[data-act-ord],[data-act-ses-otra-cat],[data-act-ses-conv-libre],[data-act-ses-desp],[data-act-ses-descartar],[data-act-ses-del],[data-restaurar],[data-restaurar-ver],[data-seg-vista],[data-seg-sem],[data-seg-filtro],[data-seg-det],[data-tbl-del],[data-tbl-addfila],[data-tbl-delfila],[data-tbl-addcol],[data-pf-uid],[data-borrar-regs],[data-borrar-reg-id]");
   if(!t||t.disabled) return;
   var d = t.dataset;
 
@@ -1765,7 +1794,7 @@ function onClickApp(ev){
   // Clic en overlay del panel
   if(t.id==="panel-bg"){ st.panel=null; render(); return; }
 
-  // Navegación
+  // NavegaciÃ³n
   if(d.act==="ir-rutinas"){ st.vista="rutinas"; st.panel=null; render(); return; }
   if(d.act==="ir-papelera"){ st.vista="papelera"; st.panel=null; cargarPapelera().then(render); return; }
   if(d.act==="ir-alta"){ st.vista="alta-pf"; st.panel=null; stPF.lista=[]; cargarListaPF(); return; }
@@ -1781,7 +1810,7 @@ function onClickApp(ev){
   // Semana
   if(d.w){ st.w=+d.w; st.sesAbierta=null; cargarSesiones().then(render); return; }
 
-  // Categoría
+  // CategorÃ­a
   if(d.cat){ st.cat=d.cat; st.w=1; st.sesAbierta=null;
     if(st.vista==="tablas"){ stTablas.tablas=[]; cargarTablas(); }
     else cargarSesiones().then(render); return; }
@@ -1807,7 +1836,7 @@ function onClickApp(ev){
   if(d.ejBajar){ moverEjercicio(d.ejBajar,+d.bi,+d.ei,+1); return; }
   if(d.ejDel){ eliminarEjercicio(d.ejDel,+d.bi,+d.ei); return; }
 
-  // Opciones de sesión (desde panel)
+  // Opciones de sesiÃ³n (desde panel)
   if(d.actSesDup){ duplicarSesion(d.actSesDup); return; }
   if(d.actSesHistorial){ st.panel={tipo:"historial",sesId:d.actSesHistorial}; render(); mostrarHistorial(d.actSesHistorial); return; }
   if(d.actOrd){ reordenarSesion(d.actOrd, +d.dir); return; }
@@ -1816,6 +1845,7 @@ function onClickApp(ev){
   if(d.actSesDesp){ despublicarSesion(d.actSesDesp); return; }
   if(d.actSesDescartar){ descartarBorrador(d.actSesDescartar); return; }
   if(d.borrarRegs){ borrarRegistrosJugador(d.borrarRegs, d.catRegs); return; }
+  if(d.borrarRegId){ borrarUnRegistro(d.borrarRegId, d.borrarRegEmail, d.borrarRegCat, d.borrarRegLabel, d.borrarRegNombre); return; }
   if(d.actSesDel){ eliminarSesion(d.actSesDel); return; }
 
   if(d.restaurar){ restaurarSesion(d.restaurar); return; }
@@ -1831,7 +1861,7 @@ function onClickApp(ev){
   if(d.segDet){ st.panel={tipo:"det-chico",email:d.segDet}; render(); return; }
   if(d.act==="seg-exportar"){ exportarCSV(); return; }
 
-  // Lista PF — abrir panel
+  // Lista PF â€” abrir panel
   if(d.pfUid){ st.panel={tipo:"det-pf",uid:d.pfUid}; render(); return; }
 
   // Tablas
@@ -1843,7 +1873,7 @@ function onClickApp(ev){
   if(d.tblAddcol!==undefined){ stTablas.tablas=leerTablasDom(); var ti2=+d.tblAddcol; stTablas.tablas[ti2].columnas.push(""); stTablas.tablas[ti2].filas=stTablas.tablas[ti2].filas.map(f=>[...f,""]); render(); return; }
 }
 
-// ── HELPERS ────────────────────────────────────────────────
+// â”€â”€ HELPERS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 async function restaurarSesion(id){
   await updateDoc(doc(db,"sesiones",id),{eliminado:false,actualizadoPor:st.usuario.uid,actualizado:serverTimestamp()});
   await marcarCambio();
@@ -1871,8 +1901,8 @@ function generarSemanas(cfg, cat){
 function fmt(d){ return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
 
 function tradErr(code){
-  var m={"auth/invalid-email":"Mail no válido.","auth/user-not-found":"No existe una cuenta con ese mail.","auth/wrong-password":"Contraseña incorrecta.","auth/invalid-credential":"Mail o contraseña incorrectos.","auth/too-many-requests":"Demasiados intentos. Esperá unos minutos.","auth/user-disabled":"Esta cuenta está desactivada."};
-  return m[code]||"Error al ingresar. Verificá tus datos.";
+  var m={"auth/invalid-email":"Mail no vÃ¡lido.","auth/user-not-found":"No existe una cuenta con ese mail.","auth/wrong-password":"ContraseÃ±a incorrecta.","auth/invalid-credential":"Mail o contraseÃ±a incorrectos.","auth/too-many-requests":"Demasiados intentos. EsperÃ¡ unos minutos.","auth/user-disabled":"Esta cuenta estÃ¡ desactivada."};
+  return m[code]||"Error al ingresar. VerificÃ¡ tus datos.";
 }
 
 async function altaPF(){
@@ -1880,8 +1910,8 @@ async function altaPF(){
   var mail=document.getElementById("pf-mail").value.trim().toLowerCase();
   var cats=[...document.querySelectorAll(".pf-cat:checked")].map(c=>c.value);
   var errEl=document.getElementById("alta-err");
-  if(!nombre||!mail||!cats.length){ errEl.textContent="Completá todos los campos y elegí al menos una categoría."; return; }
-  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)){ errEl.textContent="Mail no válido."; return; }
+  if(!nombre||!mail||!cats.length){ errEl.textContent="CompletÃ¡ todos los campos y elegÃ­ al menos una categorÃ­a."; return; }
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)){ errEl.textContent="Mail no vÃ¡lido."; return; }
   errEl.textContent="";
   const { initializeApp } = await import("https://www.gstatic.com/firebasejs/11.1.0/firebase-app.js");
   const { getAuth:getAuth2, createUserWithEmailAndPassword, sendPasswordResetEmail:spr } =
@@ -1893,7 +1923,7 @@ async function altaPF(){
     var cred=await createUserWithEmailAndPassword(auth2,mail,pass);
     await spr(auth2,mail);
     await setDoc(doc(db,"usuarios",cred.user.uid),{nombre,email:mail,rol:"profe",categorias:cats,activo:true});
-    document.getElementById("alta-ok").textContent="PF dado de alta. Se envió un mail para elegir contraseña.";
+    document.getElementById("alta-ok").textContent="PF dado de alta. Se enviÃ³ un mail para elegir contraseÃ±a.";
     document.getElementById("pf-nombre").value=""; document.getElementById("pf-mail").value="";
     document.querySelectorAll(".pf-cat").forEach(c=>c.checked=false);
     cargarListaPF(); // refrescar lista
@@ -1904,7 +1934,7 @@ async function guardarConfig(){
   var nombre=document.getElementById("cfg-nombre").value.trim();
   var inicio=document.getElementById("cfg-inicio").value;
   var fin=document.getElementById("cfg-fin").value;
-  if(!nombre||!inicio||!fin){ document.getElementById("cfg-err").textContent="Completá todos los campos."; return; }
+  if(!nombre||!inicio||!fin){ document.getElementById("cfg-err").textContent="CompletÃ¡ todos los campos."; return; }
   var horariosGym={};
   CATS_TODAS.forEach(c=>{
     var v=(document.getElementById("hg-"+c)||{value:""}).value.trim();
@@ -1914,10 +1944,11 @@ async function guardarConfig(){
     await setDoc(doc(db,"config/temporada"),{nombre,inicio,fin,categorias:CATS_TODAS,horariosGym},{merge:true});
     await marcarCambio();
     st.tempConfig={nombre,inicio,fin,categorias:CATS_TODAS,horariosGym};
-    alert("Configuración guardada.");
+    alert("ConfiguraciÃ³n guardada.");
     render();
   }catch(e){ document.getElementById("cfg-err").textContent="Error: "+e.message; }
 }
 </script>
 </body>
 </html>
+
