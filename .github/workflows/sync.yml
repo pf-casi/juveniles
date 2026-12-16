@@ -26,7 +26,7 @@ jobs:
           node-version: '20'
 
       - name: Instalar firebase-admin
-        run: npm install firebase-admin
+        run: npm install firebase-admin@13
 
       - name: Correr sync.js
         id: sync

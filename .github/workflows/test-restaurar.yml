@@ -30,14 +30,14 @@ jobs:
         run: npm install -g firebase-tools@15
 
       - name: Instalar firebase-admin
-        run: npm install firebase-admin
+        run: npm install firebase-admin@13
 
       - name: Crear backup de prueba
         run: |
-          mkdir -p /tmp/backup-test/2026-01-01
           python3 -c "
 import json, os
 d = '/tmp/backup-test/2026-01-01'
+os.makedirs(d, exist_ok=True)
 
 json.dump([
   {'id':'ses_m17_1','categoria':'M17','tipo':'campo','semana':1,'orden':1,'nombre':'Sesion M17','publicado':True,'origen':'importacion'},
@@ -83,6 +83,7 @@ print('Backup de prueba creado en', d)
           fi
           grep -q "SIMULAR: se restaurarian" /tmp/out1.txt || \
             { echo "FALLO: se esperaba que hubiera docs nuevos para simular"; exit 1; }
+          echo "OK: simulacion reporta docs nuevos"
         env:
           FIRESTORE_EMULATOR_HOST: localhost:8080
           GCLOUD_PROJECT: test-restaurar
@@ -104,6 +105,7 @@ print('Backup de prueba creado en', d)
           fi
           grep -q "Restauracion completa" /tmp/out2.txt || \
             { echo "FALLO: se esperaba confirmacion de restauracion completa"; exit 1; }
+          echo "OK: restauracion completa"
         env:
           FIRESTORE_EMULATOR_HOST: localhost:8080
           GCLOUD_PROJECT: test-restaurar
@@ -137,7 +139,7 @@ print('Backup de prueba creado en', d)
           INPUT_COLECCIONES: "sesiones,registros,semanas,tablas"
           INPUT_MODO: "simular"
 
-      - name: "Paso 4: restaurar con filtro de categoria M17"
+      - name: "Paso 4: restaurar-modificados con categoria M17"
         run: |
           set +e
           node scripts/restaurar.js > /tmp/out4.txt 2>&1
@@ -148,7 +150,8 @@ print('Backup de prueba creado en', d)
             exit 1
           fi
           grep -q "Restauracion completa" /tmp/out4.txt || \
-            { echo "FALLO: restaurar por categoria fallo"; exit 1; }
+            { echo "FALLO: restaurar-modificados por categoria fallo"; exit 1; }
+          echo "OK: restaurar-modificados por categoria M17"
         env:
           FIRESTORE_EMULATOR_HOST: localhost:8080
           GCLOUD_PROJECT: test-restaurar
@@ -156,4 +159,43 @@ print('Backup de prueba creado en', d)
           INPUT_FECHA: "2026-01-01"
           INPUT_CATEGORIA: "M17"
           INPUT_COLECCIONES: "sesiones,registros,semanas"
+          INPUT_MODO: "restaurar-modificados"
+
+      - name: "Paso 5: restaurar-modificados con 'todas' debe fallar"
+        run: |
+          set +e
+          node scripts/restaurar.js > /tmp/out5.txt 2>&1
+          NODE_EXIT=$?
+          cat /tmp/out5.txt
+          if [ $NODE_EXIT -eq 0 ]; then
+            echo "FALLO: restaurar-modificados con 'todas' debia rechazarse"
+            exit 1
+          fi
+          echo "OK: rechazado correctamente"
+        env:
+          FIRESTORE_EMULATOR_HOST: localhost:8080
+          GCLOUD_PROJECT: test-restaurar
+          BACKUP_DIR: /tmp/backup-test
+          INPUT_FECHA: "2026-01-01"
+          INPUT_CATEGORIA: "todas"
+          INPUT_COLECCIONES: "sesiones"
+          INPUT_MODO: "restaurar-modificados"
+
+      - name: "Paso 6: modo restaurar sin confirmar no escribe en base real"
+        run: |
+          set +e
+          FIRESTORE_EMULATOR_HOST="" node scripts/restaurar.js > /tmp/out6.txt 2>&1
+          NODE_EXIT=$?
+          cat /tmp/out6.txt
+          grep -q "CANCELADO" /tmp/out6.txt || \
+          grep -q "ERROR" /tmp/out6.txt || \
+            { echo "FALLO: se esperaba rechazo sin confirmar o sin credencial"; exit 1; }
+          echo "OK: rechazo sin confirmar"
+        env:
+          GCLOUD_PROJECT: test-restaurar
+          BACKUP_DIR: /tmp/backup-test
+          INPUT_FECHA: "2026-01-01"
+          INPUT_CATEGORIA: "M17"
+          INPUT_COLECCIONES: "sesiones"
           INPUT_MODO: "restaurar"
+          INPUT_CONFIRMAR: ""

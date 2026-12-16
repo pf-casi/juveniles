@@ -1,5 +1,9 @@
 name: Restaurar desde backup
 
+# Este workflow escribe en la BASE REAL de Firestore.
+# - "simular" solo lee y reporta diferencias, no escribe nada.
+# - "restaurar" y "restaurar-modificados" requieren tipear RESTAURAR en "confirmar".
+
 on:
   workflow_dispatch:
     inputs:
@@ -8,7 +12,7 @@ on:
         required: true
         type: string
       categoria:
-        description: "Categoría"
+        description: "Categoria (restaurar-modificados no acepta 'todas')"
         required: true
         type: choice
         options:
@@ -22,7 +26,7 @@ on:
           - M19
           - PS
       colecciones:
-        description: "Qué restaurar (comma-separated)"
+        description: "Que restaurar (comma-separated)"
         required: true
         default: "sesiones,registros,semanas,tablas"
         type: string
@@ -34,31 +38,28 @@ on:
         options:
           - simular
           - restaurar
+          - restaurar-modificados
+      confirmar:
+        description: "Para escribir en la base real, tipear exactamente: RESTAURAR"
+        required: false
+        default: ""
+        type: string
 
 jobs:
   restaurar:
-    name: "[${{ inputs.modo }}] ${{ inputs.categoria }} · ${{ inputs.fecha }}"
+    name: "[${{ inputs.modo }}] ${{ inputs.categoria }} | ${{ inputs.fecha }}"
     runs-on: ubuntu-latest
 
     steps:
       - uses: actions/checkout@v4
-
-      - name: Java 21 (emulador)
-        uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: "21"
 
       - name: Node 22
         uses: actions/setup-node@v4
         with:
           node-version: "22"
 
-      - name: Instalar firebase-tools
-        run: npm install -g firebase-tools@15
-
-      - name: Instalar dependencias del script
-        run: npm install firebase-admin
+      - name: Instalar firebase-admin
+        run: npm install firebase-admin@13
 
       - name: Clonar backup (deploy key)
         uses: webfactory/ssh-agent@v0.9.0
@@ -66,43 +67,15 @@ jobs:
           ssh-private-key: ${{ secrets.BACKUP_DEPLOY_KEY }}
 
       - name: Clonar repo de backup
-        run: |
-          git clone git@github.com:pf-casi/juveniles-backup.git ../juveniles-backup
+        run: git clone git@github.com:pf-casi/juveniles-backup.git ../juveniles-backup
 
-      - name: Iniciar emulador Firestore
-        run: |
-          firebase emulators:start --only firestore \
-            --project test-restaurar &
-          for i in $(seq 1 30); do
-            curl -s http://localhost:8080 > /dev/null 2>&1 && break
-            sleep 2
-          done
-          curl -sf http://localhost:8080 || { echo "ERROR: emulador no arrancó"; exit 1; }
-
-      - name: Correr restaurar.js
+      - name: Restaurar (base real)
         run: node scripts/restaurar.js
         env:
-          FIRESTORE_EMULATOR_HOST: localhost:8080
-          GCLOUD_PROJECT: test-restaurar
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
           BACKUP_DIR: ../juveniles-backup
           INPUT_FECHA:       ${{ inputs.fecha }}
           INPUT_CATEGORIA:   ${{ inputs.categoria }}
           INPUT_COLECCIONES: ${{ inputs.colecciones }}
           INPUT_MODO:        ${{ inputs.modo }}
-
-# ──────────────────────────────────────────────────────────
-# Para restaurar en la base real, reemplazá el paso
-# "Iniciar emulador" y "Correr restaurar.js" por:
-#
-#   - name: Correr restaurar.js (producción)
-#     run: node scripts/restaurar.js
-#     env:
-#       FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
-#       BACKUP_DIR: ../juveniles-backup
-#       INPUT_FECHA:       ${{ inputs.fecha }}
-#       INPUT_CATEGORIA:   ${{ inputs.categoria }}
-#       INPUT_COLECCIONES: ${{ inputs.colecciones }}
-#       INPUT_MODO:        ${{ inputs.modo }}
-#
-# Nunca borres ese secreto del workflow de backup.
-# ──────────────────────────────────────────────────────────
+          INPUT_CONFIRMAR:   ${{ inputs.confirmar }}
