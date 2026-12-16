@@ -165,9 +165,9 @@ async function procesarColeccion(nombre) {
   console.log(`  Nuevos (faltan en Firestore):   ${nuevos}`);
   console.log(`  Cambiaron desde el backup:      ${cambiaron}`);
   console.log(`  Sin cambios:                    ${iguales}`);
-  if (simular && nuevos > 0)    console.log(`  → SIMULAR: se restaurarían ${nuevos} documentos nuevos`);
-  if (simular && cambiaron > 0) console.log(`  → SIMULAR: ${cambiaron} documentos difieren (no se pisarían, restaurar solo agrega)`);
-  if (!simular && nuevos > 0)   console.log(`  → RESTAURAR: ${nuevos} documentos escritos`);
+  if (simular && nuevos > 0)    console.log(`  -> SIMULAR: se restaurarian ${nuevos} documentos nuevos`);
+  if (simular && cambiaron > 0) console.log(`  -> SIMULAR: ${cambiaron} documentos difieren (no se pisarian, restaurar solo agrega)`);
+  if (!simular && nuevos > 0)   console.log(`  -> RESTAURAR: ${nuevos} documentos escritos`);
 }
 
 // ── Main ──────────────────────────────────────────────────
@@ -177,5 +177,5 @@ for (const col of colecciones) {
 
 console.log("\n" + "─".repeat(50));
 console.log(simular
-  ? "Simulación completa. Nada fue escrito."
-  : "Restauración completa. Solo se agregaron documentos faltantes; nada fue borrado.");
+  ? "Simulacion completa. Nada fue escrito."
+  : "Restauracion completa. Solo se agregaron documentos faltantes; nada fue borrado.");

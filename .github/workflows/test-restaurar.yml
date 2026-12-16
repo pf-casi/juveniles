@@ -35,33 +35,31 @@ jobs:
       - name: Crear backup de prueba
         run: |
           mkdir -p /tmp/backup-test/2026-01-01
-          # 3 sesiones (una de M17, una de PS)
-          cat > /tmp/backup-test/2026-01-01/sesiones.json << 'EOF'
-          [
-            {"id":"ses_m17_1","categoria":"M17","tipo":"campo","semana":1,"orden":1,"nombre":"Sesión M17","publicado":true,"origen":"importacion"},
-            {"id":"ses_ps_1","categoria":"PS","tipo":"campo","semana":1,"orden":1,"nombre":"Sesión PS","publicado":true,"origen":"importacion"},
-            {"id":"ses_m14_1","categoria":"M14","tipo":"campo","semana":1,"orden":1,"nombre":"Sesión M14","publicado":true,"origen":"importacion"}
-          ]
-          EOF
-          # 2 registros (SIN datos personales: email/nombre de prueba)
-          cat > /tmp/backup-test/2026-01-01/registros.json << 'EOF'
-          [
-            {"id":"ses_m17_1_aabbcc","sesionId":"ses_m17_1","categoria":"M17","tipo":"campo","semana":1,"orden":1,"nombre":"Test","apellido":"User","email":"test@test.com","ts":{"_seconds":1700000000,"_nanoseconds":0}},
-            {"id":"ses_ps_1_ddeeff","sesionId":"ses_ps_1","categoria":"PS","tipo":"campo","semana":1,"orden":1,"nombre":"Test","apellido":"User","email":"test@test.com","ts":{"_seconds":1700000001,"_nanoseconds":0}}
-          ]
-          EOF
-          # 1 semana
-          cat > /tmp/backup-test/2026-01-01/semanas.json << 'EOF'
-          [
-            {"id":"M17_1","categoria":"M17","n":1,"inicio":"2026-12-01"}
-          ]
-          EOF
-          # 1 tabla
-          cat > /tmp/backup-test/2026-01-01/tablas.json << 'EOF'
-          [
-            {"id":"M17","tipo":"campo","titulo":"Tabla test","columnas":["A","B"],"filas":[["1","2"]]}
-          ]
-          EOF
+          python3 -c "
+import json, os
+d = '/tmp/backup-test/2026-01-01'
+
+json.dump([
+  {'id':'ses_m17_1','categoria':'M17','tipo':'campo','semana':1,'orden':1,'nombre':'Sesion M17','publicado':True,'origen':'importacion'},
+  {'id':'ses_ps_1', 'categoria':'PS', 'tipo':'campo','semana':1,'orden':1,'nombre':'Sesion PS', 'publicado':True,'origen':'importacion'},
+  {'id':'ses_m14_1','categoria':'M14','tipo':'campo','semana':1,'orden':1,'nombre':'Sesion M14','publicado':True,'origen':'importacion'},
+], open(d+'/sesiones.json','w'))
+
+json.dump([
+  {'id':'ses_m17_1_aabbcc','sesionId':'ses_m17_1','categoria':'M17','tipo':'campo','semana':1,'orden':1,'nombre':'Test','apellido':'User','email':'test@test.com','ts':{'_seconds':1700000000,'_nanoseconds':0}},
+  {'id':'ses_ps_1_ddeeff', 'sesionId':'ses_ps_1', 'categoria':'PS', 'tipo':'campo','semana':1,'orden':1,'nombre':'Test','apellido':'User','email':'test@test.com','ts':{'_seconds':1700000001,'_nanoseconds':0}},
+], open(d+'/registros.json','w'))
+
+json.dump([
+  {'id':'M17_1','categoria':'M17','n':1,'inicio':'2026-12-01'},
+], open(d+'/semanas.json','w'))
+
+json.dump([
+  {'id':'M17','tipo':'campo','titulo':'Tabla test','columnas':['A','B'],'filas':[['1','2']]},
+], open(d+'/tablas.json','w'))
+
+print('Backup de prueba creado en', d)
+"
 
       - name: Iniciar emulador Firestore
         run: |
@@ -71,13 +69,13 @@ jobs:
             curl -s http://localhost:8080 > /dev/null 2>&1 && break
             sleep 2
           done
-          curl -sf http://localhost:8080 || { echo "ERROR: emulador no arrancó"; exit 1; }
+          curl -sf http://localhost:8080 || { echo "ERROR: emulador no aranco"; exit 1; }
 
-      - name: "Paso 1: simular (emulador vacío → debe reportar docs nuevos)"
+      - name: "Paso 1: simular (emulador vacio - debe reportar docs nuevos)"
         run: |
-          OUTPUT=$(node scripts/restaurar.js)
+          OUTPUT=$(node scripts/restaurar.js 2>&1)
           echo "$OUTPUT"
-          echo "$OUTPUT" | grep -q "SIMULAR: se restaurarían" || \
+          echo "$OUTPUT" | grep -q "SIMULAR: se restaurarian" || \
             { echo "FALLO: se esperaba que hubiera docs nuevos para simular"; exit 1; }
         env:
           FIRESTORE_EMULATOR_HOST: localhost:8080
@@ -90,10 +88,10 @@ jobs:
 
       - name: "Paso 2: restaurar (escribe los docs en el emulador)"
         run: |
-          OUTPUT=$(node scripts/restaurar.js)
+          OUTPUT=$(node scripts/restaurar.js 2>&1)
           echo "$OUTPUT"
-          echo "$OUTPUT" | grep -q "Restauración completa" || \
-            { echo "FALLO: se esperaba confirmación de restauración completa"; exit 1; }
+          echo "$OUTPUT" | grep -q "Restauracion completa" || \
+            { echo "FALLO: se esperaba confirmacion de restauracion completa"; exit 1; }
         env:
           FIRESTORE_EMULATOR_HOST: localhost:8080
           GCLOUD_PROJECT: test-restaurar
@@ -103,13 +101,16 @@ jobs:
           INPUT_COLECCIONES: "sesiones,registros,semanas,tablas"
           INPUT_MODO: "restaurar"
 
-      - name: "Paso 3: simular de nuevo (todos los docs ya están → 0 nuevos)"
+      - name: "Paso 3: simular de nuevo (todos ya estan - 0 nuevos)"
         run: |
-          OUTPUT=$(node scripts/restaurar.js)
+          OUTPUT=$(node scripts/restaurar.js 2>&1)
           echo "$OUTPUT"
-          echo "$OUTPUT" | grep "Nuevos (faltan en Firestore):" | grep -v ": 0" && \
-            { echo "FALLO: después de restaurar no deberían faltar docs"; exit 1; } || true
-          echo "OK: 0 docs nuevos después de restaurar"
+          # Verificar que no haya ninguna coleccion con docs nuevos
+          if echo "$OUTPUT" | grep "Nuevos (faltan en Firestore):" | grep -v ": 0"; then
+            echo "FALLO: despues de restaurar no deberian faltar docs"
+            exit 1
+          fi
+          echo "OK: 0 docs nuevos despues de restaurar"
         env:
           FIRESTORE_EMULATOR_HOST: localhost:8080
           GCLOUD_PROJECT: test-restaurar
@@ -119,12 +120,12 @@ jobs:
           INPUT_COLECCIONES: "sesiones,registros,semanas,tablas"
           INPUT_MODO: "simular"
 
-      - name: "Paso 4: restaurar con filtro de categoría M17"
+      - name: "Paso 4: restaurar con filtro de categoria M17"
         run: |
-          OUTPUT=$(node scripts/restaurar.js)
+          OUTPUT=$(node scripts/restaurar.js 2>&1)
           echo "$OUTPUT"
-          echo "$OUTPUT" | grep -q "Restauración completa" || \
-            { echo "FALLO: restaurar por categoría falló"; exit 1; }
+          echo "$OUTPUT" | grep -q "Restauracion completa" || \
+            { echo "FALLO: restaurar por categoria fallo"; exit 1; }
         env:
           FIRESTORE_EMULATOR_HOST: localhost:8080
           GCLOUD_PROJECT: test-restaurar
