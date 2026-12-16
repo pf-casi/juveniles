@@ -446,7 +446,7 @@ function tieneBorador(ses){
 function datosPF(ses){
   // Si tiene borrador pendiente, muestra el borrador. Sino, los datos normales.
   if(ses.borrador){
-    return {...ses, nombre:ses.borrador.nombre||ses.nombre||"", bloques:ses.borrador.bloques||ses.bloques||[], libre:ses.borrador.libre!==undefined?ses.borrador.libre:ses.libre, motivo:ses.borrador.motivo||ses.motivo||""};
+    return {...ses, nombre:ses.borrador.nombre||ses.nombre||"", resumen:ses.borrador.resumen!==undefined?ses.borrador.resumen:(ses.resumen||""), bloques:ses.borrador.bloques||ses.bloques||[], libre:ses.borrador.libre!==undefined?ses.borrador.libre:ses.libre, motivo:ses.borrador.motivo||ses.motivo||""};
   }
   return ses;
 }
@@ -462,6 +462,7 @@ function detalleEditable(ses, indice, datos){
     '<span class="l" style="flex:1;min-width:0">'+
       '<span class="n">'+esc(etq)+'</span>'+
       '<input class="edit-inline nm cond" data-field="ses-nombre" data-ses="'+ses.id+'" placeholder="Nombre de sesión (opcional)" value="'+esc(datos.nombre||"")+'">'+
+      '<div class="sum" data-edit="ses-resumen" data-ses="'+ses.id+'" style="cursor:text;color:#888;font-size:12px" title="Tocar para editar resumen">'+(datos.resumen?esc(datos.resumen):'<span style="color:#CCC">Resumen (opcional, se ve en la tarjeta)</span>')+'</div>'+
     '</span>'+
     '<button class="btn-tres-ptos" data-panel-ses="'+ses.id+'" style="margin-left:8px">⋯</button>'+
     '<button class="btn-tres-ptos" style="margin-left:4px;border:0;background:none" data-cerrar="'+ses.id+'">'+ICON.up+'</button>'+
@@ -709,6 +710,7 @@ async function guardarBorrador(sesId){
   if(!ses) return;
   var borrador = {
     nombre: ses._edit_nombre !== undefined ? ses._edit_nombre : (ses.borrador?.nombre||ses.nombre||""),
+    resumen: ses.borrador?.resumen !== undefined ? ses.borrador.resumen : (ses.resumen||""),
     bloques: ses._edit_bloques || ses.borrador?.bloques || ses.bloques || [],
     libre: ses.libre||false,
     motivo: ses.motivo||""
@@ -719,6 +721,7 @@ async function guardarBorrador(sesId){
     } else {
       await updateDoc(doc(db,"sesiones",sesId),{
         nombre: borrador.nombre,
+        resumen: borrador.resumen||"",
         bloques: borrador.bloques,
         actualizado: serverTimestamp(),
         actualizadoPor: st.usuario.uid
@@ -728,7 +731,7 @@ async function guardarBorrador(sesId){
     var idx2 = st.sesiones.findIndex(s=>s.id===sesId);
     if(idx2>=0){
       if(ses.publicado) st.sesiones[idx2].borrador = borrador;
-      else { st.sesiones[idx2].nombre=borrador.nombre; st.sesiones[idx2].bloques=borrador.bloques; }
+      else { st.sesiones[idx2].nombre=borrador.nombre; st.sesiones[idx2].resumen=borrador.resumen||""; st.sesiones[idx2].bloques=borrador.bloques; }
     }
     mostrarGuardado();
   }catch(e){ console.error("guardarBorrador",e); }
@@ -750,6 +753,7 @@ async function publicarPendientes(){
   for(var ses of pendientes){
     var datos = ses.borrador ? {
       nombre: ses.borrador.nombre||"",
+      resumen: ses.borrador.resumen||"",
       bloques: ses.borrador.bloques||[],
     } : {};
     // Guardar versión anterior antes de publicar
@@ -803,7 +807,7 @@ async function duplicarSesion(id){
   var datos = datosPF(ses);
   await addDoc(collection(db,"sesiones"),{
     categoria:st.cat, tipo:st.tipo, semana:st.w, orden:ord,
-    nombre:datos.nombre||"", libre:false, motivo:"",
+    nombre:datos.nombre||"", resumen:datos.resumen||"", libre:false, motivo:"",
     bloques:JSON.parse(JSON.stringify(datos.bloques||[])),
     publicado:false, eliminado:false, borrador:null,
     actualizado:serverTimestamp(), actualizadoPor:st.usuario.uid
@@ -901,7 +905,7 @@ async function restaurarVersion(sesId, verId){
   if(!verSnap.exists()) return;
   var v = verSnap.data();
   await updateDoc(doc(db,"sesiones",sesId),{
-    nombre:v.nombre||"", bloques:v.bloques||[], borrador:null,
+    nombre:v.nombre||"", resumen:v.resumen||"", bloques:v.bloques||[], borrador:null,
     publicado:false, actualizado:serverTimestamp(), actualizadoPor:st.usuario.uid
   });
   st.panel=null;
@@ -919,10 +923,11 @@ function activarEdicionInline(el){
   if(!ses) return;
   var datos = datosPF(ses);
   var val = "";
-  if(field==="ej-nombre") val = (datos.bloques[bi]?.ejercicios[ei]?.nombre)||"";
-  if(field==="ej-dosis")  val = (datos.bloques[bi]?.ejercicios[ei]?.dosis)||"";
+  if(field==="ej-nombre")   val = (datos.bloques[bi]?.ejercicios[ei]?.nombre)||"";
+  if(field==="ej-dosis")    val = (datos.bloques[bi]?.ejercicios[ei]?.dosis)||"";
+  if(field==="ses-resumen") val = datos.resumen||"";
 
-  var label = field==="ej-nombre" ? "Nombre del ejercicio" : "Dosis";
+  var label = field==="ej-nombre" ? "Nombre del ejercicio" : field==="ses-resumen" ? "Resumen (vacío = automático)" : "Dosis";
   st.panel = {tipo:"editar-campo", sesId, field, bi, ei, valor:val, label};
   render();
 }
@@ -939,6 +944,8 @@ async function aplicarCampoInline(){
 
   if(p.field==="ses-nombre"){
     datos.nombre = val;
+  } else if(p.field==="ses-resumen"){
+    datos.resumen = val;
   } else if(p.field==="ej-nombre"){
     if(datos.bloques[p.bi]&&datos.bloques[p.bi].ejercicios[p.ei]) datos.bloques[p.bi].ejercicios[p.ei].nombre=val;
   } else if(p.field==="ej-dosis"){
@@ -955,9 +962,10 @@ async function aplicarCampoInline(){
   var idx2 = st.sesiones.findIndex(s=>s.id===p.sesId);
   if(idx2>=0){
     if(ses.publicado){
-      st.sesiones[idx2].borrador = { nombre:datos.nombre, bloques:datos.bloques, libre:datos.libre, motivo:datos.motivo };
+      st.sesiones[idx2].borrador = { nombre:datos.nombre, resumen:datos.resumen||"", bloques:datos.bloques, libre:datos.libre, motivo:datos.motivo };
     } else {
       st.sesiones[idx2].nombre = datos.nombre;
+      st.sesiones[idx2].resumen = datos.resumen||"";
       st.sesiones[idx2].bloques = datos.bloques;
     }
   }
@@ -977,7 +985,7 @@ async function guardarNombreSes(input){
   var idx2 = st.sesiones.findIndex(s=>s.id===sesId);
   if(idx2>=0){
     if(ses.publicado){
-      st.sesiones[idx2].borrador = { nombre:val, bloques:datos.bloques, libre:datos.libre, motivo:datos.motivo };
+      st.sesiones[idx2].borrador = { nombre:val, resumen:datos.resumen||"", bloques:datos.bloques, libre:datos.libre, motivo:datos.motivo };
     } else {
       st.sesiones[idx2].nombre = val;
     }
@@ -994,7 +1002,7 @@ async function guardarTituloBloque(sesId, bi, val){
   if(datos.bloques[bi]) datos.bloques[bi].titulo = val;
   var idx2 = st.sesiones.findIndex(s=>s.id===sesId);
   if(idx2>=0){
-    if(ses.publicado) st.sesiones[idx2].borrador = { nombre:datos.nombre, bloques:datos.bloques, libre:datos.libre, motivo:datos.motivo };
+    if(ses.publicado) st.sesiones[idx2].borrador = { nombre:datos.nombre, resumen:datos.resumen||"", bloques:datos.bloques, libre:datos.libre, motivo:datos.motivo };
     else st.sesiones[idx2].bloques = datos.bloques;
   }
   await guardarBorrador(sesId);
@@ -1009,7 +1017,7 @@ async function agregarEjercicio(sesId, bi){
   datos.bloques[bi].ejercicios.push({nombre:"",dosis:"",nota:"",video:""});
   var idx2 = st.sesiones.findIndex(s=>s.id===sesId);
   if(idx2>=0){
-    if(ses.publicado) st.sesiones[idx2].borrador = {nombre:datos.nombre,bloques:datos.bloques,libre:datos.libre,motivo:datos.motivo};
+    if(ses.publicado) st.sesiones[idx2].borrador = {nombre:datos.nombre,resumen:datos.resumen||"",bloques:datos.bloques,libre:datos.libre,motivo:datos.motivo};
     else {st.sesiones[idx2].bloques=datos.bloques;}
   }
   render();
@@ -1026,7 +1034,7 @@ async function agregarBloque(sesId){
   datos.bloques.push({titulo:propTit,nota:"",ejercicios:[{nombre:"",dosis:"",nota:"",video:""}]});
   var idx2 = st.sesiones.findIndex(s=>s.id===sesId);
   if(idx2>=0){
-    if(ses.publicado) st.sesiones[idx2].borrador = {nombre:datos.nombre,bloques:datos.bloques,libre:datos.libre,motivo:datos.motivo};
+    if(ses.publicado) st.sesiones[idx2].borrador = {nombre:datos.nombre,resumen:datos.resumen||"",bloques:datos.bloques,libre:datos.libre,motivo:datos.motivo};
     else st.sesiones[idx2].bloques=datos.bloques;
   }
   render();
@@ -1044,7 +1052,7 @@ async function moverEjercicio(sesId, bi, ei, dir){
   [exs[ei],exs[ei2]]=[exs[ei2],exs[ei]];
   var idx2 = st.sesiones.findIndex(s=>s.id===sesId);
   if(idx2>=0){
-    if(ses.publicado) st.sesiones[idx2].borrador={nombre:datos.nombre,bloques:datos.bloques,libre:datos.libre,motivo:datos.motivo};
+    if(ses.publicado) st.sesiones[idx2].borrador={nombre:datos.nombre,resumen:datos.resumen||"",bloques:datos.bloques,libre:datos.libre,motivo:datos.motivo};
     else st.sesiones[idx2].bloques=datos.bloques;
   }
   st.panel=null; render();
@@ -1060,7 +1068,7 @@ async function eliminarEjercicio(sesId, bi, ei){
   exs.splice(ei,1);
   var idx2 = st.sesiones.findIndex(s=>s.id===sesId);
   if(idx2>=0){
-    if(ses.publicado) st.sesiones[idx2].borrador={nombre:datos.nombre,bloques:datos.bloques,libre:datos.libre,motivo:datos.motivo};
+    if(ses.publicado) st.sesiones[idx2].borrador={nombre:datos.nombre,resumen:datos.resumen||"",bloques:datos.bloques,libre:datos.libre,motivo:datos.motivo};
     else st.sesiones[idx2].bloques=datos.bloques;
   }
   st.panel=null; render();
@@ -1085,7 +1093,7 @@ async function pegarVarios(sesId, bi, texto){
   });
   var idx2 = st.sesiones.findIndex(s=>s.id===sesId);
   if(idx2>=0){
-    if(ses.publicado) st.sesiones[idx2].borrador={nombre:datos.nombre,bloques:datos.bloques,libre:datos.libre,motivo:datos.motivo};
+    if(ses.publicado) st.sesiones[idx2].borrador={nombre:datos.nombre,resumen:datos.resumen||"",bloques:datos.bloques,libre:datos.libre,motivo:datos.motivo};
     else st.sesiones[idx2].bloques=datos.bloques;
   }
   st.panel=null; render();

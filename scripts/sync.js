@@ -119,6 +119,7 @@ async function run() {
         nombre: s.nombre || "",
         libre: s.libre || false,
         motivo: s.motivo || "",
+        resumen: s.resumen || "",
         bloques: s.bloques || []
       });
     });

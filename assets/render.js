@@ -18,8 +18,12 @@ export function esc(s){
 function sinParen(d){ return String(d||"").replace(/\s*\([^)]*\)/g,"").trim(); }
 function cap(t){ t=String(t||"").toLowerCase(); return t.charAt(0).toUpperCase()+t.slice(1); }
 
-// Genera el resumen automático de la tarjeta cerrada (punto 6.2 del brief)
+// Devuelve el resumen de la tarjeta cerrada: manual si existe, automático si no.
 export function resumen(ses){
+  if(ses.resumen && ses.resumen.trim()) return ses.resumen.trim();
+  return resumenAuto(ses);
+}
+function resumenAuto(ses){
   var B=ses.bloques||[], txt="";
   if(!B.length) return "";
   var pr=B.filter(function(b){ return /PRINCIPAL/i.test(b.titulo||""); })[0];

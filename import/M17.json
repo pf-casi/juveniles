@@ -70,7 +70,8 @@
       "campo": [
         {
           "orden": 1,
-          "nombre": "Velocidad máxima",
+          "nombre": "Velocidad Máxima",
+          "resumen": "Driles - Sprints",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -198,7 +199,8 @@
         },
         {
           "orden": 2,
-          "nombre": "Aceleración",
+          "nombre": "Aceleración + Tempo Run",
+          "resumen": "Driles - Aceleraciones - Tempo Run",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -648,7 +650,8 @@
       "campo": [
         {
           "orden": 1,
-          "nombre": "Velocidad máxima",
+          "nombre": "Velocidad Máxima + Intermitente",
+          "resumen": "Driles - Sprints - Intermitente",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -781,7 +784,8 @@
         },
         {
           "orden": 2,
-          "nombre": "Aceleración",
+          "nombre": "Aceleración + Tempo Run",
+          "resumen": "Driles - Aceleraciones - Tempo Run",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -1136,7 +1140,8 @@
       "campo": [
         {
           "orden": 1,
-          "nombre": "Velocidad máxima",
+          "nombre": "Velocidad Máxima + Intermitente",
+          "resumen": "Driles - Sprints - Intermitente",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -1287,7 +1292,8 @@
         },
         {
           "orden": 2,
-          "nombre": "Aceleración",
+          "nombre": "Aceleración + Tempo Run",
+          "resumen": "Driles - Aceleraciones - Tempo Run",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -1672,7 +1678,8 @@
       "campo": [
         {
           "orden": 1,
-          "nombre": "Velocidad máxima",
+          "nombre": "Velocidad Máxima + Intermitente",
+          "resumen": "Driles - Sprints - Intermitente",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -1823,7 +1830,8 @@
         },
         {
           "orden": 2,
-          "nombre": "Aceleración",
+          "nombre": "Aceleración + Tempo Run",
+          "resumen": "Driles - Aceleraciones - Tempo Run",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -2314,7 +2322,8 @@
       "campo": [
         {
           "orden": 1,
-          "nombre": "Velocidad máxima",
+          "nombre": "Velocidad Máxima + Intermitente",
+          "resumen": "Driles - Sprints - Intermitente",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -2471,7 +2480,8 @@
         },
         {
           "orden": 2,
-          "nombre": "Aceleración",
+          "nombre": "Aceleración + Tempo Run",
+          "resumen": "Driles - Aceleraciones - Tempo Run",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -2962,7 +2972,8 @@
       "campo": [
         {
           "orden": 1,
-          "nombre": "Velocidad máxima",
+          "nombre": "Velocidad Máxima + Intermitente",
+          "resumen": "Driles - Sprints - Intermitente",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -3113,7 +3124,8 @@
         },
         {
           "orden": 2,
-          "nombre": "Aceleración",
+          "nombre": "Aceleración + Tempo Run",
+          "resumen": "Driles - Aceleraciones - Tempo Run",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -3604,7 +3616,8 @@
       "campo": [
         {
           "orden": 1,
-          "nombre": "Velocidad máxima",
+          "nombre": "Velocidad Máxima + Intermitente",
+          "resumen": "Driles - Sprints - Intermitente",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -3767,7 +3780,8 @@
         },
         {
           "orden": 2,
-          "nombre": "Aceleración",
+          "nombre": "Aceleración + Tempo Run",
+          "resumen": "Driles - Aceleraciones - Tempo Run",
           "bloques": [
             {
               "titulo": "DRILLES",

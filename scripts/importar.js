@@ -128,6 +128,7 @@ async function importarCatTipo() {
           categoria: cat, tipo,
           semana: semana.n, orden: ses.orden,
           nombre: ses.nombre || "", libre: ses.libre || false, motivo: ses.motivo || "",
+          resumen: ses.resumen || "",
           bloques: ses.bloques || [],
           publicado: true, eliminado: false, origen: "importacion",
           actualizado: ahora, actualizadoPor: ADMIN_UID
@@ -151,7 +152,8 @@ async function importarCatTipo() {
         // Actualizar solo contenido (no publicado ni eliminado)
         await db.collection("sesiones").doc(exist.id).update({
           nombre: ses.nombre || "", libre: ses.libre || false,
-          motivo: ses.motivo || "", bloques: ses.bloques || [],
+          motivo: ses.motivo || "", resumen: ses.resumen || "",
+          bloques: ses.bloques || [],
           actualizado: ahora, actualizadoPor: ADMIN_UID
         });
         actualizadas++;
