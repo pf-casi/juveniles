@@ -96,6 +96,7 @@ function cap(t){ t=String(t||"").toLowerCase(); return t.charAt(0).toUpperCase()
 
 // resumen() – genera el texto de la tarjeta cerrada (punto 6.2 del brief)
 function resumen(ses){
+  if(ses.resumen && ses.resumen.trim()) return ses.resumen.trim();
   var B=ses.bloques||[], txt="";
   if(!B.length) return "";
   var pr=B.filter(function(b){ return /PRINCIPAL/i.test(b.titulo||""); })[0];

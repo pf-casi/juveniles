@@ -2,7 +2,7 @@
 // data/*.json e index.html son siempre network-first (nunca cacheados)
 // para que los chicos vean las rutinas actualizadas.
 
-const CACHE = "casi-static-v9";
+const CACHE = "casi-static-v10";
 const STATIC = [
   "./assets/app.css",
   "./assets/firebase.js",
