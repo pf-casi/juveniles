@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-title" content="Postemporada">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/app.css?v=16">
+<link rel="stylesheet" href="assets/app.css?v=17">
 <style>
 #btn-instalar{
   position:fixed;bottom:76px;right:16px;z-index:50;
@@ -248,7 +248,6 @@ function vistaPrincipal(){
     (!libreEsteTab && tot ? '<span>'+nd+' de '+tot+' hechas</span>' : "")+
   '</div>';
   if(!libreEsteTab && tot) h+='<div class="bar"><div style="width:'+Math.round(nd/tot*100)+'%"></div></div>';
-  if(notaTipo) h+='<span class="nota-sem">'+esc(notaTipo)+'</span>';
 
   // Semana libre
   if(libreEsteTab){
@@ -280,6 +279,9 @@ function vistaPrincipal(){
     }
     return h+navHtml();
   }
+
+  // Nota de semana (solo cuando hay sesiones)
+  if(notaTipo) h+='<span class="nota-sem">'+esc(notaTipo)+'</span>';
 
   // Tarjeta de horario de gym encima de las sesiones (cuando existe)
   if(st.tipo==="gym" && d.horarioGym){

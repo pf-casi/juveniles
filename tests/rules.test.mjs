@@ -103,14 +103,12 @@ const REG_ID_DEL = "reg-para-borrar";
 
 before(async () => {
   await testEnv.withSecurityRulesDisabled(async (ctx) => {
-    await setDoc(
-      doc(ctx.firestore(), "registros", REG_ID_DEL),
-      { ...BASE, categoria: "M17", tipo: "campo", ts: new Date() }
-    );
-    // usuarios: admin y PF
-    await setDoc(doc(ctx.firestore(), "usuarios", "admin-uid"),
+    const db = ctx.firestore();
+    await setDoc(doc(db, "registros", REG_ID_DEL),
+      { ...BASE, categoria: "M17", tipo: "campo", ts: new Date() });
+    await setDoc(doc(db, "usuarios", "admin-uid"),
       { activo: true, rol: "admin", categorias: { M17: true } });
-    await setDoc(doc(ctx.firestore(), "usuarios", "pf-uid"),
+    await setDoc(doc(db, "usuarios", "pf-uid"),
       { activo: true, rol: "profe", categorias: { M17: true } });
   });
 });
@@ -123,7 +121,8 @@ it("9. Admin puede borrar un registro → permitido", async () => {
 it("10. PF no puede borrar un registro → rechazado", async () => {
   // Reinserta el doc para que exista
   await testEnv.withSecurityRulesDisabled(async (ctx) => {
-    await setDoc(doc(ctx.firestore(), "registros", REG_ID_DEL),
+    const db = ctx.firestore();
+    await setDoc(doc(db, "registros", REG_ID_DEL),
       { ...BASE, categoria: "M17", tipo: "campo", ts: new Date() });
   });
   const ctx = testEnv.authenticatedContext("pf-uid");

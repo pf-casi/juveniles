@@ -234,3 +234,5 @@ svg.i { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-widt
 .celdas { display: flex; gap: 4px; flex-wrap: wrap; }
 .celda { width: 22px; height: 22px; border-radius: 4px; background: var(--borde2); font-size: 9px; font-weight: 600; display: flex; align-items: center; justify-content: center; }
 .celda.h { background: var(--celeste); }
+
+@media(max-width:380px){header{gap:8px}header img{width:48px;height:48px}.chip{padding:0 10px}}

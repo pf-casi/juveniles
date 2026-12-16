@@ -6,7 +6,7 @@
 <title>CASI · PF</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/app.css?v=16">
+<link rel="stylesheet" href="assets/app.css?v=17">
 <style>
 /* ── Layout base ───────────────────────────────────────── */
 .hdr{display:flex;align-items:center;gap:10px;padding:10px 16px;background:#0A0A0A;border-bottom:4px solid #5BB8F5;position:sticky;top:0;z-index:20}
@@ -16,8 +16,9 @@
 .chip-cat.solo{cursor:default;background:none;color:#F2F2F2;padding:4px 0}
 select.chip-cat{appearance:none;-webkit-appearance:none;background:#5BB8F5 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%230A0A0A' stroke-width='1.5' fill='none'/%3E%3C/svg%3E") no-repeat right 8px center;padding-right:24px;color:#0A0A0A}
 .btn-menu{min-height:44px;min-width:44px;background:none;border:0;color:#F2F2F2;font-size:22px;line-height:1;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center}
-.guardado-ok{font-size:12px;color:#5BB8F5;opacity:0;transition:opacity .3s;white-space:nowrap}
+.guardado-ok{position:absolute;right:56px;bottom:2px;font-size:12px;color:#5BB8F5;opacity:0;transition:opacity .3s;white-space:nowrap}
 .guardado-ok.vis{opacity:1}
+@media(max-width:400px){.hdr{gap:8px;padding:10px 12px}.hdr img{width:48px;height:48px}}
 
 /* ── Tab bar inferior ──────────────────────────────────── */
 .tab-bar{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:480px;background:#FFF;border-top:1px solid #E6E6E6;display:flex;z-index:20;padding-bottom:env(safe-area-inset-bottom)}
@@ -386,8 +387,9 @@ function vistaRutinas(){
           '<div style="font-size:14px;color:#444;white-space:pre-line">'+esc(notaSem)+'</div>'+
         '</div>'+
       '</div>';
+    } else {
+      h += '<div class="vacio">No hay sesiones en esta semana. Usá "+ Sesión" para agregar.</div>';
     }
-    h += '<div class="vacio">No hay sesiones en esta semana. Usá "+ Sesión" para agregar.</div>';
   } else {
     st.sesiones.forEach((ses,i)=>{
       var abierta = st.sesAbierta===ses.id;
