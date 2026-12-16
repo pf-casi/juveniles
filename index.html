@@ -127,7 +127,28 @@ function resumen(ses){
   return txt.length>80 ? txt.slice(0,78).trim()+"…" : txt;
 }
 
-function key(i){ return st.cat+"|"+st.tipo+"|"+st.w+"|"+i; }
+// La clave de "done" es el ID de sesión (desde que sync.js lo incluye en el JSON).
+// Formato viejo: "cat|tipo|wIndex|sesIndex" — se migra una vez al cargar datos.
+function key(i){
+  var d=st.data, s=d&&d.semanas[st.w], S=s&&(s[st.tipo]||[]), ses=S&&S[i];
+  return (ses&&ses.id) ? ses.id : (st.cat+"|"+st.tipo+"|"+st.w+"|"+i);
+}
+function migrarDoneKeys(d){
+  if(!d||!d.semanas) return;
+  var changed=false, newDone={};
+  for(var k in st.done){
+    if(!st.done[k]){ continue; }
+    var parts=k.split("|");
+    if(parts.length===4 && parts[0]===st.cat){
+      // Formato viejo para esta categoría
+      var ktipo=parts[1], wIdx=+parts[2], sIdx=+parts[3];
+      var sem=d.semanas[wIdx], ses=sem&&(sem[ktipo]||[])[sIdx];
+      if(ses&&ses.id){ newDone[ses.id]=1; changed=true; continue; }
+    }
+    newDone[k]=st.done[k]; // otro formato u otra cat → conservar
+  }
+  if(changed){ st.done=newDone; store.set("done",st.done); }
+}
 function set(o){ for(var k in o) st[k]=o[k]; render(); }
 
 // ─── Carga de datos ───────────────────────────────────────
@@ -141,6 +162,7 @@ async function cargarData(cat){
     var d=await r.json();
     store.set("data-"+cat, d);
     st.data=d; st.loading=false; st.loadErr="";
+    migrarDoneKeys(d);
     if(st.w===null) st.w=semanaActual(d.semanas);
     // Si la categoría no tiene gym y el tipo guardado era gym, resetear a campo
     if(st.tipo==="gym" && !tieneGym(d)){ st.tipo="campo"; store.set("tipo","campo"); }
@@ -452,7 +474,7 @@ async function registrarHecha(i){
     apellido:st.id.apellido||st.id.nombre.split(" ").slice(1).join(" "),
     email:st.id.mail };
   var sesId=ses.id||"local_"+st.cat+"_"+st.tipo+"_"+s.n+"_"+(ses.orden||i+1);
-  st.done[key(i)]=1; store.set("done",st.done); set({ask:-1, err:""});
+  st.done[sesId]=1; store.set("done",st.done); set({ask:-1, err:""});
   await guardarRegistro(sesId, datos);
 }
 
