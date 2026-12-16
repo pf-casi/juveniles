@@ -75,7 +75,7 @@
                 {
                   "nombre": "",
                   "dosis": "Pasadas 150mts: 5 bloques de 4 × 1′pausa",
-                  "nota": "",
+                  "nota": "Backs: 30″\nPrimeras y segundas: 38″\nTerceras: 33″",
                   "video": ""
                 }
               ]
@@ -93,67 +93,7 @@
                 {
                   "nombre": "",
                   "dosis": "ILCO doble 1 serie",
-                  "nota": "",
-                  "video": ""
-                }
-              ]
-            },
-            {
-              "titulo": "ILCO DOBLE",
-              "nota": "9 vueltas",
-              "ejercicios": [
-                {
-                  "nombre": "1° vuelta",
-                  "dosis": "trote 4 lados",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "2° vuelta",
-                  "dosis": "trote 3 lados + corro 1 lado",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "3° vuelta",
-                  "dosis": "trote 2 lados + corro 2 lados",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "4° vuelta",
-                  "dosis": "trote 1 lado + corro 3 lados",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "5° vuelta",
-                  "dosis": "corro 4 lados",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "6° vuelta",
-                  "dosis": "trote 1 lado + corro 3 lados",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "7° vuelta",
-                  "dosis": "trote 2 lados + corro 2 lados",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "8° vuelta",
-                  "dosis": "trote 3 lados + corro 1 lado",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "9° vuelta",
-                  "dosis": "trote 4 lados",
-                  "nota": "",
+                  "nota": "9 vueltas\n1° vuelta: trote 4 lados\n2° vuelta: trote 3 lados + corro 1 lado\n3° vuelta: trote 2 lados + corro 2 lados\n4° vuelta: trote 1 lado + corro 3 lados\n5° vuelta: corro 4 lados\n6° vuelta: trote 1 lado + corro 3 lados\n7° vuelta: trote 2 lados + corro 2 lados\n8° vuelta: trote 3 lados + corro 1 lado\n9° vuelta: trote 4 lados",
                   "video": ""
                 }
               ]
@@ -237,7 +177,7 @@
                 {
                   "nombre": "",
                   "dosis": "Pasadas 150mts: 4 bloques de 8 × 1′pausa",
-                  "nota": "",
+                  "nota": "Backs: 30″\nPrimeras y segundas: 38″\nTerceras: 33″",
                   "video": ""
                 }
               ]
@@ -255,67 +195,7 @@
                 {
                   "nombre": "",
                   "dosis": "ILCO doble 1 serie",
-                  "nota": "",
-                  "video": ""
-                }
-              ]
-            },
-            {
-              "titulo": "ILCO DOBLE",
-              "nota": "9 vueltas",
-              "ejercicios": [
-                {
-                  "nombre": "1° vuelta",
-                  "dosis": "trote 4 lados",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "2° vuelta",
-                  "dosis": "trote 3 lados + corro 1 lado",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "3° vuelta",
-                  "dosis": "trote 2 lados + corro 2 lados",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "4° vuelta",
-                  "dosis": "trote 1 lado + corro 3 lados",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "5° vuelta",
-                  "dosis": "corro 4 lados",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "6° vuelta",
-                  "dosis": "trote 1 lado + corro 3 lados",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "7° vuelta",
-                  "dosis": "trote 2 lados + corro 2 lados",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "8° vuelta",
-                  "dosis": "trote 3 lados + corro 1 lado",
-                  "nota": "",
-                  "video": ""
-                },
-                {
-                  "nombre": "9° vuelta",
-                  "dosis": "trote 4 lados",
-                  "nota": "",
+                  "nota": "9 vueltas\n1° vuelta: trote 4 lados\n2° vuelta: trote 3 lados + corro 1 lado\n3° vuelta: trote 2 lados + corro 2 lados\n4° vuelta: trote 1 lado + corro 3 lados\n5° vuelta: corro 4 lados\n6° vuelta: trote 1 lado + corro 3 lados\n7° vuelta: trote 2 lados + corro 2 lados\n8° vuelta: trote 3 lados + corro 1 lado\n9° vuelta: trote 4 lados",
                   "video": ""
                 }
               ]
@@ -326,29 +206,5 @@
       "gym": []
     }
   ],
-  "tablas": [
-    {
-      "tipo": "campo",
-      "titulo": "Pasadas 150mts",
-      "columnas": [
-        "",
-        "Tiempo"
-      ],
-      "filas": [
-        [
-          "Backs",
-          "30″"
-        ],
-        [
-          "Primeras y segundas",
-          "38″"
-        ],
-        [
-          "Terceras",
-          "33″"
-        ]
-      ],
-      "nota": ""
-    }
-  ]
+  "tablas": []
 }

@@ -120,7 +120,7 @@ header .s { font-size: 13px; color: #BDBDBD; margin-top: 3px; }
 .ex .tx { flex: 1; min-width: 0; }
 .ex .en { font-size: 15px; font-weight: 600; }
 .ex .ed { font-size: 15px; margin-top: 1px; }
-.ex .eo { font-size: 13px; color: var(--gris-tx); margin-top: 2px; }
+.ex .eo { font-size: 13px; color: var(--gris-tx); margin-top: 2px; white-space: pre-line; }
 .vid { flex: none; display: inline-flex; align-items: center; gap: 4px; min-height: 36px; padding: 0 10px; border-radius: 18px; background: var(--negro); color: var(--blanco); font-size: 12px; font-weight: 600; text-decoration: none; }
 
 /* ─── Marcar como hecha ──────────────────────────────────── */

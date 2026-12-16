@@ -689,10 +689,13 @@ function vistaPanel(){
       '</div>'+
     '</div>';
   } else if(p.tipo==="editar-campo"){
+    var esNota = p.field==="ej-nota";
     h += '<div class="panel">'+
       '<div class="panel-head"><h3>'+esc(p.label||"Editar")+'</h3><button data-act="cerrar-panel">✕</button></div>'+
       '<div style="padding:8px 20px 24px">'+
-        '<input id="campo-inline" class="edit-block" value="'+esc(p.valor||"")+'" style="min-height:48px;font-size:16px" data-ses="'+p.sesId+'" data-field="'+p.field+'" data-bi="'+p.bi+'" data-ei="'+p.ei+'">'+
+        (esNota
+          ? '<textarea id="campo-inline" class="edit-block" rows="6" style="font-size:16px;resize:vertical;white-space:pre-wrap" data-ses="'+p.sesId+'" data-field="'+p.field+'" data-bi="'+p.bi+'" data-ei="'+p.ei+'">'+esc(p.valor||"")+'</textarea>'
+          : '<input id="campo-inline" class="edit-block" value="'+esc(p.valor||"")+'" style="min-height:48px;font-size:16px" data-ses="'+p.sesId+'" data-field="'+p.field+'" data-bi="'+p.bi+'" data-ei="'+p.ei+'">')+
         '<div style="height:12px"></div>'+
         '<button class="btn-prim" id="btn-campo-ok" style="width:100%;min-height:48px;font-size:16px">Listo</button>'+
       '</div>'+
@@ -1609,7 +1612,7 @@ function bindEvents(){
   var btnCampoOK = document.getElementById("btn-campo-ok");
   if(btnCampoOK) btnCampoOK.addEventListener("click", aplicarCampoInline);
   var campInline = document.getElementById("campo-inline");
-  if(campInline) campInline.addEventListener("keydown",e=>{ if(e.key==="Enter"){e.preventDefault();aplicarCampoInline();} });
+  if(campInline) campInline.addEventListener("keydown",e=>{ if(e.key==="Enter"&&campInline.tagName!=="TEXTAREA"){e.preventDefault();aplicarCampoInline();} });
 
   // Nombre de sesión (input inline blur)
   document.querySelectorAll('[data-field="ses-nombre"]').forEach(inp=>{
