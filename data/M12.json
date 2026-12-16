@@ -1,6 +1,6 @@
 {
   "categoria": "M12",
-  "actualizado": "2026-12-13T14:49:55.131Z",
+  "actualizado": "2026-12-16T17:55:58.208Z",
   "tablas": [],
   "semanas": [
     {
@@ -11,7 +11,80 @@
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "TuVCTe2ICF9IU71SWn0F",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 3 pasadas de 3′",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 3 pasadas de 3′",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Trote",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 2 min / entre bloque 3 min",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wNXgwJuR1w76bRqkgK4J",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 5 pasadas de 20″",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 5 pasadas de 20″ (aprox 100m)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "3/4 - Rapido",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1min / entre bloque 3min",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "5min trote suave",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": []
     },
     {
@@ -22,7 +95,80 @@
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "MNScYVq8HccCFjr8rOJm",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 4 pasadas de 3′",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 4 pasadas de 3′",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Trote",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 2 min / entre bloque 3 min",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "3L1PsUMkNyJxeFuiPF9v",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 6 pasadas de 20″",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 6 pasadas de 20″ (aprox 100m)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "3/4 - Rapido",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1min / entre bloque 3min",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "5min trote suave",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": []
     },
     {
@@ -33,7 +179,80 @@
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "e4PApBNOfPp3BkuYE8NK",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 4 pasadas de 3′",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 4 pasadas de 3′",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Trote",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1′30″ / entre bloque 3 min",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "YjfRIJyijssEN9mvRRae",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 7 pasadas de 20″",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 7 pasadas de 20″ (aprox 100m)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "3/4 - Rapido",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1min / entre bloque 3min",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "5min trote suave",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": []
     },
     {
@@ -44,7 +263,80 @@
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "kOQqp7OkdFvqdynGK4BT",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 5 pasadas de 3′",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 5 pasadas de 3′",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Trote",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1′30″ / entre bloque 3 min",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s2iloqz5T01bAdhSBgVn",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 7 pasadas de 20″",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 7 pasadas de 20″ (aprox 100m)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "3/4 - Rapido",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1min / entre bloque 3min",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "6min trote suave",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": []
     },
     {
@@ -55,7 +347,80 @@
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "18tr6eZ21Aqli0KPn7Ok",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 4 pasadas de 3′30″",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 4 pasadas de 3′30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Trote",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1′30″ / entre bloque 3 min",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "4pEgFVv4X5wJSD12UiNT",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 8 pasadas de 20″",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 8 pasadas de 20″ (aprox 100m)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "3/4 - Rapido",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1min / entre bloque 3min",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "6min trote suave",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": []
     },
     {
@@ -66,7 +431,80 @@
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "AWZwVBQImPEBg4cL7wdv",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 5 pasadas de 3′30″",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 5 pasadas de 3′30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Trote",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1′30″ / entre bloque 3 min",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "4jU25M4jDZCi1EPtgpTw",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 6 pasadas de 22″",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 6 pasadas de 22″ (aprox 110m)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "3/4 - Rapido",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1min / entre bloque 3min",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "6min trote suave",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": []
     },
     {
@@ -77,7 +515,80 @@
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "GqVNOqZd13CTzQQmUYpZ",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 4 pasadas de 4′",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 4 pasadas de 4′",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Trote",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1′30″ / entre bloque 3 min",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "a3kLNRySc1e4cDZSnP4o",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 7 pasadas de 22″",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 7 pasadas de 22″ (aprox 110m)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "3/4 - Rapido",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1min / entre bloque 3min",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "7min trote suave",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": []
     },
     {
@@ -88,7 +599,80 @@
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "FXB33kgxPB6lel81dbod",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 5 pasadas de 4′",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 5 pasadas de 4′",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Trote",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1′30″ / entre bloque 3 min",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fnTxwUm9qmKEcSHXsIlZ",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 8 pasadas de 22″",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 8 pasadas de 22″ (aprox 110m)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "3/4 - Rapido",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1min / entre bloque 3min",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "7min trote suave",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": []
     },
     {
@@ -99,7 +683,80 @@
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "bMySt2jgHlxAqs0nSPCc",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 4 pasadas de 4′30″",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 4 pasadas de 4′30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Trote",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1 min / entre bloque 3 min",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "drOPd20DHv0wcf0fmkyE",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "3 bloques de 6 pasadas de 20″",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "3 bloques de 6 pasadas de 20″ (aprox 100m)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "3/4 - Rapido",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1min / entre bloque 3min",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "8min trote suave",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": []
     }
   ]

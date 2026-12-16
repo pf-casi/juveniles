@@ -1,6 +1,7 @@
 {
   "categoria": "M13",
-  "actualizado": "2026-12-13T14:49:55.131Z",
+  "actualizado": "2026-12-16T17:55:58.208Z",
+  "horarioGym": "Horarios de gimnasio a confirmar. Para hacer tienen que estar con profesor a cargo",
   "tablas": [],
   "semanas": [
     {
@@ -11,7 +12,119 @@
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "XuY4Ck0zaEEW8BUZckd9",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 3 pasadas de 3′",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 3 pasadas de 3′",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Trote",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1 min / entre bloque 3 min",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ZXp9Wdfb6EPNu9US32u7",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 6 pasadas de 20″",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 6 pasadas de 20″ (aprox 100m)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "3/4 - Rapido",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1min / entre bloque 3min",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "5min trote suave",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "aH5LtGiqbw6VA0WjVXey",
+          "orden": 3,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "8 aceleraciones de 30m",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "8 aceleraciones de 30m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Rapido",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "vuelve caminando / descansa 30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "Fartlek: 5 rep de 30″ ritmo 3/4 x 1′ suave",
+                  "nota": "Fartlek es correr alternando rápido con despacio.",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": []
     },
     {
@@ -22,7 +135,119 @@
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "K1KQd0b3iRwgLWlwIw3x",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 4 pasadas de 3′",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 4 pasadas de 3′",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Trote",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1 min / entre bloque 3 min",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "oHr46VDiKOJoq4hgJs6P",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 7 pasadas de 20″",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 7 pasadas de 20″ (aprox 100m)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "3/4 - Rapido",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1min / entre bloque 3min",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "5min trote suave",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ojEFNlzcky9vUgI3vDpq",
+          "orden": 3,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "9 aceleraciones de 30m",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "9 aceleraciones de 30m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Rapido relajado",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "vuelve caminando / descansa 30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "Fartlek: 5 rep de 30″ ritmo 3/4 x 1′ suave",
+                  "nota": "Fartlek es correr alternando rápido con despacio.",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": []
     },
     {
@@ -33,7 +258,119 @@
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "vPrhmVDTttovXTftBK3V",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 5 pasadas de 3′",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 5 pasadas de 3′",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Trote",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1 min / entre bloque 3 min",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bQDvra3q3311sf57mp95",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 8 pasadas de 20″",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 8 pasadas de 20″ (aprox 100m)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "3/4 - Rapido",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1min / entre bloque 3min",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "5min trote suave",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ydbE8apSkJiltHrHCQpM",
+          "orden": 3,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "10 aceleraciones de 30m",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "10 aceleraciones de 30m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Rapido relajado",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "vuelve caminando / descansa 30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "Fartlek: 6 rep de 30″ ritmo 3/4 x 1′ suave",
+                  "nota": "Fartlek es correr alternando rápido con despacio.",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": []
     },
     {
@@ -44,7 +381,119 @@
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "qSjXGYNtu0XEQt33CkO3",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 4 pasadas de 3′30″",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 4 pasadas de 3′30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Trote",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1 min / entre bloque 3 min",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dE0gNMIBc25UuFHb2rhW",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 6 pasadas de 22″",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 6 pasadas de 22″ (aprox 110m)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "3/4 - Rapido",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1min / entre bloque 3min",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "5min trote suave",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "GRsT6SmmKEKdCMc8KK87",
+          "orden": 3,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "8 aceleraciones de 35m",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "8 aceleraciones de 35m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Rapido relajado",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "vuelve caminando / descansa 30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "Fartlek: 6 rep de 35″ ritmo 3/4 x 1′ suave",
+                  "nota": "Fartlek es correr alternando rápido con despacio.",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": []
     },
     {
@@ -55,7 +504,119 @@
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "7izAIU4V4OgrQlhVCnRO",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 5 pasadas de 3′30″",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 5 pasadas de 3′30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Trote",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1 min / entre bloque 3 min",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ztIal7VxrjXPCIEX9O0e",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 7 pasadas de 22″",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 7 pasadas de 22″ (aprox 110m)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "3/4 - Rapido",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1min / entre bloque 3min",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "5min trote suave",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "xXvQYsdusXlIrtdCIFpK",
+          "orden": 3,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "9 aceleraciones de 35m",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "9 aceleraciones de 35m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Rapido relajado",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "vuelve caminando / descansa 30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "Fartlek: 7 rep de 35″ ritmo 3/4 x 1′ suave",
+                  "nota": "Fartlek es correr alternando rápido con despacio.",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": []
     },
     {
@@ -66,7 +627,119 @@
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "sXuYFpx7FRoxm9HFkW3M",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 4 pasadas de 4′",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 4 pasadas de 4′",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Trote",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1 min / entre bloque 3 min",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b9NXrTTBqc6FRkQql8ul",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 8 pasadas de 22″",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 8 pasadas de 22″ (aprox 110m)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "3/4 - Rapido",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1min / entre bloque 3min",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "5min trote suave",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "WCgfx7PQz1Spz91pBtNi",
+          "orden": 3,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "10 aceleraciones de 35m",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "10 aceleraciones de 35m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Rapido relajado",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "vuelve caminando / descansa 30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "Fartlek: 6 rep de 40″ ritmo 3/4 x 1′ suave",
+                  "nota": "Fartlek es correr alternando rápido con despacio.",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": []
     },
     {
@@ -77,7 +750,119 @@
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "BKrfvb7qcRn6gbKLOjmB",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 5 pasadas de 4′",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 5 pasadas de 4′",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Trote",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1 min / entre bloque 3 min",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sdLXJPKomvODCYxkoVK3",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "3 bloques de 6 pasadas de 20″",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "3 bloques de 6 pasadas de 20″ (aprox 100m)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "3/4 - Rapido",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1min / entre bloque 3min",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "5min trote suave",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1GIzzco5hRznnQ5wIYde",
+          "orden": 3,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "10 aceleraciones de 40m",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "10 aceleraciones de 40m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Rapido relajado",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "vuelve caminando / descansa 30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "Fartlek: 7 rep de 40″ ritmo 3/4 x 1′ suave",
+                  "nota": "Fartlek es correr alternando rápido con despacio.",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": []
     },
     {
@@ -88,7 +873,119 @@
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "yD6ybUMYDLVjuus0KM7d",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 4 pasadas de 4′30″",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 4 pasadas de 4′30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Trote",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1 min / entre bloque 3 min",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lZDO4RVBlEfg5b15we46",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "3 bloques de 7 pasadas de 20″",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "3 bloques de 7 pasadas de 20″ (aprox 100m)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "3/4 - Rapido",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1min / entre bloque 3min",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "5min trote suave",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "QQoDjRFUElpiGNvlPpbm",
+          "orden": 3,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "11 aceleraciones de 40m",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "11 aceleraciones de 40m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Rapido relajado",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "vuelve caminando / descansa 30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "Fartlek: 8 rep de 35″ ritmo 3/4 x 45″ suave",
+                  "nota": "Fartlek es correr alternando rápido con despacio.",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": []
     },
     {
@@ -99,7 +996,119 @@
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "zcRJ3TDJ4hfFTcTxnyOJ",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "2 bloques de 4 pasadas de 5′",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "2 bloques de 4 pasadas de 5′",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Trote",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1 min / entre bloque 3 min",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "K7aTnbYUrErt6RKjHs5G",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "3 bloques de 7 pasadas de 22″",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "3 bloques de 7 pasadas de 22″ (aprox 110m)",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "3/4 - Rapido",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "entre pasada 1min / entre bloque 3min",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "5min trote suave",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lVFNfSEQ0Gqyuhx1vjYT",
+          "orden": 3,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "12 aceleraciones de 40m",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "Ejercicio",
+                  "dosis": "12 aceleraciones de 40m",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Intensidad",
+                  "dosis": "Rapido relajado",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pausa",
+                  "dosis": "vuelve caminando / descansa 30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Finalizar",
+                  "dosis": "Fartlek: 8 rep de 40″ ritmo 3/4 x 45″ suave",
+                  "nota": "Fartlek es correr alternando rápido con despacio.",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": []
     }
   ]
