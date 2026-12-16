@@ -144,16 +144,19 @@ print('Backup de prueba creado en', d)
           # Cambiar el nombre de ses_m17_1 (categoria M17) y ses_m14_1 (M14)
           # Tras restaurar-modificados M17: ses_m17_1 debe volver al backup; ses_m14_1 no se toca
           BASE="http://localhost:8080/v1/projects/test-restaurar/databases/(default)/documents"
+          AUTH="Authorization: Bearer owner"
           curl -sf -X PATCH \
             "${BASE}/sesiones/ses_m17_1?updateMask.fieldPaths=nombre" \
             -H "Content-Type: application/json" \
+            -H "$AUTH" \
             -d '{"fields":{"nombre":{"stringValue":"MODIFICADO"}}}' > /dev/null
           curl -sf -X PATCH \
             "${BASE}/sesiones/ses_m14_1?updateMask.fieldPaths=nombre" \
             -H "Content-Type: application/json" \
+            -H "$AUTH" \
             -d '{"fields":{"nombre":{"stringValue":"MODIFICADO"}}}' > /dev/null
           # Verificar que el cambio se guardó
-          NOMBRE_M17=$(curl -sf "${BASE}/sesiones/ses_m17_1" | python3 -c "import sys,json; d=json.load(sys.stdin); print(d['fields']['nombre']['stringValue'])")
+          NOMBRE_M17=$(curl -sf -H "$AUTH" "${BASE}/sesiones/ses_m17_1" | python3 -c "import sys,json; d=json.load(sys.stdin); print(d['fields']['nombre']['stringValue'])")
           [ "$NOMBRE_M17" = "MODIFICADO" ] || { echo "FALLO: ses_m17_1 no cambio en el emulador"; exit 1; }
           echo "OK: docs modificados en emulador (ses_m17_1 y ses_m14_1 ahora dicen MODIFICADO)"
 
@@ -182,8 +185,9 @@ print('Backup de prueba creado en', d)
       - name: "Paso 4c: verificar resultados de restaurar-modificados"
         run: |
           BASE="http://localhost:8080/v1/projects/test-restaurar/databases/(default)/documents"
-          NOMBRE_M17=$(curl -sf "${BASE}/sesiones/ses_m17_1" | python3 -c "import sys,json; d=json.load(sys.stdin); print(d['fields']['nombre']['stringValue'])")
-          NOMBRE_M14=$(curl -sf "${BASE}/sesiones/ses_m14_1" | python3 -c "import sys,json; d=json.load(sys.stdin); print(d['fields']['nombre']['stringValue'])")
+          AUTH="Authorization: Bearer owner"
+          NOMBRE_M17=$(curl -sf -H "$AUTH" "${BASE}/sesiones/ses_m17_1" | python3 -c "import sys,json; d=json.load(sys.stdin); print(d['fields']['nombre']['stringValue'])")
+          NOMBRE_M14=$(curl -sf -H "$AUTH" "${BASE}/sesiones/ses_m14_1" | python3 -c "import sys,json; d=json.load(sys.stdin); print(d['fields']['nombre']['stringValue'])")
           echo "ses_m17_1.nombre = $NOMBRE_M17"
           echo "ses_m14_1.nombre = $NOMBRE_M14"
           [ "$NOMBRE_M17" = "Sesion M17" ] || { echo "FALLO: ses_m17_1 debio volver al backup ('Sesion M17'), tiene '$NOMBRE_M17'"; exit 1; }
@@ -225,7 +229,7 @@ print('Backup de prueba creado en', d)
           echo "OK: rechazado con CANCELADO y exit != 0"
         env:
           FIRESTORE_EMULATOR_HOST: ""
-          FIREBASE_SERVICE_ACCOUNT: '{"project_id":"falso","client_email":"x@falso.iam.gserviceaccount.com","private_key":"-----BEGIN RSA PRIVATE KEY-----\nMIIEowIBAAKCAQEA0Z3VS5JJcds3xHn/ygWep4DP7g5rNZPsLOrKxYOamYhBXOlL\na9LcMOEEMhPq1pXZOzxj5T2CRPO7G1QViqCrOeVAFzTPEGp2hbmVqkE6RQKQO1t\n-----END RSA PRIVATE KEY-----\n"}'
+          FIREBASE_SERVICE_ACCOUNT: '{"project_id":"falso"}'
           BACKUP_DIR: /tmp/backup-test
           INPUT_FECHA: "2026-01-01"
           INPUT_CATEGORIA: "M17"

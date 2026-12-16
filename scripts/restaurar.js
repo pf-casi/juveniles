@@ -26,21 +26,10 @@
 import { readFileSync, existsSync } from "fs";
 import { createRequire } from "module";
 const require = createRequire(import.meta.url);
-const admin   = require("firebase-admin");
 
-// ── Inicializar Firebase ──────────────────────────────────
+// ── Parametros y validacion (antes de tocar Firebase) ────
 const usaEmulador = !!process.env.FIRESTORE_EMULATOR_HOST;
-if (usaEmulador) {
-  admin.initializeApp({ projectId: process.env.GCLOUD_PROJECT || "test-restaurar" });
-  console.log("Emulador Firestore: " + process.env.FIRESTORE_EMULATOR_HOST);
-} else {
-  const sa = JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT);
-  admin.initializeApp({ credential: admin.credential.cert(sa) });
-  console.log("Base de datos real (proyecto: " + sa.project_id + ")");
-}
-const db = admin.firestore();
 
-// ── Parametros ────────────────────────────────────────────
 const fecha      = (process.env.INPUT_FECHA        || "").trim();
 const catInput   = (process.env.INPUT_CATEGORIA    || "todas").trim();
 const colsInput  = (process.env.INPUT_COLECCIONES  || "sesiones,registros,semanas,tablas").trim();
@@ -64,7 +53,7 @@ if (modificados && catInput === "todas") {
   process.exit(1);
 }
 
-// Verificar confirmacion cuando va contra la base real
+// Verificar confirmacion antes de leer la credencial
 if (escribe && !usaEmulador) {
   if (confirmar !== "RESTAURAR") {
     console.error("CANCELADO: para escribir en la base real, INPUT_CONFIRMAR debe ser exactamente RESTAURAR.");
@@ -84,6 +73,18 @@ if (!existsSync(backupDir)) {
   console.error("ERROR: carpeta de backup no encontrada: " + backupDir);
   process.exit(1);
 }
+
+// ── Inicializar Firebase (solo si paso la validacion) ────
+const admin = require("firebase-admin");
+if (usaEmulador) {
+  admin.initializeApp({ projectId: process.env.GCLOUD_PROJECT || "test-restaurar" });
+  console.log("Emulador Firestore: " + process.env.FIRESTORE_EMULATOR_HOST);
+} else {
+  const sa = JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT);
+  admin.initializeApp({ credential: admin.credential.cert(sa) });
+  console.log("Base de datos real (proyecto: " + sa.project_id + ")");
+}
+const db = admin.firestore();
 
 console.log("-".repeat(50));
 console.log("Fecha:      " + fecha);
