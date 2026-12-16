@@ -25,6 +25,46 @@ service cloud.firestore {
       return esAdmin() || (esPF() && cat in misCats());
     }
 
+    function validarRegistro(d) {
+      let baseOk =
+        d.categoria is string
+        && d.categoria in ['M12','M13','M14','M15','M16','M17','M19','PS']
+        && d.tipo in ['campo','gym']
+        && d.semana is int
+        && d.semana >= 1
+        && d.semana <= 52
+        && d.sesionId is string
+        && d.sesionId.size() <= 128
+        && d.orden is int
+        && d.orden >= 1
+        && d.orden <= 20
+        && d.nombre is string
+        && d.nombre.size() >= 1
+        && d.nombre.size() <= 60
+        && d.apellido is string
+        && d.apellido.size() >= 1
+        && d.apellido.size() <= 60
+        && d.email is string
+        && d.email.size() >= 5
+        && d.email.size() <= 100
+        && d.email.matches('.*@.*\\..*')
+        && d.ts == request.time;
+
+      // PS gym: "rutina" obligatorio; todo lo demás: prohibido
+      let esPS_gym = d.categoria == 'PS' && d.tipo == 'gym';
+
+      let camposOk = esPS_gym
+        ? d.keys().hasAll(['categoria','tipo','semana','sesionId','orden','nombre','apellido','email','ts','rutina'])
+          && d.keys().hasOnly(['categoria','tipo','semana','sesionId','orden','nombre','apellido','email','ts','rutina'])
+          && d.rutina is string
+          && d.rutina.size() >= 1
+          && d.rutina.size() <= 60
+        : d.keys().hasAll(['categoria','tipo','semana','sesionId','orden','nombre','apellido','email','ts'])
+          && d.keys().hasOnly(['categoria','tipo','semana','sesionId','orden','nombre','apellido','email','ts']);
+
+      return baseOk && camposOk;
+    }
+
     // ── usuarios ──────────────────────────────────────────────
     match /usuarios/{uid} {
       allow read: if request.auth.uid == uid || esAdmin();
@@ -43,7 +83,6 @@ service cloud.firestore {
         && request.resource.data.ultimoCambio == request.time;
       allow create: if esAdmin();
     }
-    // Lista de rutinas de PS gym (Parte 2)
     match /config/rutinas_PS {
       allow read: if activo();
       allow write: if esAdmin();
@@ -77,57 +116,10 @@ service cloud.firestore {
     }
 
     // ── registros ─────────────────────────────────────────────
-    // ID: {sesionId}_{hashEmail}
-    // PS gym: lleva campo "rutina" (obligatorio); resto: no permitido
     match /registros/{regId} {
       allow create: if validarRegistro(request.resource.data);
-
       allow update, delete: if false;
-
       allow read: if tieneCat(resource.data.categoria);
     }
   }
-}
-
-function validarRegistro(d) {
-  // Campos base siempre requeridos
-  let baseOk =
-    d.categoria is string
-    && d.categoria in ['M12','M13','M14','M15','M16','M17','M19','PS']
-    && d.tipo in ['campo','gym']
-    && d.semana is int
-    && d.semana >= 1
-    && d.semana <= 52
-    && d.sesionId is string
-    && d.sesionId.size() <= 128
-    && d.orden is int
-    && d.orden >= 1
-    && d.orden <= 20
-    && d.nombre is string
-    && d.nombre.size() >= 1
-    && d.nombre.size() <= 60
-    && d.apellido is string
-    && d.apellido.size() >= 1
-    && d.apellido.size() <= 60
-    && d.email is string
-    && d.email.size() >= 5
-    && d.email.size() <= 100
-    && d.email.matches('.*@.*\\..*')
-    && d.ts == request.time;
-
-  // PS gym: "rutina" es obligatorio y solo se permite aquí
-  let esPS_gym = d.categoria == 'PS' && d.tipo == 'gym';
-
-  let camposOk = esPS_gym
-    // PS gym: campos base + rutina, nada más
-    ? d.keys().hasAll(['categoria','tipo','semana','sesionId','orden','nombre','apellido','email','ts','rutina'])
-      && d.keys().hasOnly(['categoria','tipo','semana','sesionId','orden','nombre','apellido','email','ts','rutina'])
-      && d.rutina is string
-      && d.rutina.size() >= 1
-      && d.rutina.size() <= 60
-    // Todo lo demás: solo campos base, sin "rutina"
-    : d.keys().hasAll(['categoria','tipo','semana','sesionId','orden','nombre','apellido','email','ts'])
-      && d.keys().hasOnly(['categoria','tipo','semana','sesionId','orden','nombre','apellido','email','ts']);
-
-  return baseOk && camposOk;
 }

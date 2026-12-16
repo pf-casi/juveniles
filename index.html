@@ -491,9 +491,26 @@ async function registrarHecha(i){
   await guardarRegistro(sesId, datos);
 }
 
+// ─── Prefetch PS en background ────────────────────────────
+// Si PS.json existe y tiene sesiones campo, lo guardamos en localStorage
+// para que catTieneContenido("PS") devuelva true y aparezca el botón.
+async function prefetchPS(){
+  if(st.cat==="PS") return; // ya está cargado
+  var t=Math.floor(Date.now()/300000)*300000;
+  try{
+    var r=await fetch("data/PS.json?t="+t);
+    if(!r.ok) return; // 404 u otro error: no mostrar nada
+    var d=await r.json();
+    store.set("data-PS", d);
+    // Re-render solo si estamos en la pantalla de inicio
+    if(!st.cat) render();
+  }catch(e){ /* sin conexión: usar lo guardado en localStorage */ }
+}
+
 // ─── Inicio ───────────────────────────────────────────────
 render();
 if(st.cat) cargarData(st.cat);
+else prefetchPS(); // solo prefetch en la pantalla de inicio
 // Intentar vaciar cola al cargar
 flushCola();
 </script>

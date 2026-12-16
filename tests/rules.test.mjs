@@ -1,12 +1,16 @@
 /**
- * Pruebas de reglas de Firestore (emulador)
- * Corren en GitHub Actions sin tocar la base real.
+ * Pruebas de reglas de Firestore (emulador local).
+ * No usan secretos ni tocan la base real.
  *
- * Casos cubiertos:
- *  1. Registro M17 campo sin "rutina" → permitido
- *  2. Registro PS campo sin "rutina" → permitido
- *  3. Registro PS gym sin "rutina" → rechazado
- *  4. Registro PS gym con "rutina" → permitido
+ * Casos:
+ *  1.  M17 campo sin rutina             → permitido
+ *  2.  M17 campo CON rutina             → rechazado (campo extra no permitido)
+ *  3.  M17 gym sin rutina               → permitido
+ *  4.  PS campo sin rutina              → permitido
+ *  5.  PS gym sin rutina                → rechazado
+ *  6.  PS gym con rutina                → permitido
+ *  7.  Registro con campo extra         → rechazado
+ *  8.  Leer registros sin usuario       → rechazado
  */
 
 import { readFileSync } from "fs";
@@ -17,11 +21,11 @@ import {
   assertSucceeds,
   assertFails,
 } from "@firebase/rules-unit-testing";
+import { serverTimestamp } from "firebase/firestore";
 
 const __dir = dirname(fileURLToPath(import.meta.url));
 const rules = readFileSync(resolve(__dir, "../firestore.rules"), "utf8");
 
-const NOW = new Date();
 const BASE = {
   semana: 1,
   sesionId: "abc123",
@@ -49,34 +53,43 @@ after(async () => {
 });
 
 function reg(extra = {}) {
-  return { ...BASE, ts: testEnv.firestore().FieldValue?.serverTimestamp?.() ?? NOW, ...extra };
+  // serverTimestamp() es lo que usa la web app; la regla verifica ts == request.time
+  return { ...BASE, ts: serverTimestamp(), ...extra };
 }
 
-// Helper: escribe sin auth (como hace el jugador en la app)
 function col() {
   return testEnv.unauthenticatedContext().firestore().collection("registros");
 }
 
 it("1. M17 campo sin rutina → permitido", async () => {
-  await assertSucceeds(
-    col().add(reg({ categoria: "M17", tipo: "campo" }))
-  );
+  await assertSucceeds(col().add(reg({ categoria: "M17", tipo: "campo" })));
 });
 
-it("2. PS campo sin rutina → permitido", async () => {
-  await assertSucceeds(
-    col().add(reg({ categoria: "PS", tipo: "campo" }))
-  );
+it("2. M17 campo CON rutina → rechazado", async () => {
+  await assertFails(col().add(reg({ categoria: "M17", tipo: "campo", rutina: "r1" })));
 });
 
-it("3. PS gym sin rutina → rechazado", async () => {
-  await assertFails(
-    col().add(reg({ categoria: "PS", tipo: "gym" }))
-  );
+it("3. M17 gym sin rutina → permitido", async () => {
+  await assertSucceeds(col().add(reg({ categoria: "M17", tipo: "gym" })));
 });
 
-it("4. PS gym con rutina → permitido", async () => {
-  await assertSucceeds(
-    col().add(reg({ categoria: "PS", tipo: "gym", rutina: "rutina-a" }))
-  );
+it("4. PS campo sin rutina → permitido", async () => {
+  await assertSucceeds(col().add(reg({ categoria: "PS", tipo: "campo" })));
+});
+
+it("5. PS gym sin rutina → rechazado", async () => {
+  await assertFails(col().add(reg({ categoria: "PS", tipo: "gym" })));
+});
+
+it("6. PS gym con rutina → permitido", async () => {
+  await assertSucceeds(col().add(reg({ categoria: "PS", tipo: "gym", rutina: "rutina-a" })));
+});
+
+it("7. Registro con campo extra → rechazado", async () => {
+  await assertFails(col().add(reg({ categoria: "M17", tipo: "campo", extra: "hack" })));
+});
+
+it("8. Leer registros sin usuario → rechazado", async () => {
+  const q = testEnv.unauthenticatedContext().firestore().collection("registros");
+  await assertFails(q.get());
 });

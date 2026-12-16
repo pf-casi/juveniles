@@ -34,17 +34,26 @@ jobs:
         working-directory: tests
         run: npm install
 
-      - name: Iniciar emulador Firestore en segundo plano
+      - name: Iniciar emulador Firestore
         run: |
           firebase emulators:start --only firestore \
             --project test-casi-rules &
-          # Esperar a que el emulador esté listo
+          EMULATOR_PID=$!
+          echo "Esperando que el emulador Firestore esté listo..."
+          READY=0
           for i in $(seq 1 30); do
-            curl -s http://localhost:8080 > /dev/null 2>&1 && break
+            if curl -s http://localhost:8080 > /dev/null 2>&1; then
+              READY=1
+              echo "Emulador listo después de $((i*2))s"
+              break
+            fi
             sleep 2
           done
-        env:
-          FIREBASE_CLI_EXPERIMENTS: webframeworks
+          if [ $READY -eq 0 ]; then
+            echo "ERROR: el emulador no respondió en 60 segundos"
+            kill $EMULATOR_PID 2>/dev/null || true
+            exit 1
+          fi
 
       - name: Correr pruebas de reglas
         working-directory: tests
