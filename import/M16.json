@@ -56,11 +56,46 @@
       "n": 1,
       "desde": "2026-12-14",
       "hasta": "2026-12-20",
-      "libreCampo": true,
+      "libreCampo": false,
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "orden": 1,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "(6 × 200) x2 (MACROPAUSA 2.30′)",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "Pasadas velocidad (40mts x6) (30mts x6)",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": [
         {
           "orden": 1,
@@ -392,11 +427,46 @@
       "n": 2,
       "desde": "2026-12-21",
       "hasta": "2026-12-27",
-      "libreCampo": true,
+      "libreCampo": false,
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "orden": 1,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "(5 × 150) x3 (PAUSA ENTRE PASADAS 1:15′) (MACROPAUSA 2′) (CONSULTAR TIEMPO DE PASADA EN TABLA)",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "Pasadas velocidad (50mts x10) (PAUSA ENTRE PASADAS 2′)",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": [
         {
           "orden": 1,
@@ -560,11 +630,46 @@
       "n": 3,
       "desde": "2026-12-28",
       "hasta": "2027-01-03",
-      "libreCampo": true,
+      "libreCampo": false,
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "orden": 1,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "I.L.C.O x2 + 1 × 100 (PAUSA ENTRE PASADAS 1:15′) (CONSULTAR TIEMPO DE PASADA EN TABLA)",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "Pasadas velocidad (30mts x10) (60mts x5)",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": [
         {
           "orden": 1,

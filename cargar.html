@@ -182,6 +182,7 @@ var st = {
   w: 1,
   sesiones: [],
   tempConfig: null,
+  semanas: {},      // mapa "CAT_N" -> {libreCampo,libreGym,notaCampo,notaGym} leído de Firestore
   papelera: [],
   panel: null,       // panel abierto: {tipo, ...datos}
   sesAbierta: null,  // id de sesión expandida
@@ -220,8 +221,22 @@ async function cargarConfig(){
   }catch(e){}
 }
 
+async function cargarSemanas(){
+  if(!st.cat) return;
+  try{
+    const q = query(collection(db,"semanas"), where("categoria","==",st.cat));
+    const snap = await getDocs(q);
+    snap.docs.forEach(d=>{ st.semanas[d.id] = d.data(); });
+  }catch(e){ console.error("cargarSemanas",e); }
+}
+
+function semDatos(n){
+  return st.semanas[st.cat+"_"+n] || {};
+}
+
 async function cargarSesiones(){
   if(!st.cat) return;
+  await cargarSemanas();
   try{
     const q = query(collection(db,"sesiones"),
       where("categoria","==",st.cat),
@@ -336,7 +351,7 @@ function tabBar(){
 // ── RUTINAS ───────────────────────────────────────────────
 function vistaRutinas(){
   var semanas = generarSemanas(st.tempConfig, st.cat);
-  var sem = semanas[st.w-1] || semanas[0];
+  var sem = semDatos(st.w);
   var libreEsteTab = st.tipo==="campo" ? !!sem.libreCampo : !!sem.libreGym;
 
   // Sesiones con borrador pendiente
@@ -509,7 +524,7 @@ function vistaPanel(){
     '</div>';
 
   } else if(p.tipo==="sem"){
-    var sem = (generarSemanas(st.tempConfig,st.cat)[st.w-1]||{});
+    var sem = semDatos(st.w);
     var libreC = !!sem.libreCampo, libreG = !!sem.libreGym;
     var notaC = sem.notaCampo||"", notaG = sem.notaGym||"";
     h += '<div class="panel">'+
@@ -1549,7 +1564,9 @@ function bindEvents(){
     var notaG=(document.getElementById("nota-g")?.value||"").trim();
     var semId=st.cat+"_"+st.w;
     try{
-      await setDoc(doc(db,"semanas",semId),{categoria:st.cat,n:st.w,libreCampo:libreC,libreGym:libreG,notaCampo:notaC,notaGym:notaG},{merge:true});
+      var semData = {categoria:st.cat,n:st.w,libreCampo:libreC,libreGym:libreG,notaCampo:notaC,notaGym:notaG};
+      await setDoc(doc(db,"semanas",semId),semData,{merge:true});
+      st.semanas[semId] = {...(st.semanas[semId]||{}), ...semData};
       await marcarCambio();
       st.panel=null;
       await cargarSesiones(); render();
