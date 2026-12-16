@@ -202,7 +202,352 @@
           ]
         }
       ],
-      "gym": []
+      "gym": [
+        {
+          "orden": 1,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P2 abajo",
+                  "dosis": "70% 4 × 1 75% 3 × 3 80% 2 × 2",
+                  "nota": "RECIBO EN SENTADILLA. ENTRAR EN CALOR C/ 50% 4 REPS",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla adelante",
+                  "dosis": "75% 6 × 4",
+                  "nota": "1RM = MAX de CARGADA o 85% de SENTADILLA\nCLUSTER SET = DESCANSO 30\" ENTRE 3+3",
+                  "video": ""
+                },
+                {
+                  "nombre": "Dominadas",
+                  "dosis": "RIR 1 - 6 × 4",
+                  "nota": "BIEN HECHAS, PECHO A LA BARRA.\nMISMO PESO QUE LA SEMANA PASADA.",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto sumo",
+                  "dosis": "RIR 1 - 6 × 4",
+                  "nota": "ENTRADA EN CALOR: 5 REPS, 3 REPS, 1 REPS\nMISMO PESO QUE LA SEMANA PASADA.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press hombro c/ barra sentado",
+                  "dosis": "RIR 1 - 6 × 4",
+                  "nota": "CON RESPALDO\nMISMO PESO QUE LAS SERIES DE 5 REPS QUE LA SEMANA PASADA",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Remo banco 45",
+                  "dosis": "15 × 4",
+                  "nota": "BUENA TECNICA EN TODOS ESTOS EJERCICIOS. \nLIMITEN EL PESO PARA HACERLO BIEN.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press 45",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Trapecio c/ mancuernas",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos posteriores",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Segundo tiempo tijera",
+                  "dosis": "RIR 2 - 4 × 2 / RIR 1 - 3 × 3",
+                  "nota": "ENTRADA EN CALOR 3 REPS Y 2 REPS.\nSERIES DE 3 SUMO 5KG / 10KG TOTAL.",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Estocada fija en deficit c/ barra",
+                  "dosis": "RIR 1 - 6+6 × 4",
+                  "nota": "PESO A USAR = 55% - 65% PC. \nRODILLA TOCA COLCHONETA. \nENTRAR EN CALOR 5+5 BARRA SOLA Y 3+3 REPS C/ 30% PC.\nMISMO PESO QUE LA SEMANA PASADA.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pecho plano",
+                  "dosis": "75% 10 × 4",
+                  "nota": "ENTRADA EN CALOR 50% 5 REPS.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sub banco",
+                  "dosis": "10+10 × 2 / 8+8 × 2",
+                  "nota": "BANCO = 3 DISCOS DE 25KG + 1 DE 15KG\nMISMO PESO QUE LA SEMANA PASADA",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Hip thrust",
+                  "dosis": "RIR 1 - 6 × 4",
+                  "nota": "ENTRADA EN CALOR 3 REPS 1 SERIE.\nMISMO PESO QUE LA SEMANA PASDA.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Chin ups",
+                  "dosis": "8 × 4",
+                  "nota": "PROBABLEMENTE SIN PESO.",
+                  "video": ""
+                },
+                {
+                  "nombre": "PM rumano c/ mancuernas",
+                  "dosis": "12 × 4",
+                  "nota": "MISMO PESO QUE LA SEMANA PASADA.",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "FFBB en deficit",
+                  "dosis": "15 × 4",
+                  "nota": "BUENA TECNICA EN TODOS ESTOS EJERCICIOS. \nLIMITEN EL PESO PARA HACERLO BIEN.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo invertido",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Bicep martillo",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Tricep trasnuca",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 4,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P2 abajo",
+                  "dosis": "70% 4 × 2 75% 3 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto / peso muerto sumo",
+                  "dosis": "RIR 1 - 4 × 4",
+                  "nota": "EL QUE LE SIENTA MAL EL CONVENCIONAL REPITE SUMO. \nENTRADA EN CALOR: 5 REPS, 3 REPS, 2 REPS\nSUBO PESO 5KG / 10KG TOTAL.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pecho plano",
+                  "dosis": "80% 5 × 4",
+                  "nota": "ENTRAR EN CALOR CON 50% 5 REPS Y 75% 3 REPS.",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla",
+                  "dosis": "75% 6 × 4",
+                  "nota": "ENTRAR EN CALOR C/ 50% 5 REPS Y 70% 3 REPS.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Chin ups",
+                  "dosis": "RIR 1 - 6 × 4",
+                  "nota": "MISMO PESO QUE LA SEMANA PASADA",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "FFBB c/ peso",
+                  "dosis": "12 × 4",
+                  "nota": "BUENA TECNICA EN TODOS ESTOS EJERCICIOS. \nLIMITEN EL PESO PARA HACERLO BIEN.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo invertido c/ peso",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Bicep + hombros",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos lat",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 5,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque P3",
+                  "dosis": "RIR 2 - 4 × 2 / RIR 2 - 3 × 3",
+                  "nota": "ENTRO EN CALOR 3 REPS Y 2 REPS.",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto B stance c/ barra",
+                  "dosis": "RIR 1 - 6+6 × 4",
+                  "nota": "ENTRAR EN CALOR 3+3 REPS 1 SERIE.\nMISMO PESO QUE LA SEMANA PASADA.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pecho 45",
+                  "dosis": "RIR 1 - 10 × 4",
+                  "nota": "ENTRAR EN CALOR 5 REPS + 3 REPS.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Isquios c/ fb 1 pierna",
+                  "dosis": "12+12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Estocada fija zercher",
+                  "dosis": "RIR 1 - 6+6 × 4",
+                  "nota": "PESO A USAR = 55% - 65% PC. \nRODILLA TOCA COLCHONETA. \nENTRAR EN CALOR 5+5 BARRA SOLA Y 3+3 REPS C/ 30% PC.\nMISMO PESO QUE LA SEMANA PASADA.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Dominada",
+                  "dosis": "8 × 4",
+                  "nota": "BUENA TECNICA. PECHO A LA BARRA. \nPROBABLEMENTE SIN PESO.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Estocada caminando",
+                  "dosis": "12+12 × 4",
+                  "nota": "PESO A USAR = 40% - 50% PC.\nMISMO PESO QUE LA SEMANA PASADA.",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Press hombro c/ mancuernas",
+                  "dosis": "12 × 4",
+                  "nota": "BUENA TECNICA EN TODOS ESTOS EJERCICIOS. \nLIMITEN EL PESO PARA HACERLO BIEN.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo menton",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Bicep banco 45",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Tricep trasnuca",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "n": 2,
@@ -284,7 +629,352 @@
           ]
         }
       ],
-      "gym": []
+      "gym": [
+        {
+          "orden": 1,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P2 abajo",
+                  "dosis": "75% 3 × 1 80% 2 × 3 85% 1 × 2",
+                  "nota": "RECIBO EN SENTADILLA. ENTRAR EN CALOR C/ 50% 4 REPS",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla adelante",
+                  "dosis": "80% 4 × 5",
+                  "nota": "1RM = MAX de CARGADA o 85% de SENTADILLA",
+                  "video": ""
+                },
+                {
+                  "nombre": "Dominadas",
+                  "dosis": "RIR 1 - 4 × 4",
+                  "nota": "BIEN HECHAS, PECHO A LA BARRA.",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto sumo",
+                  "dosis": "RIR 1 - 4 × 5",
+                  "nota": "ENTRADA EN CALOR: 5 REPS, 3 REPS, 2 REPS",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press hombro c/ barra sentado",
+                  "dosis": "RIR 1 - 5 × 4",
+                  "nota": "CON RESPALDO",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Remo banco 45",
+                  "dosis": "10 × 4",
+                  "nota": "BUENA TECNICA EN TODOS ESTOS EJERCICIOS. \nLIMITEN EL PESO PARA HACERLO BIEN.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press 45",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Trapecio c/ mancuernas",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos posteriores",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Segundo tiempo tijera",
+                  "dosis": "RIR 2 - 4 / RIR 1 - 3 × 3 / RIR 1 - 2",
+                  "nota": "ENTRADA EN CALOR 3 REPS Y 2 REPS.\nSERIES DE 4 Y 3 REPS MISMO PESO QUE LA SEMANA PASADA. \nSERIE DE 2 SUMO 5KG / 10KG TOTAL.",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Estocada fija en deficit c/ barra",
+                  "dosis": "RIR 1 - 4+4 × 4",
+                  "nota": "PESO A USAR = 55% - 65% PC. \nRODILLA TOCA COLCHONETA. \nENTRAR EN CALOR 5+5 BARRA SOLA Y 3+3 REPS C/ 30% PC.\nSUMO 5KG / 10KG TOTAL.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pecho plano",
+                  "dosis": "80% 6 × 4",
+                  "nota": "ENTRADA EN CALOR 50% 5 REPS Y 70% 3 REPS",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sub banco",
+                  "dosis": "8+8 × 2 / 6+6 × 2",
+                  "nota": "BANCO = 3 DISCOS DE 25KG + 1 DE 15KG\nSUBO 5KG / 10KG TOTAL.",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Hip thrust",
+                  "dosis": "RIR 1 - 5 × 4",
+                  "nota": "ENTRADA EN CALOR 3 REPS 1 SERIE.\nSUMO 5KG / 10KG TOTAL.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Chin ups",
+                  "dosis": "RIR 1 - 6 × 4",
+                  "nota": "SUMO 2.5KG / 5KG QUE LA SEMANA PASADA",
+                  "video": ""
+                },
+                {
+                  "nombre": "PM rumano c/ mancuernas",
+                  "dosis": "10 × 2 / 8 × 2",
+                  "nota": "SUMO 5KG / 10KG TOTAL QUE LA SEMANA PASADA.",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "FFBB en deficit",
+                  "dosis": "10 × 4",
+                  "nota": "BUENA TECNICA EN TODOS ESTOS EJERCICIOS. \nLIMITEN EL PESO PARA HACERLO BIEN.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo invertido",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Bicep martillo",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Tricep trasnuca",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 4,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P2 abajo",
+                  "dosis": "80% 2 × 6",
+                  "nota": "RECIBO EN SENTADILLA. ENTRAR EN CALOR C/ 50% 4 REPS",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto / peso muerto sumo",
+                  "dosis": "RIR 1 - 3 × 4",
+                  "nota": "EL QUE LE SIENTA MAL EL CONVENCIONAL REPITE SUMO. \nENTRADA EN CALOR: 5 REPS, 3 REPS, 2 REPS",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pecho plano",
+                  "dosis": "85% 3 × 4",
+                  "nota": "ENTRAR EN CALOR CON 50% 5 REPS Y 75% 3 REPS.",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla",
+                  "dosis": "80% 4 × 5",
+                  "nota": "ENTRAR EN CALOR C/ 50% 5 REPS Y 70% 3 REPS.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Chin ups",
+                  "dosis": "RIR 1 - 4 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "FFBB c/ peso",
+                  "dosis": "10 × 4",
+                  "nota": "BUENA TECNICA EN TODOS ESTOS EJERCICIOS. \nLIMITEN EL PESO PARA HACERLO BIEN.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo invertido c/ peso",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo menton",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos lat",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 5,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque P3",
+                  "dosis": "RIR 2 - 3 × 2 / RIR 2 - 2 × 2 / RIR 1 - 2",
+                  "nota": "ENTRO EN CALOR 3 REPS Y 2 REPS.",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto B stance c/ barra",
+                  "dosis": "RIR 1 - 5+5 × 4",
+                  "nota": "ENTRAR EN CALOR 3+3 REPS 1 SERIE.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pecho 45",
+                  "dosis": "RIR 1 - 8 × 4",
+                  "nota": "ENTRAR EN CALOR 5 REPS + 3 REPS.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Isquios c/ fb 1 pierna",
+                  "dosis": "8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Estocada fija zercher",
+                  "dosis": "RIR 1 - 5+5 × 4",
+                  "nota": "PESO A USAR = 55% - 65% PC. \nRODILLA TOCA COLCHONETA. \nENTRAR EN CALOR 5+5 BARRA SOLA Y 3+3 REPS C/ 30% PC.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Dominada",
+                  "dosis": "RIR 1 - 6 × 4",
+                  "nota": "BUENA TECNICA. PECHO A LA BARRA.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Estocada caminando",
+                  "dosis": "8+8 × 4",
+                  "nota": "PESO A USAR = 40% - 50% PC.",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Press hombro c/ mancuernas",
+                  "dosis": "10 × 4",
+                  "nota": "BUENA TECNICA EN TODOS ESTOS EJERCICIOS. \nLIMITEN EL PESO PARA HACERLO BIEN.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo menton",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Bicep banco 45",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Tricep trasnuca",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "n": 3,
@@ -366,7 +1056,352 @@
           ]
         }
       ],
-      "gym": []
+      "gym": [
+        {
+          "orden": 1,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P2 abajo",
+                  "dosis": "75% 3 × 2 80% 3 × 2 85% 1 × 3",
+                  "nota": "RECIBO EN SENTADILLA. ENTRAR EN CALOR C/ 50% 3 REPS + 70% 2 REPS.",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla adelante",
+                  "dosis": "70% 6 × 2 80% 4 × 3",
+                  "nota": "1RM = MAX de CARGADA o 85% de SENTADILLA",
+                  "video": ""
+                },
+                {
+                  "nombre": "Dominadas",
+                  "dosis": "RIR 1 - 5 × 4",
+                  "nota": "BIEN HECHAS, PECHO A LA BARRA.",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto sumo",
+                  "dosis": "RIR 1 - 6 × 2 / RIR 1- 5 × 2",
+                  "nota": "ENTRADA EN CALOR: 5 REPS, 3 REPS, 2 REPS",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press hombro c/ barra sentado",
+                  "dosis": "RIR 1 - 6 × 4",
+                  "nota": "CON RESPALDO",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Remo banco 45",
+                  "dosis": "12 × 4",
+                  "nota": "BUENA TECNICA EN TODOS ESTOS EJERCICIOS. \nLIMITEN EL PESO PARA HACERLO BIEN.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press 45",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Trapecio c/ mancuernas",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos posteriores",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Segundo tiempo tijera",
+                  "dosis": "RIR 2 - 3 × 5",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Estocada fija en deficit c/ barra",
+                  "dosis": "RIR 1 - 5+5 × 4",
+                  "nota": "PESO A USAR = 55% - 65% PC. \nRODILLA TOCA COLCHONETA. \nENTRAR EN CALOR 5+5 BARRA SOLA Y 3+3 REPS C/ 30% PC.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pecho plano",
+                  "dosis": "75% 8 × 2 / 80% 6 × 2",
+                  "nota": "ENTRADA EN CALOR 50% 5 REPS.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sub banco",
+                  "dosis": "10+10 × 4",
+                  "nota": "BANCO = 3 DISCOS DE 25KG + 1 DE 15KG",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Hip thrust",
+                  "dosis": "RIR 1 - 6 × 4",
+                  "nota": "ENTRADA EN CALOR 3 REPS 1 SERIE.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Chin ups",
+                  "dosis": "RIR 1 - 6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "PM rumano c/ mancuernas",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "FFBB en deficit",
+                  "dosis": "12 × 4",
+                  "nota": "BUENA TECNICA EN TODOS ESTOS EJERCICIOS. \nLIMITEN EL PESO PARA HACERLO BIEN.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo invertido",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Bicep martillo",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Tricep trasnuca",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 4,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P2 abajo",
+                  "dosis": "80% 3 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto / peso muerto sumo",
+                  "dosis": "RIR 1 - 3 × 5",
+                  "nota": "EL QUE LE SIENTA MAL EL CONVENCIONAL REPITE SUMO. \nENTRADA EN CALOR: 5 REPS, 3 REPS, 2 REPS",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pecho plano",
+                  "dosis": "85% 3 × 5",
+                  "nota": "ENTRAR EN CALOR CON 50% 5 REPS Y 75% 3 REPS.",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla",
+                  "dosis": "70% 6 × 2 80% 4 × 3",
+                  "nota": "ENTRAR EN CALOR C/ 50% 5 REPS Y 70% 3 REPS.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Chin ups",
+                  "dosis": "RIR 1 - 5 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "FFBB c/ peso",
+                  "dosis": "12 × 4",
+                  "nota": "BUENA TECNICA EN TODOS ESTOS EJERCICIOS. \nLIMITEN EL PESO PARA HACERLO BIEN.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo invertido c/ peso",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo menton",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos lat",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 5,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque P3",
+                  "dosis": "RIR 1 - 3 × 4",
+                  "nota": "ENTRO EN CALOR 3 REPS Y 2 REPS.",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto B stance c/ barra",
+                  "dosis": "RIR 1 - 5+5 × 4",
+                  "nota": "ENTRAR EN CALOR 3+3 REPS 1 SERIE.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pecho 45",
+                  "dosis": "RIR 1 - 10 × 4",
+                  "nota": "ENTRAR EN CALOR 5 REPS + 3 REPS.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Isquios c/ fb 1 pierna",
+                  "dosis": "10+10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Estocada fija zercher",
+                  "dosis": "RIR 1 - 5+5 × 4",
+                  "nota": "PESO A USAR = 55% - 65% PC. \nRODILLA TOCA COLCHONETA. \nENTRAR EN CALOR 5+5 BARRA SOLA Y 3+3 REPS C/ 30% PC.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Dominada",
+                  "dosis": "RIR 1 - 6 × 4",
+                  "nota": "BUENA TECNICA. PECHO A LA BARRA.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Estocada caminando",
+                  "dosis": "10+10 × 4",
+                  "nota": "PESO A USAR = 40% - 50% PC.",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Press hombro c/ mancuernas",
+                  "dosis": "12 × 4",
+                  "nota": "BUENA TECNICA EN TODOS ESTOS EJERCICIOS. \nLIMITEN EL PESO PARA HACERLO BIEN.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo menton",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Bicep banco 45",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Tricep trasnuca",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "n": 4,
@@ -448,7 +1483,352 @@
           ]
         }
       ],
-      "gym": []
+      "gym": [
+        {
+          "orden": 1,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P2 abajo",
+                  "dosis": "80% 3 × 4 85% 1 × 4",
+                  "nota": "RECIBO EN SENTADILLA. ENTRAR EN CALOR C/ 50% 3 REPS + 70% 2 REPS.",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla adelante",
+                  "dosis": "75% 6 × 2 / 80% 5 × 3",
+                  "nota": "1RM = MAX de CARGADA o 85% de SENTADILLA",
+                  "video": ""
+                },
+                {
+                  "nombre": "Dominadas",
+                  "dosis": "RIR 1 - 6 × 4",
+                  "nota": "BIEN HECHAS, PECHO A LA BARRA.",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto sumo",
+                  "dosis": "RIR 1 - 5 × 5",
+                  "nota": "ENTRADA EN CALOR: 5 REPS, 3 REPS, 2 REPS",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press hombro c/ barra sentado",
+                  "dosis": "RIR 1 - 6 × 4",
+                  "nota": "CON RESPALDO",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Remo banco 45",
+                  "dosis": "15 × 4",
+                  "nota": "BUENA TECNICA EN TODOS ESTOS EJERCICIOS. \nLIMITEN EL PESO PARA HACERLO BIEN.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press 45",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Trapecio c/ mancuernas",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos posteriores",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 2,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Segundo tiempo tijera",
+                  "dosis": "RIR 2 - 4 × 2 / RIR 2 - 3 × 2 / RIR 1 - 2 × 2",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Estocada fija en deficit c/ barra",
+                  "dosis": "RIR 1 - 6+6 × 4",
+                  "nota": "PESO A USAR = 55% - 65% PC. \nRODILLA TOCA COLCHONETA. \nENTRAR EN CALOR 5+5 BARRA SOLA Y 3+3 REPS C/ 30% PC.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pecho plano",
+                  "dosis": "75% 8 × 4",
+                  "nota": "ENTRADA EN CALOR 50% 5 REPS.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Sub banco",
+                  "dosis": "10+10 × 4",
+                  "nota": "BANCO = 3 DISCOS DE 25KG + 1 DE 15KG",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Hip thrust",
+                  "dosis": "RIR 1 - 6 × 4",
+                  "nota": "ENTRADA EN CALOR 3 REPS 1 SERIE.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Chin ups",
+                  "dosis": "RIR 1 - 8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "PM rumano c/ mancuernas",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "FFBB en deficit",
+                  "dosis": "15 × 4",
+                  "nota": "BUENA TECNICA EN TODOS ESTOS EJERCICIOS. \nLIMITEN EL PESO PARA HACERLO BIEN.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo invertido",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Bicep martillo",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Tricep trasnuca",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 4,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada P2 abajo",
+                  "dosis": "80% 3 × 3 / 85% 2 × 3",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto / peso muerto sumo",
+                  "dosis": "RIR 1 - 4 × 5",
+                  "nota": "EL QUE LE SIENTA MAL EL CONVENCIONAL REPITE SUMO. \nENTRADA EN CALOR: 5 REPS, 3 REPS, 2 REPS",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pecho plano",
+                  "dosis": "85% 4 × 4",
+                  "nota": "ENTRAR EN CALOR CON 50% 5 REPS Y 75% 3 REPS.",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla",
+                  "dosis": "75% 6 × 2 / 80% 5 × 3",
+                  "nota": "ENTRAR EN CALOR C/ 50% 5 REPS Y 70% 3 REPS.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Chin ups",
+                  "dosis": "RIR 1 - 6 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "FFBB c/ peso",
+                  "dosis": "15 × 4",
+                  "nota": "BUENA TECNICA EN TODOS ESTOS EJERCICIOS. \nLIMITEN EL PESO PARA HACERLO BIEN.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo invertido c/ peso",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo menton",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos lat",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "orden": 5,
+          "nombre": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Arranque P3",
+                  "dosis": "RIR 2 - 3 × 2 / RIR 2 - 2 × 2 / RIR 1 - 2 × 2",
+                  "nota": "ENTRO EN CALOR 3 REPS Y 2 REPS.",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto B stance c/ barra",
+                  "dosis": "RIR 1 - 6+6 × 4",
+                  "nota": "ENTRAR EN CALOR 3+3 REPS 1 SERIE.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Pecho 45",
+                  "dosis": "RIR 1 - 12 × 4",
+                  "nota": "ENTRAR EN CALOR 5 REPS + 3 REPS.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Isquios c/ fb 1 pierna",
+                  "dosis": "12+12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Estocada fija zercher",
+                  "dosis": "RIR 1 - 6+6 × 4",
+                  "nota": "PESO A USAR = 55% - 65% PC. \nRODILLA TOCA COLCHONETA. \nENTRAR EN CALOR 5+5 BARRA SOLA Y 3+3 REPS C/ 30% PC.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Dominada",
+                  "dosis": "RIR 1 - 8 × 4",
+                  "nota": "BUENA TECNICA. PECHO A LA BARRA.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Estocada caminando",
+                  "dosis": "12+12 × 4",
+                  "nota": "PESO A USAR = 40% - 50% PC.",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Press hombro c/ mancuernas",
+                  "dosis": "15 × 4",
+                  "nota": "BUENA TECNICA EN TODOS ESTOS EJERCICIOS. \nLIMITEN EL PESO PARA HACERLO BIEN.",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo menton",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Bicep banco 45",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Tricep trasnuca",
+                  "dosis": "15 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "n": 5,
