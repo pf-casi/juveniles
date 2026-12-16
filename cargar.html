@@ -567,6 +567,7 @@ function vistaPanel(){
       (otraCat ? '<button class="panel-item" data-act-ses-otra-cat="'+p.sesId+'">Copiar a '+esc(otraCat)+'</button>' : '')+
       (!ses.libre ? '<button class="panel-item" data-act-ses-conv-libre="'+p.sesId+'">Convertir en día libre</button>' : '')+
       (ses.publicado ? '<button class="panel-item" data-act-ses-desp="'+p.sesId+'">Despublicar</button>' : '')+
+      (ses.publicado && ses.borrador ? '<button class="panel-item rojo" data-act-ses-descartar="'+p.sesId+'">Descartar cambios</button>' : '')+
       '<div class="panel-sep"></div>'+
       '<button class="panel-item rojo" data-act-ses-del="'+p.sesId+'">Eliminar</button>'+
       '<div style="height:16px"></div>'+
@@ -836,6 +837,15 @@ async function eliminarSesion(id){
 async function despublicarSesion(id){
   await updateDoc(doc(db,"sesiones",id),{publicado:false,actualizado:serverTimestamp(),actualizadoPor:st.usuario.uid});
   await marcarCambio();
+  st.panel=null;
+  await cargarSesiones(); render();
+}
+
+async function descartarBorrador(id){
+  if(!confirm("Se borran los cambios sin publicar y queda como está en la web. ¿Descartar?")) return;
+  await updateDoc(doc(db,"sesiones",id),{borrador:null,actualizado:serverTimestamp(),actualizadoPor:st.usuario.uid});
+  var idx = st.sesiones.findIndex(s=>s.id===id);
+  if(idx>=0) st.sesiones[idx].borrador = null;
   st.panel=null;
   await cargarSesiones(); render();
 }
@@ -1711,7 +1721,7 @@ function bindEvents(){
 }
 
 function onClickApp(ev){
-  var t = ev.target.closest("[data-act],[data-tab],[data-w],[data-cat],[data-alt-cat],[data-abrir],[data-cerrar],[data-panel-ses],[data-panel-ej],[data-panel-pegar],[data-add-ej],[data-add-bloque],[data-ej-nota],[data-ej-video],[data-ej-subir],[data-ej-bajar],[data-ej-del],[data-act-ses-dup],[data-act-ses-historial],[data-act-ord],[data-act-ses-otra-cat],[data-act-ses-conv-libre],[data-act-ses-desp],[data-act-ses-del],[data-restaurar],[data-restaurar-ver],[data-seg-vista],[data-seg-sem],[data-seg-filtro],[data-seg-det],[data-tbl-del],[data-tbl-addfila],[data-tbl-delfila],[data-tbl-addcol],[data-pf-uid]");
+  var t = ev.target.closest("[data-act],[data-tab],[data-w],[data-cat],[data-alt-cat],[data-abrir],[data-cerrar],[data-panel-ses],[data-panel-ej],[data-panel-pegar],[data-add-ej],[data-add-bloque],[data-ej-nota],[data-ej-video],[data-ej-subir],[data-ej-bajar],[data-ej-del],[data-act-ses-dup],[data-act-ses-historial],[data-act-ord],[data-act-ses-otra-cat],[data-act-ses-conv-libre],[data-act-ses-desp],[data-act-ses-descartar],[data-act-ses-del],[data-restaurar],[data-restaurar-ver],[data-seg-vista],[data-seg-sem],[data-seg-filtro],[data-seg-det],[data-tbl-del],[data-tbl-addfila],[data-tbl-delfila],[data-tbl-addcol],[data-pf-uid]");
   if(!t||t.disabled) return;
   var d = t.dataset;
 
@@ -1779,6 +1789,7 @@ function onClickApp(ev){
   if(d.actSesOtraCat){ copiarOtraCat(d.actSesOtraCat); return; }
   if(d.actSesConvLibre){ st.panel={tipo:"motivo-libre",sesId:d.actSesConvLibre,motivo:""}; render(); return; }
   if(d.actSesDesp){ despublicarSesion(d.actSesDesp); return; }
+  if(d.actSesDescartar){ descartarBorrador(d.actSesDescartar); return; }
   if(d.actSesDel){ eliminarSesion(d.actSesDel); return; }
 
   if(d.restaurar){ restaurarSesion(d.restaurar); return; }
