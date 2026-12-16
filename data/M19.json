@@ -1,6 +1,6 @@
 {
   "categoria": "M19",
-  "actualizado": "2026-12-16T03:02:19.221Z",
+  "actualizado": "2026-12-16T15:20:22.427Z",
   "tablas": [
     {
       "tipo": "campo",
@@ -144,6 +144,7 @@
           "nombre": "Tempo run",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -177,6 +178,7 @@
           "nombre": "Intermitentes",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -197,6 +199,7 @@
           "nombre": "Fartlek",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -219,6 +222,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -302,6 +306,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -397,6 +402,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -480,6 +486,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -586,6 +593,7 @@
           "nombre": "Tempo run",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -625,6 +633,7 @@
           "nombre": "Intermitentes",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -645,6 +654,7 @@
           "nombre": "Fartlek",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -667,6 +677,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -750,6 +761,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -845,6 +857,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -928,6 +941,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1034,6 +1048,7 @@
           "nombre": "Tempo run",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -1073,6 +1088,7 @@
           "nombre": "Intermitentes",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -1093,6 +1109,7 @@
           "nombre": "Fartlek",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -1115,6 +1132,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1198,6 +1216,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1293,6 +1312,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1376,6 +1396,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1482,6 +1503,7 @@
           "nombre": "Tempo run",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -1521,6 +1543,7 @@
           "nombre": "Intermitentes",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -1541,6 +1564,7 @@
           "nombre": "Fartlek",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -1563,6 +1587,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1646,6 +1671,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1741,6 +1767,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1824,6 +1851,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1930,6 +1958,7 @@
           "nombre": "Tempo run",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -1969,6 +1998,7 @@
           "nombre": "Intermitentes",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -1989,6 +2019,7 @@
           "nombre": "Fartlek",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -2021,6 +2052,7 @@
           "nombre": "Tempo run",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -2060,6 +2092,7 @@
           "nombre": "Intermitentes",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -2080,6 +2113,7 @@
           "nombre": "Fartlek",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -2112,6 +2146,7 @@
           "nombre": "Tempo run",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -2145,6 +2180,7 @@
           "nombre": "Intermitentes",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -2171,6 +2207,7 @@
           "nombre": "Fartlek",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",

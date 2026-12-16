@@ -1,6 +1,6 @@
 {
   "categoria": "M16",
-  "actualizado": "2026-12-16T15:02:34.828Z",
+  "actualizado": "2026-12-16T15:20:22.427Z",
   "tablas": [
     {
       "tipo": "campo",
@@ -68,6 +68,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -88,6 +89,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -110,6 +112,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -193,6 +196,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -276,6 +280,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -359,6 +364,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -453,6 +459,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -473,6 +480,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -495,6 +503,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -578,6 +587,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -666,6 +676,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -686,6 +697,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -708,6 +720,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -791,6 +804,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -885,6 +899,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -905,6 +920,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -927,6 +943,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1010,6 +1027,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1093,6 +1111,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1176,6 +1195,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1270,6 +1290,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -1290,6 +1311,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -1312,6 +1334,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1395,6 +1418,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1478,6 +1502,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1561,6 +1586,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1655,6 +1681,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -1675,6 +1702,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -1697,6 +1725,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1780,6 +1809,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1863,6 +1893,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1946,6 +1977,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -2040,6 +2072,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -2060,6 +2093,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -2082,6 +2116,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -2165,6 +2200,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -2248,6 +2284,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -2331,6 +2368,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",

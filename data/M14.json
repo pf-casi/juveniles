@@ -1,6 +1,6 @@
 {
   "categoria": "M14",
-  "actualizado": "2026-12-14T15:48:01.267Z",
+  "actualizado": "2026-12-16T15:20:22.427Z",
   "horarioGym": "Lunes y miércoles de 17.30hs a 18.30hs (esto es a modo de ejemplo)",
   "tablas": [],
   "semanas": [
@@ -19,6 +19,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -39,6 +40,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -59,6 +61,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -91,6 +94,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -111,6 +115,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -131,6 +136,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -163,6 +169,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -183,6 +190,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -203,6 +211,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -235,6 +244,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -255,6 +265,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -275,6 +286,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -307,6 +319,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -327,6 +340,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -347,6 +361,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -379,6 +394,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -399,6 +415,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -419,6 +436,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -451,6 +469,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -471,6 +490,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",
@@ -491,6 +511,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "PARTE PRINCIPAL",

@@ -1,6 +1,6 @@
 {
   "categoria": "M17",
-  "actualizado": "2026-12-16T15:02:34.828Z",
+  "actualizado": "2026-12-16T15:20:22.427Z",
   "tablas": [
     {
       "tipo": "campo",
@@ -75,6 +75,7 @@
           "nombre": "Velocidad máxima",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -203,9 +204,10 @@
         {
           "id": "foMJs3igdrewWqT9oVIx",
           "orden": 2,
-          "nombre": "Aceleración",
+          "nombre": "Aceleración + Tempo Run",
           "libre": false,
           "motivo": "",
+          "resumen": "Driles - Aceleraciones - Tempo Run",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -357,6 +359,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -417,6 +420,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -483,6 +487,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -537,6 +542,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -592,6 +598,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -666,9 +673,10 @@
         {
           "id": "c8XpcHhNJsiEOGOM9YFZ",
           "orden": 1,
-          "nombre": "Velocidad máxima",
+          "nombre": "Velocidad Máxima + Intermitente",
           "libre": false,
           "motivo": "",
+          "resumen": "Driles - Sprints - Intermitente",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -802,9 +810,10 @@
         {
           "id": "R88FYEyyslN200XS6Rk3",
           "orden": 2,
-          "nombre": "Aceleración",
+          "nombre": "Aceleración + Tempo Run",
           "libre": false,
           "motivo": "",
+          "resumen": "Driles - Aceleraciones - Tempo Run",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -956,6 +965,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1022,6 +1032,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1082,6 +1093,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1142,6 +1154,7 @@
           "nombre": "",
           "libre": true,
           "motivo": "Libre",
+          "resumen": "",
           "bloques": []
         },
         {
@@ -1150,6 +1163,7 @@
           "nombre": "",
           "libre": true,
           "motivo": "Libre",
+          "resumen": "",
           "bloques": []
         }
       ]
@@ -1166,9 +1180,10 @@
         {
           "id": "ohozLLexHCTfHTJL4IUS",
           "orden": 1,
-          "nombre": "Velocidad máxima",
+          "nombre": "Velocidad Máxima + Intermitente",
           "libre": false,
           "motivo": "",
+          "resumen": "Driles - Sprints - Intermitente",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -1320,9 +1335,10 @@
         {
           "id": "HBNXWNKcim8JZx7TxQn3",
           "orden": 2,
-          "nombre": "Aceleración",
+          "nombre": "Aceleración + Tempo Run",
           "libre": false,
           "motivo": "",
+          "resumen": "Driles - Aceleraciones - Tempo Run",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -1504,6 +1520,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1570,6 +1587,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1630,6 +1648,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -1690,6 +1709,7 @@
           "nombre": "",
           "libre": true,
           "motivo": "Libre",
+          "resumen": "",
           "bloques": []
         },
         {
@@ -1698,6 +1718,7 @@
           "nombre": "",
           "libre": true,
           "motivo": "Libre",
+          "resumen": "",
           "bloques": []
         }
       ]
@@ -1714,9 +1735,10 @@
         {
           "id": "J0nJGa142K5bCON3reKn",
           "orden": 1,
-          "nombre": "Velocidad máxima",
+          "nombre": "Velocidad Máxima + Intermitente",
           "libre": false,
           "motivo": "",
+          "resumen": "Driles - Sprints - Intermitente",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -1868,9 +1890,10 @@
         {
           "id": "HroYTAnMWHTIEG79tAEi",
           "orden": 2,
-          "nombre": "Aceleración",
+          "nombre": "Aceleración + Tempo Run",
           "libre": false,
           "motivo": "",
+          "resumen": "Driles - Aceleraciones - Tempo Run",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -2046,6 +2069,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -2123,6 +2147,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -2200,6 +2225,7 @@
           "nombre": "",
           "libre": true,
           "motivo": "Libre",
+          "resumen": "",
           "bloques": []
         },
         {
@@ -2208,6 +2234,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -2285,6 +2312,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -2370,9 +2398,10 @@
         {
           "id": "NPMpUmoOwHKZMzjuh5SK",
           "orden": 1,
-          "nombre": "Velocidad máxima",
+          "nombre": "Velocidad Máxima + Intermitente",
           "libre": false,
           "motivo": "",
+          "resumen": "Driles - Sprints - Intermitente",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -2530,9 +2559,10 @@
         {
           "id": "ynAFVsSjJFGomn8lNbFA",
           "orden": 2,
-          "nombre": "Aceleración",
+          "nombre": "Aceleración + Tempo Run",
           "libre": false,
           "motivo": "",
+          "resumen": "Driles - Aceleraciones - Tempo Run",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -2708,6 +2738,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -2785,6 +2816,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -2862,6 +2894,7 @@
           "nombre": "",
           "libre": true,
           "motivo": "Libre",
+          "resumen": "",
           "bloques": []
         },
         {
@@ -2870,6 +2903,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -2947,6 +2981,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -3032,9 +3067,10 @@
         {
           "id": "bqnpUFCumWQaWXByfhvd",
           "orden": 1,
-          "nombre": "Velocidad máxima",
+          "nombre": "Velocidad Máxima + Intermitente",
           "libre": false,
           "motivo": "",
+          "resumen": "Driles - Sprints - Intermitente",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -3186,9 +3222,10 @@
         {
           "id": "lfSxrqzd4TabcdXye9WE",
           "orden": 2,
-          "nombre": "Aceleración",
+          "nombre": "Aceleración + Tempo Run",
           "libre": false,
           "motivo": "",
+          "resumen": "Driles - Aceleraciones - Tempo Run",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -3364,6 +3401,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -3441,6 +3479,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -3518,6 +3557,7 @@
           "nombre": "",
           "libre": true,
           "motivo": "Libre",
+          "resumen": "",
           "bloques": []
         },
         {
@@ -3526,6 +3566,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -3603,6 +3644,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -3688,9 +3730,10 @@
         {
           "id": "qP51N4K9V2sGx80KJD2c",
           "orden": 1,
-          "nombre": "Velocidad máxima",
+          "nombre": "Velocidad Máxima + Intermitente",
           "libre": false,
           "motivo": "",
+          "resumen": "Driles - Sprints - Intermitente",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -3854,9 +3897,10 @@
         {
           "id": "rlD7fPyKpAgd9Z54MmJ8",
           "orden": 2,
-          "nombre": "Aceleración",
+          "nombre": "Aceleración + Tempo Run",
           "libre": false,
           "motivo": "",
+          "resumen": "Driles - Aceleraciones - Tempo Run",
           "bloques": [
             {
               "titulo": "DRILLES",
@@ -4038,6 +4082,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -4115,6 +4160,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -4192,6 +4238,7 @@
           "nombre": "",
           "libre": true,
           "motivo": "Libre",
+          "resumen": "",
           "bloques": []
         },
         {
@@ -4200,6 +4247,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
@@ -4277,6 +4325,7 @@
           "nombre": "",
           "libre": false,
           "motivo": "",
+          "resumen": "",
           "bloques": [
             {
               "titulo": "BLOQUE A",
