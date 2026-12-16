@@ -8,6 +8,8 @@ on:
         required: true
         type: choice
         options:
+          - M12
+          - M13
           - M14
           - M15
           - M16
