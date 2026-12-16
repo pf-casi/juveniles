@@ -1,31 +1,7 @@
 {
   "categoria": "PS",
-  "actualizado": "2026-12-16T15:28:04.784Z",
-  "tablas": [
-    {
-      "tipo": "campo",
-      "titulo": "Pasadas 150mts",
-      "columnas": [
-        "",
-        "Tiempo"
-      ],
-      "filas": [
-        [
-          "Backs",
-          "30″"
-        ],
-        [
-          "Primeras y segundas",
-          "38″"
-        ],
-        [
-          "Terceras",
-          "33″"
-        ]
-      ],
-      "nota": ""
-    }
-  ],
+  "actualizado": "2026-12-16T15:32:02.771Z",
+  "tablas": [],
   "semanas": [
     {
       "n": 1,
