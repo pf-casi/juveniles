@@ -1,6 +1,6 @@
 {
   "categoria": "PS",
-  "actualizado": "2026-12-16T18:19:22.522Z",
+  "actualizado": "2026-12-17T23:19:39.378Z",
   "tablas": [],
   "semanas": [
     {
@@ -85,7 +85,7 @@
                 {
                   "nombre": "",
                   "dosis": "Pasadas 150mts: 5 bloques de 4 × 1′pausa",
-                  "nota": "Backs: 30″\nPrimeras y segundas: 38″\nTerceras: 33″",
+                  "nota": "Backs: 30″\nTerceras: 33″\nPrimeras y segundas: 38″",
                   "video": ""
                 }
               ]
@@ -124,7 +124,7 @@
       "libreCampo": false,
       "notaCampo": "",
       "libreGym": false,
-      "notaGym": "La rutina nueva se está terminando de armar. En breve la vas a ver acá.",
+      "notaGym": "",
       "campo": [
         {
           "id": "cGC9UjrpB29SvuO78FgT",
@@ -199,7 +199,7 @@
                 {
                   "nombre": "",
                   "dosis": "Pasadas 150mts: 4 bloques de 8 × 1′pausa",
-                  "nota": "Backs: 30″\nPrimeras y segundas: 38″\nTerceras: 33″",
+                  "nota": "Backs: 30″\nTerceras: 33″\nPrimeras y segundas: 38″",
                   "video": ""
                 }
               ]
@@ -229,7 +229,298 @@
           ]
         }
       ],
-      "gym": []
+      "gym": [
+        {
+          "id": "lCS0vPVF07G9uNUsc6Hn",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Pecho plano",
+                  "dosis": "70% 8 × 2 80% 5 × 2",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Estocadas caminando",
+                  "dosis": "8+8 × 4",
+                  "nota": "30% - 40% de PC",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Dominadas",
+                  "dosis": "5 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "PM B stance c/ mancuernas",
+                  "dosis": "8+8 × 4",
+                  "nota": "30% - 40% de PC",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep martillo",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos lat",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Tricep c/ banda",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "KEdQEGwAMV4QExbtx6hb",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada C2",
+                  "dosis": "70% 4 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla",
+                  "dosis": "70% 6 × 2 80% 4 × 2",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo invertido ISO + DIN",
+                  "dosis": "6 × 4 5″",
+                  "nota": "5″ DE PAUSA ARRIBA",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto sumo",
+                  "dosis": "RIR 2 - 6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press hombro c/ mancuernas",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Remo menton",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos posteriores",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Oso c/ peso",
+                  "dosis": "45″ × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "4BFxQ7Xb9km8zKFk5AjL",
+          "orden": 3,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Press hombro c/ barra sentado",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Subida al banco",
+                  "dosis": "8+8 × 4",
+                  "nota": "30% - 40% de PC",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Chin ups",
+                  "dosis": "8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Hip thrust 1 pie c/ mancuerna",
+                  "dosis": "10+10 × 4",
+                  "nota": "25-30KG",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep ISO",
+                  "dosis": "6+6+8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Tricep frances",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos frontales",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eRIsdz0ozb0gcq2STV9D",
+          "orden": 4,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada C3",
+                  "dosis": "75% 3 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla adelante",
+                  "dosis": "70% 6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo banco 45 ISO + DIN",
+                  "dosis": "8 × 4 5″",
+                  "nota": "SOSTENGO 5″ ARRIBA",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto rumano",
+                  "dosis": "RIR 2 - 8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press 45 ISO + DIN",
+                  "dosis": "1+1+1-6 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep 21",
+                  "dosis": "",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos T+Y banco 45",
+                  "dosis": "8+8 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Plancha baja",
+                  "dosis": "60″ × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "n": 3,
@@ -239,8 +530,426 @@
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
-      "gym": []
+      "campo": [
+        {
+          "id": "lbgSkGfT4P4WEL7lCQHr",
+          "orden": 1,
+          "nombre": "Bloques",
+          "libre": false,
+          "motivo": "",
+          "resumen": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "nota": "Ritmo trote",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "2 bloques de 15′ × 1′pausa",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "QIusqZ5jyGzBo2z7NjSe",
+          "orden": 2,
+          "nombre": "Aceleraciones + intermitente",
+          "libre": false,
+          "motivo": "",
+          "resumen": "",
+          "bloques": [
+            {
+              "titulo": "ACELERACIONES",
+              "nota": "Ritmo intenso",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "1) 3 acel 10mts",
+                  "nota": "vuelvo caminando y salgo",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2) 3 acel 15mts",
+                  "nota": "vuelvo caminando y salgo",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "3) 2 acel 25mts",
+                  "nota": "vuelvo caminando y salgo",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "4) 2 fuerte 40mts",
+                  "nota": "vuelvo caminando 2′ pausa y salgo",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "5) 1 sprint 50mts",
+                  "nota": "vuelvo caminando 3′ pausa y salgo",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "INTERMITENTE",
+              "nota": "Ritmo intenso",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "6min 15″ × 30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "4min 15″ × 15″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "6min 15″ × 30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "4min 15″ × 15″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "Metros a recorrer en 15″",
+                  "nota": "Backs: 80\nTerceras: 75\nPrimeras y segundas: 60",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Wta99Odh4aPVnG11Hhd6",
+          "orden": 3,
+          "nombre": "Variable",
+          "libre": false,
+          "motivo": "",
+          "resumen": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "nota": "Alternar trote con rapido",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "10 bloques de: 30″ fuerte x 1′30″ trote",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gym": [
+        {
+          "id": "lrrm7HT0qzFfxeElBKjx",
+          "orden": 1,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Pecho plano",
+                  "dosis": "75% 8 × 2 80% 6 × 2",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Estocadas caminando",
+                  "dosis": "10+10 × 4",
+                  "nota": "30% - 40% de PC",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Dominadas",
+                  "dosis": "6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "PM B stance c/ mancuernas",
+                  "dosis": "10+10 × 4",
+                  "nota": "30% - 40% de PC",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep martillo",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos lat",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Tricep c/ banda",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DF2RSYlYq0B2mHVPPPgo",
+          "orden": 2,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada C2",
+                  "dosis": "75% 3 × 5",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla",
+                  "dosis": "75% 6 × 2 80% 5 × 2",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo invertido ISO + DIN",
+                  "dosis": "8 × 4 5″",
+                  "nota": "5″ DE PAUSA ARRIBA",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto sumo",
+                  "dosis": "RIR 1 - 6 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press hombro c/ mancuernas",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Remo menton",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos posteriores",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Oso c/ peso",
+                  "dosis": "45″ × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c4Yn0ptJyw3pae72wCse",
+          "orden": 3,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Press hombro c/ barra sentado",
+                  "dosis": "10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Subida al banco",
+                  "dosis": "10+10 × 4",
+                  "nota": "30% - 40% de PC",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Chin ups",
+                  "dosis": "5+5 × 4",
+                  "nota": "5 DESCANSO 30″ 5 MAS",
+                  "video": ""
+                },
+                {
+                  "nombre": "Hip thrust 1 pie c/ mancuerna",
+                  "dosis": "12+12 × 4",
+                  "nota": "25-30KG",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep ISO",
+                  "dosis": "8+8+8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Tricep frances",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos frontales",
+                  "dosis": "12 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1XHpQ7DqO0kAA2TWsDa2",
+          "orden": 4,
+          "nombre": "",
+          "libre": false,
+          "motivo": "",
+          "resumen": "",
+          "bloques": [
+            {
+              "titulo": "BLOQUE A",
+              "ejercicios": [
+                {
+                  "nombre": "Cargada C3",
+                  "dosis": "75% 4 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE B",
+              "ejercicios": [
+                {
+                  "nombre": "Sentadilla adelante",
+                  "dosis": "70% 8 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Remo banco 45 ISO + DIN",
+                  "dosis": "10 × 4 5″",
+                  "nota": "SOSTENGO 5″ ARRIBA",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE C",
+              "ejercicios": [
+                {
+                  "nombre": "Peso muerto rumano",
+                  "dosis": "RIR 2 - 10 × 4",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Press 45 ISO + DIN",
+                  "dosis": "1+1+1-6 × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "BLOQUE D",
+              "ejercicios": [
+                {
+                  "nombre": "Bicep 21",
+                  "dosis": "",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Vuelos T+Y banco 45",
+                  "dosis": "8+8 × 3",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "Plancha baja",
+                  "dosis": "60″ × 4",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "n": 4,
@@ -250,7 +959,140 @@
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "UWCtSZR5kJpUJFvT5Flx",
+          "orden": 1,
+          "nombre": "Bloques",
+          "libre": false,
+          "motivo": "",
+          "resumen": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "nota": "Ritmo trote",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "3 bloques de 12′ × 1′pausa",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e0YP88xLeEUkETG4AWTW",
+          "orden": 2,
+          "nombre": "Aceleraciones + intermitente",
+          "libre": false,
+          "motivo": "",
+          "resumen": "",
+          "bloques": [
+            {
+              "titulo": "ACELERACIONES",
+              "nota": "Ritmo intenso",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "1) 3 acel 10mts",
+                  "nota": "vuelvo caminando y salgo",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2) 3 acel 15mts",
+                  "nota": "vuelvo caminando y salgo",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "3) 2 acel 25mts",
+                  "nota": "vuelvo caminando y salgo",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "4) 1 fuerte 40mts",
+                  "nota": "vuelvo caminando 2′ pausa y salgo",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "5) 2 sprint 50mts",
+                  "nota": "vuelvo caminando 3′ pausa y salgo",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "INTERMITENTE",
+              "nota": "Ritmo intenso",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "6min 15″ × 30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "4min 15″ × 15″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "6min 15″ × 30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "4min 15″ × 15″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "6min 15″ × 30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "Metros a recorrer en 15″",
+                  "nota": "Backs: 80\nTerceras: 75\nPrimeras y segundas: 60",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ewIZV9ERLS8HrclvHs3u",
+          "orden": 3,
+          "nombre": "Variable",
+          "libre": false,
+          "motivo": "",
+          "resumen": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "nota": "Alternar trote con rapido",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "10 bloques de: 40″ fuerte x 1′20″ trote",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": []
     },
     {
@@ -261,7 +1103,140 @@
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "A3a2UuJjiyfyFM10agaL",
+          "orden": 1,
+          "nombre": "Bloques",
+          "libre": false,
+          "motivo": "",
+          "resumen": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "nota": "Ritmo trote",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "4 bloques de 10′ × 1′pausa",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rCDqhXfgSrHF7qpXC9Cc",
+          "orden": 2,
+          "nombre": "Aceleraciones + intermitente",
+          "libre": false,
+          "motivo": "",
+          "resumen": "",
+          "bloques": [
+            {
+              "titulo": "ACELERACIONES",
+              "nota": "Ritmo intenso",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "1) 3 acel 10mts",
+                  "nota": "vuelvo caminando y salgo",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2) 3 acel 15mts",
+                  "nota": "vuelvo caminando y salgo",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "3) 2 acel 25mts",
+                  "nota": "vuelvo caminando y salgo",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "4) 1 sprint 40mts",
+                  "nota": "vuelvo caminando 2′ pausa y salgo",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "5) 1 sprint 50mts",
+                  "nota": "vuelvo caminando 3′ pausa y salgo",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "INTERMITENTE",
+              "nota": "Ritmo intenso",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "6min 15″ × 30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "4min 15″ × 15″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "6min 15″ × 30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "4min 15″ × 15″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "6min 15″ × 30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "Metros a recorrer en 15″",
+                  "nota": "Backs: 80\nTerceras: 75\nPrimeras y segundas: 60",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gdiDE1rGPQTK9OUWNBOU",
+          "orden": 3,
+          "nombre": "Variable",
+          "libre": false,
+          "motivo": "",
+          "resumen": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "nota": "Alternar trote con rapido",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "12 bloques de: 30″ fuerte x 1′30″ trote",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": []
     },
     {
@@ -272,7 +1247,140 @@
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "IBReAHYJqs7iy0KK1xof",
+          "orden": 1,
+          "nombre": "Bloques",
+          "libre": false,
+          "motivo": "",
+          "resumen": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "nota": "Ritmo trote",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "5 bloques de 9′ × 1′pausa",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DXrJMWy2QNJrYz0T292x",
+          "orden": 2,
+          "nombre": "Aceleraciones + intermitente",
+          "libre": false,
+          "motivo": "",
+          "resumen": "",
+          "bloques": [
+            {
+              "titulo": "ACELERACIONES",
+              "nota": "Ritmo intenso",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "1) 3 acel 10mts",
+                  "nota": "vuelvo caminando y salgo",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2) 3 acel 15mts",
+                  "nota": "vuelvo caminando y salgo",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "3) 2 acel 25mts",
+                  "nota": "vuelvo caminando y salgo",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "4) 1 sprint 40mts",
+                  "nota": "vuelvo caminando 2′ pausa y salgo",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "5) 1 sprint 50mts",
+                  "nota": "vuelvo caminando 3′ pausa y salgo",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "INTERMITENTE",
+              "nota": "Ritmo intenso",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "6min 15″ × 30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "4min 15″ × 15″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "6min 15″ × 30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "4min 15″ × 15″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "6min 15″ × 30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "Metros a recorrer en 15″",
+                  "nota": "Backs: 80\nTerceras: 75\nPrimeras y segundas: 60",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ck5K4kFCNGizXCosDzo0",
+          "orden": 3,
+          "nombre": "Variable",
+          "libre": false,
+          "motivo": "",
+          "resumen": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "nota": "Alternar trote con rapido",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "12 bloques de: 40″ fuerte x 1′20″ trote",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": []
     },
     {
@@ -283,7 +1391,134 @@
       "notaCampo": "",
       "libreGym": false,
       "notaGym": "",
-      "campo": [],
+      "campo": [
+        {
+          "id": "kowz0nqI8H8rbiA6hwNP",
+          "orden": 1,
+          "nombre": "Bloques",
+          "libre": false,
+          "motivo": "",
+          "resumen": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "nota": "Ritmo trote",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "3 bloques de 12′ × 1′pausa",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "NrpjH3vIiUNswPERlK7z",
+          "orden": 2,
+          "nombre": "Aceleraciones + intermitente",
+          "libre": false,
+          "motivo": "",
+          "resumen": "",
+          "bloques": [
+            {
+              "titulo": "ACELERACIONES",
+              "nota": "Ritmo intenso",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "1) 3 acel 10mts",
+                  "nota": "vuelvo caminando y salgo",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "2) 3 acel 15mts",
+                  "nota": "vuelvo caminando y salgo",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "3) 2 acel 25mts",
+                  "nota": "vuelvo caminando y salgo",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "4) 1 fuerte 40mts",
+                  "nota": "vuelvo caminando 2′ pausa y salgo",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "5) 1 sprint 50mts",
+                  "nota": "vuelvo caminando 3′ pausa y salgo",
+                  "video": ""
+                }
+              ]
+            },
+            {
+              "titulo": "INTERMITENTE",
+              "nota": "Ritmo intenso",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "6min 15″ × 30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "4min 15″ × 15″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "6min 15″ × 30″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "4min 15″ × 15″",
+                  "nota": "",
+                  "video": ""
+                },
+                {
+                  "nombre": "",
+                  "dosis": "Metros a recorrer en 15″",
+                  "nota": "Backs: 80\nTerceras: 75\nPrimeras y segundas: 60",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "oUK3o8UbRi7p6KNOByS9",
+          "orden": 3,
+          "nombre": "Variable",
+          "libre": false,
+          "motivo": "",
+          "resumen": "",
+          "bloques": [
+            {
+              "titulo": "PARTE PRINCIPAL",
+              "nota": "Alternar trote con rapido",
+              "ejercicios": [
+                {
+                  "nombre": "",
+                  "dosis": "10 bloques de: 30″ fuerte x 1′30″ trote",
+                  "nota": "",
+                  "video": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "gym": []
     }
   ]
